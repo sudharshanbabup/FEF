@@ -1,0 +1,2314 @@
+{
+ "clustered": {
+  "cxr": {
+   "n_rows": 300,
+   "n_images": 132,
+   "maps": {
+    "Grad-CAM": {
+     "mean": 0.4778562830125662,
+     "lo": 0.46756752385329287,
+     "hi": 0.4883869193939087,
+     "width_ratio": 1.2702377159791103
+    },
+    "HiResCAM": {
+     "mean": 0.48568409557140474,
+     "lo": 0.47601425535397907,
+     "hi": 0.4959321226948542,
+     "width_ratio": 1.242101526465371
+    },
+    "Grad-CAM++": {
+     "mean": 0.4490059041489596,
+     "lo": 0.436890561656556,
+     "hi": 0.46125029914452165,
+     "width_ratio": 1.2382203995140204
+    },
+    "Score-CAM": {
+     "mean": 0.4485031008870599,
+     "lo": 0.4369867189731426,
+     "hi": 0.4612822234220463,
+     "width_ratio": 1.2555105793082975
+    },
+    "Integrated Gradients": {
+     "mean": 0.4380587869308052,
+     "lo": 0.42772301863602424,
+     "hi": 0.4487085674120647,
+     "width_ratio": 1.2309501282606716
+    },
+    "GradientSHAP": {
+     "mean": 0.42798392839452587,
+     "lo": 0.418994818246848,
+     "hi": 0.4370824365544618,
+     "width_ratio": 1.1714998590367438
+    },
+    "Random": {
+     "mean": 0.4180582745580897,
+     "lo": 0.4124915839125486,
+     "hi": 0.42370591639759814,
+     "width_ratio": 1.1778654343699655
+    },
+    "Centre bias": {
+     "mean": 0.4369801602757076,
+     "lo": 0.4253021400420104,
+     "hi": 0.44909251473886996,
+     "width_ratio": 1.2555995638563149
+    },
+    "Sobel edge": {
+     "mean": 0.40317588069764876,
+     "lo": 0.39742898087074385,
+     "hi": 0.40905836352765673,
+     "width_ratio": 1.1668849281155849
+    }
+   },
+   "pairs": [
+    {
+     "a": "Grad-CAM",
+     "b": "HiResCAM",
+     "mean": -0.00782781255883855,
+     "median": -0.007463371173064393,
+     "lo": -0.014953632797090572,
+     "hi": -0.0006528212385961757,
+     "p": 0.08679682252816337,
+     "r_rb": -0.17179311916154022,
+     "p_holm": 0.17359364505632674,
+     "sig": false
+    },
+    {
+     "a": "Grad-CAM",
+     "b": "Grad-CAM++",
+     "mean": 0.028850378863606523,
+     "median": 0.01322954577546867,
+     "lo": 0.02136176352131384,
+     "hi": 0.03641870979122658,
+     "p": 3.308865908244854e-11,
+     "r_rb": 0.6652996126680337,
+     "p_holm": 2.9779793174203687e-10,
+     "sig": true
+    },
+    {
+     "a": "Grad-CAM",
+     "b": "Score-CAM",
+     "mean": 0.029353182125506135,
+     "median": 0.015286583112560231,
+     "lo": 0.0214845821975055,
+     "hi": 0.03701430063062013,
+     "p": 1.0824307073609442e-10,
+     "r_rb": 0.6475279106858054,
+     "p_holm": 8.659445658887554e-10,
+     "sig": true
+    },
+    {
+     "a": "Grad-CAM",
+     "b": "Integrated Gradients",
+     "mean": 0.03979749608176088,
+     "median": 0.03263272756409591,
+     "lo": 0.03122414897076589,
+     "hi": 0.04827338939959806,
+     "p": 8.73691263888143e-15,
+     "r_rb": 0.7780815675552518,
+     "p_holm": 1.0298262005732665e-13,
+     "sig": true
+    },
+    {
+     "a": "Grad-CAM",
+     "b": "GradientSHAP",
+     "mean": 0.049872354618040224,
+     "median": 0.043799505674754796,
+     "lo": 0.04125479338016193,
+     "hi": 0.05894605540535555,
+     "p": 1.7523352732370415e-16,
+     "r_rb": 0.8263841421736159,
+     "p_holm": 2.278035855208154e-15,
+     "sig": true
+    },
+    {
+     "a": "HiResCAM",
+     "b": "Grad-CAM++",
+     "mean": 0.03667819142244508,
+     "median": 0.026256364804063986,
+     "lo": 0.029374434263167458,
+     "hi": 0.044095750346994034,
+     "p": 1.877625435071466e-14,
+     "r_rb": 0.7682843472317157,
+     "p_holm": 1.877625435071466e-13,
+     "sig": true
+    },
+    {
+     "a": "HiResCAM",
+     "b": "Score-CAM",
+     "mean": 0.03718099468434468,
+     "median": 0.03313482127695255,
+     "lo": 0.03000787601158636,
+     "hi": 0.04413439145170444,
+     "p": 8.581885004777221e-15,
+     "r_rb": 0.7783094098883573,
+     "p_holm": 1.0298262005732665e-13,
+     "sig": true
+    },
+    {
+     "a": "HiResCAM",
+     "b": "Integrated Gradients",
+     "mean": 0.04762530864059943,
+     "median": 0.03682038817832736,
+     "lo": 0.039452695079785154,
+     "hi": 0.056257429872326715,
+     "p": 2.478824212000401e-18,
+     "r_rb": 0.8760537707906129,
+     "p_holm": 3.470353896800561e-17,
+     "sig": true
+    },
+    {
+     "a": "HiResCAM",
+     "b": "GradientSHAP",
+     "mean": 0.05770016717687877,
+     "median": 0.04466621162499179,
+     "lo": 0.04968165105607609,
+     "hi": 0.06562579941773905,
+     "p": 3.1922490114469726e-20,
+     "r_rb": 0.9241285030758715,
+     "p_holm": 4.788373517170459e-19,
+     "sig": true
+    },
+    {
+     "a": "Grad-CAM++",
+     "b": "Score-CAM",
+     "mean": 0.0005028032618996092,
+     "median": 0.00041898535332418607,
+     "lo": -0.0023235299745511125,
+     "hi": 0.00320884353693016,
+     "p": 0.3600214591856592,
+     "r_rb": 0.09182046024151287,
+     "p_holm": 0.3600214591856592,
+     "sig": false
+    },
+    {
+     "a": "Grad-CAM++",
+     "b": "Integrated Gradients",
+     "mean": 0.010947117218154357,
+     "median": 0.004844786340360618,
+     "lo": 0.0031565272690202606,
+     "hi": 0.01893970861136415,
+     "p": 0.027906725924546523,
+     "r_rb": 0.22055137844611528,
+     "p_holm": 0.1395336296227326,
+     "sig": false
+    },
+    {
+     "a": "Grad-CAM++",
+     "b": "GradientSHAP",
+     "mean": 0.021021975754433698,
+     "median": 0.01645348160521526,
+     "lo": 0.013420660926778506,
+     "hi": 0.029001451766395053,
+     "p": 1.1797803556697208e-05,
+     "r_rb": 0.4395078605604921,
+     "p_holm": 8.258462489688045e-05,
+     "sig": true
+    },
+    {
+     "a": "Score-CAM",
+     "b": "Integrated Gradients",
+     "mean": 0.010444313956254746,
+     "median": 0.004825709314969173,
+     "lo": 0.001658033913604996,
+     "hi": 0.01939958729204497,
+     "p": 0.040492351001815786,
+     "r_rb": 0.20551378446115287,
+     "p_holm": 0.16196940400726315,
+     "sig": false
+    },
+    {
+     "a": "Score-CAM",
+     "b": "GradientSHAP",
+     "mean": 0.020519172492534085,
+     "median": 0.016264239072552533,
+     "lo": 0.012143195983317336,
+     "hi": 0.02903792540529547,
+     "p": 2.120321763292154e-05,
+     "r_rb": 0.42652084757347913,
+     "p_holm": 0.00012721930579752926,
+     "sig": true
+    },
+    {
+     "a": "Integrated Gradients",
+     "b": "GradientSHAP",
+     "mean": 0.01007485853627934,
+     "median": 0.006822671547763365,
+     "lo": 0.002445650280644951,
+     "hi": 0.01831093294465637,
+     "p": 0.04841145315671014,
+     "r_rb": 0.19799498746867167,
+     "p_holm": 0.16196940400726315,
+     "sig": false
+    }
+   ],
+   "cfs_margin": {
+    "Grad-CAM": {
+     "map": "Grad-CAM",
+     "mean": -0.0177276345338638,
+     "median": 0.0,
+     "lo": -0.033516895209057554,
+     "hi": -0.0028790758617891214,
+     "p": 0.14610478703179644,
+     "r_rb": -0.19710806697108066,
+     "p_holm": 0.7370256057537956
+    },
+    "HiResCAM": {
+     "map": "HiResCAM",
+     "mean": -0.006100190817172445,
+     "median": 0.0,
+     "lo": -0.019352305880454713,
+     "hi": 0.006465124790308101,
+     "p": 0.30082384055318145,
+     "r_rb": 0.12997198879551822,
+     "p_holm": 0.8559169942150002
+    },
+    "Grad-CAM++": {
+     "map": "Grad-CAM++",
+     "mean": 0.004108448070993332,
+     "median": 0.0,
+     "lo": -0.0075062702548796024,
+     "hi": 0.015935689112479244,
+     "p": 0.21397924855375006,
+     "r_rb": 0.16196040246673157,
+     "p_holm": 0.8559169942150002
+    },
+    "Score-CAM": {
+     "map": "Score-CAM",
+     "mean": 0.002883829145781586,
+     "median": 0.0,
+     "lo": -0.009374198983091948,
+     "hi": 0.015472218401788442,
+     "p": 0.2792228903455831,
+     "r_rb": 0.14285714285714285,
+     "p_holm": 0.8559169942150002
+    },
+    "Integrated Gradients": {
+     "map": "Integrated Gradients",
+     "mean": -0.028961929223868584,
+     "median": 0.0,
+     "lo": -0.04213766643019753,
+     "hi": -0.016674349798699365,
+     "p": 0.41211449654833765,
+     "r_rb": -0.09742441209406495,
+     "p_holm": 0.8559169942150002
+    },
+    "GradientSHAP": {
+     "map": "GradientSHAP",
+     "mean": -0.03458546619146221,
+     "median": 0.0,
+     "lo": -0.048679569122666536,
+     "hi": -0.02170737849105955,
+     "p": 0.12283760095896593,
+     "r_rb": -0.17513069454817026,
+     "p_holm": 0.7370256057537956
+    }
+   },
+   "fef_margin": {
+    "Grad-CAM": {
+     "map": "Grad-CAM",
+     "mean": 0.04087612273685851,
+     "median": 0.030894427425751936,
+     "lo": 0.032084344509186485,
+     "hi": 0.049922745268486494,
+     "p": 8.005688661930319e-14,
+     "r_rb": 0.7493734335839599,
+     "p_holm": 4.0028443309651595e-13
+    },
+    "HiResCAM": {
+     "map": "HiResCAM",
+     "mean": 0.048703935295697075,
+     "median": 0.03959159201693507,
+     "lo": 0.04053306395634829,
+     "hi": 0.05706276714098468,
+     "p": 6.872087957831244e-17,
+     "r_rb": 0.8375484164957849,
+     "p_holm": 4.123252774698747e-16
+    },
+    "Grad-CAM++": {
+     "map": "Grad-CAM++",
+     "mean": 0.012025743873252,
+     "median": 0.008650829089957984,
+     "lo": 0.006464592692380442,
+     "hi": 0.017692878453365486,
+     "p": 0.0001753260232945657,
+     "r_rb": 0.3763955342902711,
+     "p_holm": 0.0007013040931782628
+    },
+    "Score-CAM": {
+     "map": "Score-CAM",
+     "mean": 0.01152294061135239,
+     "median": 0.009657583447138685,
+     "lo": 0.00581903980423887,
+     "hi": 0.01764128058382377,
+     "p": 0.00042345043940878797,
+     "r_rb": 0.35361130097972204,
+     "p_holm": 0.001270351318226364
+    },
+    "Integrated Gradients": {
+     "map": "Integrated Gradients",
+     "mean": 0.001078626655097643,
+     "median": 0.003605987163152441,
+     "lo": -0.0068539547694747354,
+     "hi": 0.00833825218060536,
+     "p": 0.47432984204867057,
+     "r_rb": 0.07177033492822966,
+     "p_holm": 0.47432984204867057
+    },
+    "GradientSHAP": {
+     "map": "GradientSHAP",
+     "mean": -0.008996231881181697,
+     "median": -0.004244076535755703,
+     "lo": -0.01780207298156498,
+     "hi": -0.0006350564801067,
+     "p": 0.07991943153813469,
+     "r_rb": -0.17566643882433355,
+     "p_holm": 0.15983886307626938
+    }
+   },
+   "ci_width_ratio_mean": 1.2232077927673422,
+   "n_sig_pairs": 10
+  },
+  "isic": {
+   "n_rows": 300,
+   "n_images": 150,
+   "maps": {
+    "Grad-CAM": {
+     "mean": 0.5226809806027455,
+     "lo": 0.5107738780151672,
+     "hi": 0.5349175859618432,
+     "width_ratio": 1.1302649711323525
+    },
+    "HiResCAM": {
+     "mean": 0.5101232062396199,
+     "lo": 0.5011970636174234,
+     "hi": 0.5192003891432401,
+     "width_ratio": 1.0470395468009046
+    },
+    "Grad-CAM++": {
+     "mean": 0.5300218835708326,
+     "lo": 0.5182349896999437,
+     "hi": 0.5417127773510448,
+     "width_ratio": 1.0815464504830248
+    },
+    "Score-CAM": {
+     "mean": 0.5222794626133458,
+     "lo": 0.5107938701817494,
+     "hi": 0.5339016601751547,
+     "width_ratio": 1.0873832618737223
+    },
+    "Integrated Gradients": {
+     "mean": 0.4785734312034206,
+     "lo": 0.46712736785780246,
+     "hi": 0.4910910922905794,
+     "width_ratio": 1.218784862717412
+    },
+    "GradientSHAP": {
+     "mean": 0.4827841732704781,
+     "lo": 0.471253532560451,
+     "hi": 0.4939780230917716,
+     "width_ratio": 1.186579350047635
+    },
+    "Random": {
+     "mean": 0.4217826053681231,
+     "lo": 0.41554896948164327,
+     "hi": 0.4282480088725343,
+     "width_ratio": 1.2243459706326163
+    },
+    "Centre bias": {
+     "mean": 0.5319262164225775,
+     "lo": 0.5195760831313734,
+     "hi": 0.5433795137292219,
+     "width_ratio": 1.1360534017285144
+    },
+    "Sobel edge": {
+     "mean": 0.4432814901425305,
+     "lo": 0.43247545932343934,
+     "hi": 0.454016776851991,
+     "width_ratio": 1.242628576036086
+    }
+   },
+   "pairs": [
+    {
+     "a": "Grad-CAM",
+     "b": "HiResCAM",
+     "mean": 0.012557774363125641,
+     "median": 0.01250556135947778,
+     "lo": 0.003552083001349669,
+     "hi": 0.02197469921847474,
+     "p": 0.021915655526396422,
+     "r_rb": 0.21571743929359824,
+     "p_holm": 0.06574696657918927,
+     "sig": false
+    },
+    {
+     "a": "Grad-CAM",
+     "b": "Grad-CAM++",
+     "mean": -0.007340902968087045,
+     "median": -0.004283591989370866,
+     "lo": -0.012716474948187038,
+     "hi": -0.001693844729352192,
+     "p": 0.006761832686761308,
+     "r_rb": -0.2549227373068433,
+     "p_holm": 0.03380916343380654,
+     "sig": true
+    },
+    {
+     "a": "Grad-CAM",
+     "b": "Score-CAM",
+     "mean": 0.00040151798939982736,
+     "median": -8.908451736930334e-05,
+     "lo": -0.00622726034492873,
+     "hi": 0.007061627441379418,
+     "p": 0.9842822803275735,
+     "r_rb": 0.0018543046357615894,
+     "p_holm": 0.9842822803275735,
+     "sig": false
+    },
+    {
+     "a": "Grad-CAM",
+     "b": "Integrated Gradients",
+     "mean": 0.04410754939932508,
+     "median": 0.0462060729461915,
+     "lo": 0.03523855842397624,
+     "hi": 0.053046560189353664,
+     "p": 2.002609956394545e-15,
+     "r_rb": 0.7474613686534216,
+     "p_holm": 2.0026099563945453e-14,
+     "sig": true
+    },
+    {
+     "a": "Grad-CAM",
+     "b": "GradientSHAP",
+     "mean": 0.03989680733226745,
+     "median": 0.039456271544766996,
+     "lo": 0.03168952253901873,
+     "hi": 0.047969330724224164,
+     "p": 3.081727371531079e-16,
+     "r_rb": 0.7690066225165563,
+     "p_holm": 3.3899001086841872e-15,
+     "sig": true
+    },
+    {
+     "a": "HiResCAM",
+     "b": "Grad-CAM++",
+     "mean": -0.019898677331212686,
+     "median": -0.021304845119043847,
+     "lo": -0.029192812149602034,
+     "hi": -0.010309571798501053,
+     "p": 0.00012037910677381708,
+     "r_rb": -0.36194260485651214,
+     "p_holm": 0.0008426537474167195,
+     "sig": true
+    },
+    {
+     "a": "HiResCAM",
+     "b": "Score-CAM",
+     "mean": -0.012156256373725815,
+     "median": -0.013875282873912653,
+     "lo": -0.021605073011637117,
+     "hi": -0.0022986109637183542,
+     "p": 0.00773733489262287,
+     "r_rb": -0.25068432671081675,
+     "p_holm": 0.03380916343380654,
+     "sig": true
+    },
+    {
+     "a": "HiResCAM",
+     "b": "Integrated Gradients",
+     "mean": 0.03154977503619944,
+     "median": 0.03877413586885367,
+     "lo": 0.021871735108212085,
+     "hi": 0.04118545653548084,
+     "p": 5.467165314218608e-09,
+     "r_rb": 0.548962472406181,
+     "p_holm": 4.920448782796747e-08,
+     "sig": true
+    },
+    {
+     "a": "HiResCAM",
+     "b": "GradientSHAP",
+     "mean": 0.027339032969141808,
+     "median": 0.025036853948718157,
+     "lo": 0.01782602672639831,
+     "hi": 0.036788513550695165,
+     "p": 5.976002212514838e-08,
+     "r_rb": 0.5101103752759382,
+     "p_holm": 4.78080177001187e-07,
+     "sig": true
+    },
+    {
+     "a": "Grad-CAM++",
+     "b": "Score-CAM",
+     "mean": 0.007742420957486873,
+     "median": 0.00388632756811097,
+     "lo": 0.0023951435625894175,
+     "hi": 0.01295775458663318,
+     "p": 0.0033113393886742334,
+     "r_rb": 0.27646799116997794,
+     "p_holm": 0.0198680363320454,
+     "sig": true
+    },
+    {
+     "a": "Grad-CAM++",
+     "b": "Integrated Gradients",
+     "mean": 0.05144845236741213,
+     "median": 0.053309416099334095,
+     "lo": 0.04335624959954943,
+     "hi": 0.05987071699005567,
+     "p": 1.6967730375190932e-19,
+     "r_rb": 0.850066225165563,
+     "p_holm": 2.3754822525267307e-18,
+     "sig": true
+    },
+    {
+     "a": "Grad-CAM++",
+     "b": "GradientSHAP",
+     "mean": 0.047237710300354493,
+     "median": 0.04843883855965314,
+     "lo": 0.04020123753703536,
+     "hi": 0.05443870107824177,
+     "p": 1.936046257337662e-20,
+     "r_rb": 0.8721412803532009,
+     "p_holm": 2.904069386006493e-19,
+     "sig": true
+    },
+    {
+     "a": "Score-CAM",
+     "b": "Integrated Gradients",
+     "mean": 0.04370603140992526,
+     "median": 0.04543646913068111,
+     "lo": 0.035066391655617986,
+     "hi": 0.05223789186035334,
+     "p": 2.720895449606906e-16,
+     "r_rb": 0.7704194260485652,
+     "p_holm": 3.3755880598400376e-15,
+     "sig": true
+    },
+    {
+     "a": "Score-CAM",
+     "b": "GradientSHAP",
+     "mean": 0.03949528934286762,
+     "median": 0.04183486786483065,
+     "lo": 0.03169270600621905,
+     "hi": 0.04714700359979644,
+     "p": 2.596606199876952e-16,
+     "r_rb": 0.7709492273730685,
+     "p_holm": 3.3755880598400376e-15,
+     "sig": true
+    },
+    {
+     "a": "Integrated Gradients",
+     "b": "GradientSHAP",
+     "mean": -0.004210742067057627,
+     "median": -0.00342771826341684,
+     "lo": -0.011957509881311269,
+     "hi": 0.003847103577501511,
+     "p": 0.16644218068443284,
+     "r_rb": -0.13024282560706402,
+     "p_holm": 0.3328843613688657,
+     "sig": false
+    }
+   ],
+   "cfs_margin": {
+    "Grad-CAM": {
+     "map": "Grad-CAM",
+     "mean": -0.18762685617243993,
+     "median": -0.18212209075436875,
+     "lo": -0.22213522207596997,
+     "hi": -0.1541577735238746,
+     "p": 1.223680578033427e-16,
+     "r_rb": -0.7794260485651214,
+     "p_holm": 3.671041734100281e-16
+    },
+    "HiResCAM": {
+     "map": "HiResCAM",
+     "mean": -0.2742364431932797,
+     "median": -0.2859284716350071,
+     "lo": -0.305337243980137,
+     "hi": -0.24370847146379185,
+     "p": 1.7836188138279796e-23,
+     "r_rb": -0.9397792494481236,
+     "p_holm": 8.918094069139898e-23
+    },
+    "Grad-CAM++": {
+     "map": "Grad-CAM++",
+     "mean": -0.09370429295801617,
+     "median": -0.0773943742949641,
+     "lo": -0.12722922199504053,
+     "hi": -0.061584201572455845,
+     "p": 2.917488849847987e-07,
+     "r_rb": -0.4827373068432671,
+     "p_holm": 2.917488849847987e-07
+    },
+    "Score-CAM": {
+     "map": "Score-CAM",
+     "mean": -0.10865799224115377,
+     "median": -0.08064496115900838,
+     "lo": -0.14077415425100992,
+     "hi": -0.07747543881262561,
+     "p": 2.2578148035572815e-09,
+     "r_rb": -0.5645637583892618,
+     "p_holm": 4.515629607114563e-09
+    },
+    "Integrated Gradients": {
+     "map": "Integrated Gradients",
+     "mean": -0.2651423580113617,
+     "median": -0.29452581162005037,
+     "lo": -0.2975801122019104,
+     "hi": -0.2328994094924963,
+     "p": 1.534973927210168e-22,
+     "r_rb": -0.9194701986754967,
+     "p_holm": 6.139895708840672e-22
+    },
+    "GradientSHAP": {
+     "map": "GradientSHAP",
+     "mean": -0.26585303190810766,
+     "median": -0.2516004172088474,
+     "lo": -0.29356060515084637,
+     "hi": -0.23896793389960203,
+     "p": 6.012617495192234e-26,
+     "r_rb": -0.991523178807947,
+     "p_holm": 3.6075704971153405e-25
+    }
+   },
+   "fef_margin": {
+    "Grad-CAM": {
+     "map": "Grad-CAM",
+     "mean": -0.009245235819832024,
+     "median": -0.008831987592444968,
+     "lo": -0.018239518713844476,
+     "hi": -0.00038307682542707884,
+     "p": 0.1068253880514642,
+     "r_rb": -0.15178807947019868,
+     "p_holm": 0.30370527230232175
+    },
+    "HiResCAM": {
+     "map": "HiResCAM",
+     "mean": -0.02180301018295766,
+     "median": -0.028180508982546093,
+     "lo": -0.032050353771660364,
+     "hi": -0.011350455496343389,
+     "p": 4.6912029178621664e-05,
+     "r_rb": -0.3831346578366446,
+     "p_holm": 0.00018764811671448666
+    },
+    "Grad-CAM++": {
+     "map": "Grad-CAM++",
+     "mean": -0.0019043328517449772,
+     "median": 0.0020235553153417907,
+     "lo": -0.010119449416277597,
+     "hi": 0.006354321802110053,
+     "p": 0.9797923568751693,
+     "r_rb": 0.0023841059602649007,
+     "p_holm": 0.9797923568751693
+    },
+    "Score-CAM": {
+     "map": "Score-CAM",
+     "mean": -0.009646753809231851,
+     "median": -0.0023270596194428506,
+     "lo": -0.01768592072924274,
+     "hi": -0.0019195396910338279,
+     "p": 0.10123509076744058,
+     "r_rb": -0.15426048565121414,
+     "p_holm": 0.30370527230232175
+    },
+    "Integrated Gradients": {
+     "map": "Integrated Gradients",
+     "mean": -0.0533527852191571,
+     "median": -0.04932197677777969,
+     "lo": -0.0624955523594092,
+     "hi": -0.044214318751036805,
+     "p": 6.457903622011403e-18,
+     "r_rb": -0.8117439293598234,
+     "p_holm": 3.228951811005701e-17
+    },
+    "GradientSHAP": {
+     "map": "GradientSHAP",
+     "mean": -0.04914204315209948,
+     "median": -0.04878689026496713,
+     "lo": -0.05793165028015922,
+     "hi": -0.041036986956921456,
+     "p": 7.444064979160483e-19,
+     "r_rb": -0.8347019867549669,
+     "p_holm": 4.46643898749629e-18
+    }
+   },
+   "ci_width_ratio_mean": 1.1505140434946963,
+   "n_sig_pairs": 12
+  }
+ },
+ "weighting": {
+  "cxr": {
+   "0.0": {
+    "means": {
+     "Grad-CAM": 0.0327558086357903,
+     "HiResCAM": 0.04438325235248165,
+     "Grad-CAM++": 0.05459189124064743,
+     "Score-CAM": 0.05336727231543568,
+     "Integrated Gradients": 0.021521513945785515,
+     "GradientSHAP": 0.0158979769781919,
+     "Random": 0.006653119581871903,
+     "Centre bias": 0.0504834431696541,
+     "Sobel edge": 0.006465096433785984
+    },
+    "order": [
+     "Grad-CAM++",
+     "Score-CAM",
+     "Centre bias",
+     "HiResCAM",
+     "Grad-CAM",
+     "Integrated Gradients",
+     "GradientSHAP",
+     "Random",
+     "Sobel edge"
+    ],
+    "top": "Grad-CAM++",
+    "centre_rank": 3,
+    "n_methods_above_centre_mean": 2,
+    "n_methods_sig_above_centre": 0,
+    "sig_above": [],
+    "method_order": [
+     "Grad-CAM++",
+     "Score-CAM",
+     "HiResCAM",
+     "Grad-CAM",
+     "Integrated Gradients",
+     "GradientSHAP"
+    ],
+    "kendall_vs_equal": 0.4666666666666666
+   },
+   "0.25": {
+    "means": {
+     "Grad-CAM": 0.17184970687853274,
+     "HiResCAM": 0.1822897658583951,
+     "Grad-CAM++": 0.17784627027449498,
+     "Score-CAM": 0.17684721874406828,
+     "Integrated Gradients": 0.15168941175360418,
+     "GradientSHAP": 0.1446748367957963,
+     "Random": 0.13521723051193996,
+     "Centre bias": 0.17126366726529582,
+     "Sobel edge": 0.1304372165162431
+    },
+    "order": [
+     "HiResCAM",
+     "Grad-CAM++",
+     "Score-CAM",
+     "Grad-CAM",
+     "Centre bias",
+     "Integrated Gradients",
+     "GradientSHAP",
+     "Random",
+     "Sobel edge"
+    ],
+    "top": "HiResCAM",
+    "centre_rank": 5,
+    "n_methods_above_centre_mean": 4,
+    "n_methods_sig_above_centre": 1,
+    "sig_above": [
+     "HiResCAM"
+    ],
+    "method_order": [
+     "HiResCAM",
+     "Grad-CAM++",
+     "Score-CAM",
+     "Grad-CAM",
+     "Integrated Gradients",
+     "GradientSHAP"
+    ],
+    "kendall_vs_equal": 0.7333333333333333
+   },
+   "0.5": {
+    "means": {
+     "Grad-CAM": 0.31094360512127517,
+     "HiResCAM": 0.3201962793643085,
+     "Grad-CAM++": 0.3011006493083425,
+     "Score-CAM": 0.30032716517270086,
+     "Integrated Gradients": 0.28185730956142285,
+     "GradientSHAP": 0.27345169661340063,
+     "Random": 0.26378134144200804,
+     "Centre bias": 0.29204389136093756,
+     "Sobel edge": 0.25440933659870024
+    },
+    "order": [
+     "HiResCAM",
+     "Grad-CAM",
+     "Grad-CAM++",
+     "Score-CAM",
+     "Centre bias",
+     "Integrated Gradients",
+     "GradientSHAP",
+     "Random",
+     "Sobel edge"
+    ],
+    "top": "HiResCAM",
+    "centre_rank": 5,
+    "n_methods_above_centre_mean": 4,
+    "n_methods_sig_above_centre": 4,
+    "sig_above": [
+     "Grad-CAM",
+     "HiResCAM",
+     "Grad-CAM++",
+     "Score-CAM"
+    ],
+    "method_order": [
+     "HiResCAM",
+     "Grad-CAM",
+     "Grad-CAM++",
+     "Score-CAM",
+     "Integrated Gradients",
+     "GradientSHAP"
+    ],
+    "kendall_vs_equal": 0.9999999999999999
+   },
+   "0.75": {
+    "means": {
+     "Grad-CAM": 0.45003750336401765,
+     "HiResCAM": 0.45810279287022204,
+     "Grad-CAM++": 0.42435502834219,
+     "Score-CAM": 0.4238071116013335,
+     "Integrated Gradients": 0.4120252073692416,
+     "GradientSHAP": 0.402228556431005,
+     "Random": 0.39234545237207613,
+     "Centre bias": 0.4128241154565792,
+     "Sobel edge": 0.37838145668115736
+    },
+    "order": [
+     "HiResCAM",
+     "Grad-CAM",
+     "Grad-CAM++",
+     "Score-CAM",
+     "Centre bias",
+     "Integrated Gradients",
+     "GradientSHAP",
+     "Random",
+     "Sobel edge"
+    ],
+    "top": "HiResCAM",
+    "centre_rank": 5,
+    "n_methods_above_centre_mean": 4,
+    "n_methods_sig_above_centre": 4,
+    "sig_above": [
+     "Grad-CAM",
+     "HiResCAM",
+     "Grad-CAM++",
+     "Score-CAM"
+    ],
+    "method_order": [
+     "HiResCAM",
+     "Grad-CAM",
+     "Grad-CAM++",
+     "Score-CAM",
+     "Integrated Gradients",
+     "GradientSHAP"
+    ],
+    "kendall_vs_equal": 0.9999999999999999
+   },
+   "0.8": {
+    "means": {
+     "Grad-CAM": 0.4778562830125662,
+     "HiResCAM": 0.48568409557140474,
+     "Grad-CAM++": 0.4490059041489596,
+     "Score-CAM": 0.4485031008870599,
+     "Integrated Gradients": 0.4380587869308052,
+     "GradientSHAP": 0.42798392839452587,
+     "Random": 0.4180582745580897,
+     "Centre bias": 0.4369801602757076,
+     "Sobel edge": 0.4031758806976488
+    },
+    "order": [
+     "HiResCAM",
+     "Grad-CAM",
+     "Grad-CAM++",
+     "Score-CAM",
+     "Integrated Gradients",
+     "Centre bias",
+     "GradientSHAP",
+     "Random",
+     "Sobel edge"
+    ],
+    "top": "HiResCAM",
+    "centre_rank": 6,
+    "n_methods_above_centre_mean": 5,
+    "n_methods_sig_above_centre": 4,
+    "sig_above": [
+     "Grad-CAM",
+     "HiResCAM",
+     "Grad-CAM++",
+     "Score-CAM"
+    ],
+    "method_order": [
+     "HiResCAM",
+     "Grad-CAM",
+     "Grad-CAM++",
+     "Score-CAM",
+     "Integrated Gradients",
+     "GradientSHAP"
+    ],
+    "kendall_vs_equal": 0.9999999999999999
+   },
+   "1.0": {
+    "means": {
+     "Grad-CAM": 0.58913140160676,
+     "HiResCAM": 0.5960093063761355,
+     "Grad-CAM++": 0.5476094073760376,
+     "Score-CAM": 0.547287058029966,
+     "Integrated Gradients": 0.5421931051770601,
+     "GradientSHAP": 0.5310054162486094,
+     "Random": 0.5209095633021441,
+     "Centre bias": 0.533604339552221,
+     "Sobel edge": 0.5023535767636145
+    },
+    "order": [
+     "HiResCAM",
+     "Grad-CAM",
+     "Grad-CAM++",
+     "Score-CAM",
+     "Integrated Gradients",
+     "Centre bias",
+     "GradientSHAP",
+     "Random",
+     "Sobel edge"
+    ],
+    "top": "HiResCAM",
+    "centre_rank": 6,
+    "n_methods_above_centre_mean": 5,
+    "n_methods_sig_above_centre": 4,
+    "sig_above": [
+     "Grad-CAM",
+     "HiResCAM",
+     "Grad-CAM++",
+     "Score-CAM"
+    ],
+    "method_order": [
+     "HiResCAM",
+     "Grad-CAM",
+     "Grad-CAM++",
+     "Score-CAM",
+     "Integrated Gradients",
+     "GradientSHAP"
+    ],
+    "kendall_vs_equal": 0.9999999999999999
+   }
+  },
+  "isic": {
+   "0.0": {
+    "means": {
+     "Grad-CAM": 0.2533610479814689,
+     "HiResCAM": 0.16675146096062907,
+     "Grad-CAM++": 0.3472836111958927,
+     "Score-CAM": 0.33232991191275507,
+     "Integrated Gradients": 0.1758455461425471,
+     "GradientSHAP": 0.17513487224580118,
+     "Random": 0.07068248247297867,
+     "Centre bias": 0.44098790415390887,
+     "Sobel edge": 0.10657699812727281
+    },
+    "order": [
+     "Centre bias",
+     "Grad-CAM++",
+     "Score-CAM",
+     "Grad-CAM",
+     "Integrated Gradients",
+     "GradientSHAP",
+     "HiResCAM",
+     "Sobel edge",
+     "Random"
+    ],
+    "top": "Centre bias",
+    "centre_rank": 1,
+    "n_methods_above_centre_mean": 0,
+    "n_methods_sig_above_centre": 0,
+    "sig_above": [],
+    "method_order": [
+     "Grad-CAM++",
+     "Score-CAM",
+     "Grad-CAM",
+     "Integrated Gradients",
+     "GradientSHAP",
+     "HiResCAM"
+    ],
+    "kendall_vs_equal": 0.4666666666666666
+   },
+   "0.25": {
+    "means": {
+     "Grad-CAM": 0.3375235269256179,
+     "HiResCAM": 0.27405513136031373,
+     "Grad-CAM++": 0.40438932131306143,
+     "Score-CAM": 0.3916891465066897,
+     "Integrated Gradients": 0.27044801022407006,
+     "GradientSHAP": 0.2712752788160127,
+     "Random": 0.18040127087771132,
+     "Centre bias": 0.46940612673786786,
+     "Sobel edge": 0.21179715188204085
+    },
+    "order": [
+     "Centre bias",
+     "Grad-CAM++",
+     "Score-CAM",
+     "Grad-CAM",
+     "HiResCAM",
+     "GradientSHAP",
+     "Integrated Gradients",
+     "Sobel edge",
+     "Random"
+    ],
+    "top": "Centre bias",
+    "centre_rank": 1,
+    "n_methods_above_centre_mean": 0,
+    "n_methods_sig_above_centre": 0,
+    "sig_above": [],
+    "method_order": [
+     "Grad-CAM++",
+     "Score-CAM",
+     "Grad-CAM",
+     "HiResCAM",
+     "GradientSHAP",
+     "Integrated Gradients"
+    ],
+    "kendall_vs_equal": 0.8666666666666666
+   },
+   "0.5": {
+    "means": {
+     "Grad-CAM": 0.4216860058697668,
+     "HiResCAM": 0.38135880175999837,
+     "Grad-CAM++": 0.4614950314302302,
+     "Score-CAM": 0.4510483811006243,
+     "Integrated Gradients": 0.36505047430559295,
+     "GradientSHAP": 0.3674156853862243,
+     "Random": 0.29012005928244394,
+     "Centre bias": 0.49782434932182695,
+     "Sobel edge": 0.31701730563680885
+    },
+    "order": [
+     "Centre bias",
+     "Grad-CAM++",
+     "Score-CAM",
+     "Grad-CAM",
+     "HiResCAM",
+     "GradientSHAP",
+     "Integrated Gradients",
+     "Sobel edge",
+     "Random"
+    ],
+    "top": "Centre bias",
+    "centre_rank": 1,
+    "n_methods_above_centre_mean": 0,
+    "n_methods_sig_above_centre": 0,
+    "sig_above": [],
+    "method_order": [
+     "Grad-CAM++",
+     "Score-CAM",
+     "Grad-CAM",
+     "HiResCAM",
+     "GradientSHAP",
+     "Integrated Gradients"
+    ],
+    "kendall_vs_equal": 0.8666666666666666
+   },
+   "0.75": {
+    "means": {
+     "Grad-CAM": 0.5058484848139158,
+     "HiResCAM": 0.48866247215968306,
+     "Grad-CAM++": 0.5186007415473988,
+     "Score-CAM": 0.5104076156945588,
+     "Integrated Gradients": 0.4596529383871159,
+     "GradientSHAP": 0.4635560919564358,
+     "Random": 0.39983884768717665,
+     "Centre bias": 0.5262425719057859,
+     "Sobel edge": 0.4222374593915769
+    },
+    "order": [
+     "Centre bias",
+     "Grad-CAM++",
+     "Score-CAM",
+     "Grad-CAM",
+     "HiResCAM",
+     "GradientSHAP",
+     "Integrated Gradients",
+     "Sobel edge",
+     "Random"
+    ],
+    "top": "Centre bias",
+    "centre_rank": 1,
+    "n_methods_above_centre_mean": 0,
+    "n_methods_sig_above_centre": 0,
+    "sig_above": [],
+    "method_order": [
+     "Grad-CAM++",
+     "Score-CAM",
+     "Grad-CAM",
+     "HiResCAM",
+     "GradientSHAP",
+     "Integrated Gradients"
+    ],
+    "kendall_vs_equal": 0.8666666666666666
+   },
+   "0.8": {
+    "means": {
+     "Grad-CAM": 0.5226809806027455,
+     "HiResCAM": 0.5101232062396199,
+     "Grad-CAM++": 0.5300218835708327,
+     "Score-CAM": 0.5222794626133458,
+     "Integrated Gradients": 0.4785734312034206,
+     "GradientSHAP": 0.4827841732704781,
+     "Random": 0.42178260536812323,
+     "Centre bias": 0.5319262164225775,
+     "Sobel edge": 0.4432814901425305
+    },
+    "order": [
+     "Centre bias",
+     "Grad-CAM++",
+     "Grad-CAM",
+     "Score-CAM",
+     "HiResCAM",
+     "GradientSHAP",
+     "Integrated Gradients",
+     "Sobel edge",
+     "Random"
+    ],
+    "top": "Centre bias",
+    "centre_rank": 1,
+    "n_methods_above_centre_mean": 0,
+    "n_methods_sig_above_centre": 0,
+    "sig_above": [],
+    "method_order": [
+     "Grad-CAM++",
+     "Grad-CAM",
+     "Score-CAM",
+     "HiResCAM",
+     "GradientSHAP",
+     "Integrated Gradients"
+    ],
+    "kendall_vs_equal": 0.9999999999999999
+   },
+   "1.0": {
+    "means": {
+     "Grad-CAM": 0.5900109637580647,
+     "HiResCAM": 0.5959661425593676,
+     "Grad-CAM++": 0.5757064516645676,
+     "Score-CAM": 0.5697668502884935,
+     "Integrated Gradients": 0.5542554024686389,
+     "GradientSHAP": 0.5596964985266474,
+     "Random": 0.5095576360919093,
+     "Centre bias": 0.5546607944897448,
+     "Sobel edge": 0.5274576131463449
+    },
+    "order": [
+     "HiResCAM",
+     "Grad-CAM",
+     "Grad-CAM++",
+     "Score-CAM",
+     "GradientSHAP",
+     "Centre bias",
+     "Integrated Gradients",
+     "Sobel edge",
+     "Random"
+    ],
+    "top": "HiResCAM",
+    "centre_rank": 6,
+    "n_methods_above_centre_mean": 5,
+    "n_methods_sig_above_centre": 4,
+    "sig_above": [
+     "Grad-CAM",
+     "HiResCAM",
+     "Grad-CAM++",
+     "Score-CAM"
+    ],
+    "method_order": [
+     "HiResCAM",
+     "Grad-CAM",
+     "Grad-CAM++",
+     "Score-CAM",
+     "GradientSHAP",
+     "Integrated Gradients"
+    ],
+    "kendall_vs_equal": 0.4666666666666666
+   }
+  }
+ },
+ "per_finding": {
+  "rows": [
+   {
+    "cls": "Atelectasis",
+    "map": "Grad-CAM",
+    "n_images": 12,
+    "mean": 0.019706481360702386,
+    "lo": 0.0010606325248770038,
+    "hi": 0.04528801828150302,
+    "p": 0.1484375,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Atelectasis",
+    "map": "HiResCAM",
+    "n_images": 12,
+    "mean": 0.009683269996167749,
+    "lo": -0.0011613200603691014,
+    "hi": 0.02979514442976429,
+    "p": 0.3828125,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Atelectasis",
+    "map": "Grad-CAM++",
+    "n_images": 12,
+    "mean": 0.019473639303793238,
+    "lo": -0.010165051560027854,
+    "hi": 0.06626184871065535,
+    "p": 0.578125,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Atelectasis",
+    "map": "Score-CAM",
+    "n_images": 12,
+    "mean": 0.02365512949448173,
+    "lo": -0.009337688823118724,
+    "hi": 0.0757474364287027,
+    "p": 0.21875,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Atelectasis",
+    "map": "Integrated Gradients",
+    "n_images": 12,
+    "mean": -0.0005256077799087364,
+    "lo": -0.007779855539415624,
+    "hi": 0.0042535294505859035,
+    "p": 0.083984375,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Atelectasis",
+    "map": "GradientSHAP",
+    "n_images": 12,
+    "mean": -0.00011837872781995187,
+    "lo": -0.009455337602855432,
+    "hi": 0.008466475440010017,
+    "p": 0.240234375,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Calcification",
+    "map": "Grad-CAM",
+    "n_images": 12,
+    "mean": 0.0004942312289771625,
+    "lo": 0.0,
+    "hi": 0.0014699807451567625,
+    "p": 0.5,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Calcification",
+    "map": "HiResCAM",
+    "n_images": 12,
+    "mean": 0.0016613503455608707,
+    "lo": 0.0,
+    "hi": 0.0049840510366826124,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Calcification",
+    "map": "Grad-CAM++",
+    "n_images": 12,
+    "mean": 0.0027259835279071047,
+    "lo": 0.0,
+    "hi": 0.007335553484707317,
+    "p": 0.25,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Calcification",
+    "map": "Score-CAM",
+    "n_images": 12,
+    "mean": 0.001974639030860308,
+    "lo": 0.0,
+    "hi": 0.005143095422343937,
+    "p": 0.25,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Calcification",
+    "map": "Integrated Gradients",
+    "n_images": 12,
+    "mean": 1.0743828109231797e-05,
+    "lo": 0.0,
+    "hi": 2.2286981873218005e-05,
+    "p": 0.25,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Calcification",
+    "map": "GradientSHAP",
+    "n_images": 12,
+    "mean": 6.6866864698599e-07,
+    "lo": 0.0,
+    "hi": 1.6113231080824685e-06,
+    "p": 0.5,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Cardiomegaly",
+    "map": "Grad-CAM",
+    "n_images": 12,
+    "mean": -0.07242160020050316,
+    "lo": -0.14200991266175278,
+    "hi": -0.008573005332580942,
+    "p": 0.09228515625,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Cardiomegaly",
+    "map": "HiResCAM",
+    "n_images": 12,
+    "mean": 0.008017478703781633,
+    "lo": -0.0633824931983515,
+    "hi": 0.07252717909772066,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Cardiomegaly",
+    "map": "Grad-CAM++",
+    "n_images": 12,
+    "mean": -0.08000680858061773,
+    "lo": -0.1513061860974011,
+    "hi": -0.013148667980999722,
+    "p": 0.06396484375,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Cardiomegaly",
+    "map": "Score-CAM",
+    "n_images": 12,
+    "mean": -0.08698847202331274,
+    "lo": -0.14748516211437718,
+    "hi": -0.03278606389632009,
+    "p": 0.01611328125,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Cardiomegaly",
+    "map": "Integrated Gradients",
+    "n_images": 12,
+    "mean": -0.09346013568795719,
+    "lo": -0.169027826869514,
+    "hi": -0.024066552147795132,
+    "p": 0.0341796875,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Cardiomegaly",
+    "map": "GradientSHAP",
+    "n_images": 12,
+    "mean": -0.1269832568002989,
+    "lo": -0.19411989189161974,
+    "hi": -0.06468426345496818,
+    "p": 0.00048828125,
+    "p_holm": 0.0380859375
+   },
+   {
+    "cls": "Consolidation",
+    "map": "Grad-CAM",
+    "n_images": 12,
+    "mean": 0.04735054185566723,
+    "lo": -0.01032199344971464,
+    "hi": 0.11740336934119228,
+    "p": 0.1015625,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Consolidation",
+    "map": "HiResCAM",
+    "n_images": 12,
+    "mean": 0.017509656175610944,
+    "lo": -0.028013427303135247,
+    "hi": 0.05582159963016611,
+    "p": 0.123046875,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Consolidation",
+    "map": "Grad-CAM++",
+    "n_images": 12,
+    "mean": 0.05545493475560581,
+    "lo": -0.003488786862110256,
+    "hi": 0.13369034350020456,
+    "p": 0.0419921875,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Consolidation",
+    "map": "Score-CAM",
+    "n_images": 12,
+    "mean": 0.04930352152519923,
+    "lo": -0.005353585408607741,
+    "hi": 0.12244240469082808,
+    "p": 0.0322265625,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Consolidation",
+    "map": "Integrated Gradients",
+    "n_images": 12,
+    "mean": -0.01008935674110112,
+    "lo": -0.04794770316035677,
+    "hi": 0.011836371901351513,
+    "p": 0.0341796875,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Consolidation",
+    "map": "GradientSHAP",
+    "n_images": 12,
+    "mean": -0.011235385299331102,
+    "lo": -0.04832576605006448,
+    "hi": 0.010860151752502037,
+    "p": 0.1513671875,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Diffuse Nodule",
+    "map": "Grad-CAM",
+    "n_images": 12,
+    "mean": -0.14838073832295004,
+    "lo": -0.22043755205483223,
+    "hi": -0.07901992757794254,
+    "p": 0.00244140625,
+    "p_holm": 0.185546875
+   },
+   {
+    "cls": "Diffuse Nodule",
+    "map": "HiResCAM",
+    "n_images": 12,
+    "mean": -0.07941403957437641,
+    "lo": -0.13396523012020886,
+    "hi": -0.027592123686210817,
+    "p": 0.0341796875,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Diffuse Nodule",
+    "map": "Grad-CAM++",
+    "n_images": 12,
+    "mean": -0.0032876060564375384,
+    "lo": -0.05452786788795984,
+    "hi": 0.046067895410262856,
+    "p": 0.9697265625,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Diffuse Nodule",
+    "map": "Score-CAM",
+    "n_images": 12,
+    "mean": 0.006130579020100588,
+    "lo": -0.056694581836509474,
+    "hi": 0.06314308620614108,
+    "p": 0.7333984375,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Diffuse Nodule",
+    "map": "Integrated Gradients",
+    "n_images": 12,
+    "mean": -0.12422988750368603,
+    "lo": -0.18121832862553597,
+    "hi": -0.06878106085679359,
+    "p": 0.00341796875,
+    "p_holm": 0.24609375
+   },
+   {
+    "cls": "Diffuse Nodule",
+    "map": "GradientSHAP",
+    "n_images": 12,
+    "mean": -0.13466990679461668,
+    "lo": -0.19080960821721632,
+    "hi": -0.07845273972174156,
+    "p": 0.00244140625,
+    "p_holm": 0.185546875
+   },
+   {
+    "cls": "Effusion",
+    "map": "Grad-CAM",
+    "n_images": 12,
+    "mean": 0.035951285551446055,
+    "lo": 0.0028078264097707584,
+    "hi": 0.09332903482765065,
+    "p": 0.03125,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Effusion",
+    "map": "HiResCAM",
+    "n_images": 12,
+    "mean": 0.03859453342949185,
+    "lo": 0.010453237093509838,
+    "hi": 0.07092818894809266,
+    "p": 0.015625,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Effusion",
+    "map": "Grad-CAM++",
+    "n_images": 12,
+    "mean": 0.030235911800444177,
+    "lo": 0.0018323088317255456,
+    "hi": 0.07732559004970835,
+    "p": 0.015625,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Effusion",
+    "map": "Score-CAM",
+    "n_images": 12,
+    "mean": 0.026836209233856306,
+    "lo": 0.000455793803460591,
+    "hi": 0.07509320689756703,
+    "p": 0.0625,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Effusion",
+    "map": "Integrated Gradients",
+    "n_images": 12,
+    "mean": 0.0077293919874000805,
+    "lo": 0.002271524676427428,
+    "hi": 0.015071544422515957,
+    "p": 0.001953125,
+    "p_holm": 0.150390625
+   },
+   {
+    "cls": "Effusion",
+    "map": "GradientSHAP",
+    "n_images": 12,
+    "mean": 0.003402961746267827,
+    "lo": 0.0005230590746131402,
+    "hi": 0.007046737141143953,
+    "p": 0.0244140625,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Emphysema",
+    "map": "Grad-CAM",
+    "n_images": 12,
+    "mean": -0.13916979168202312,
+    "lo": -0.1953472061340351,
+    "hi": -0.08001765417403373,
+    "p": 0.00244140625,
+    "p_holm": 0.185546875
+   },
+   {
+    "cls": "Emphysema",
+    "map": "HiResCAM",
+    "n_images": 12,
+    "mean": -0.12828904956505674,
+    "lo": -0.194944781941214,
+    "hi": -0.05973141381355993,
+    "p": 0.01220703125,
+    "p_holm": 0.84228515625
+   },
+   {
+    "cls": "Emphysema",
+    "map": "Grad-CAM++",
+    "n_images": 12,
+    "mean": -0.03199575723191506,
+    "lo": -0.06601511630833537,
+    "hi": 0.0047050173771507565,
+    "p": 0.12939453125,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Emphysema",
+    "map": "Score-CAM",
+    "n_images": 12,
+    "mean": -0.0373426391325949,
+    "lo": -0.07993618169371958,
+    "hi": 0.007821165876148596,
+    "p": 0.10986328125,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Emphysema",
+    "map": "Integrated Gradients",
+    "n_images": 12,
+    "mean": -0.1456822755011866,
+    "lo": -0.2155836675411693,
+    "hi": -0.07662209468602671,
+    "p": 0.0048828125,
+    "p_holm": 0.3466796875
+   },
+   {
+    "cls": "Emphysema",
+    "map": "GradientSHAP",
+    "n_images": 12,
+    "mean": -0.17096072337673454,
+    "lo": -0.23121879996587538,
+    "hi": -0.107904945387865,
+    "p": 0.00244140625,
+    "p_holm": 0.185546875
+   },
+   {
+    "cls": "Fibrosis",
+    "map": "Grad-CAM",
+    "n_images": 11,
+    "mean": 0.009185674109193595,
+    "lo": 0.0,
+    "hi": 0.02446334408969787,
+    "p": 0.5,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Fibrosis",
+    "map": "HiResCAM",
+    "n_images": 11,
+    "mean": 0.0033030985110927957,
+    "lo": 2.1780962509445455e-05,
+    "hi": 0.007720441946331611,
+    "p": 0.125,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Fibrosis",
+    "map": "Grad-CAM++",
+    "n_images": 11,
+    "mean": 0.0028686438594772994,
+    "lo": 0.0,
+    "hi": 0.008148528906690258,
+    "p": 0.25,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Fibrosis",
+    "map": "Score-CAM",
+    "n_images": 11,
+    "mean": 0.006155881425944223,
+    "lo": 0.0,
+    "hi": 0.018239748397762878,
+    "p": 0.5,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Fibrosis",
+    "map": "Integrated Gradients",
+    "n_images": 11,
+    "mean": 0.006424121798950702,
+    "lo": 3.994747562920089e-05,
+    "hi": 0.01893837805608097,
+    "p": 0.03125,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Fibrosis",
+    "map": "GradientSHAP",
+    "n_images": 11,
+    "mean": 0.010952223476809141,
+    "lo": 8.135041692088674e-06,
+    "hi": 0.03265044701088642,
+    "p": 0.125,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Fracture",
+    "map": "Grad-CAM",
+    "n_images": 11,
+    "mean": 0.005538023437262845,
+    "lo": 3.3055180114e-05,
+    "hi": 0.013962436361573958,
+    "p": 0.125,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Fracture",
+    "map": "HiResCAM",
+    "n_images": 11,
+    "mean": 0.002956659729569282,
+    "lo": 0.0005157711288789454,
+    "hi": 0.006055152836019064,
+    "p": 0.0625,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Fracture",
+    "map": "Grad-CAM++",
+    "n_images": 11,
+    "mean": 0.0006685922119511997,
+    "lo": 0.0,
+    "hi": 0.00184520686971539,
+    "p": 0.5,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Fracture",
+    "map": "Score-CAM",
+    "n_images": 11,
+    "mean": 0.0024816715549728047,
+    "lo": 0.0,
+    "hi": 0.005891164163699495,
+    "p": 0.25,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Fracture",
+    "map": "Integrated Gradients",
+    "n_images": 11,
+    "mean": 1.3980479595650579e-05,
+    "lo": 0.0,
+    "hi": 3.492784176109304e-05,
+    "p": 0.25,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Fracture",
+    "map": "GradientSHAP",
+    "n_images": 11,
+    "mean": 0.0011750547393365172,
+    "lo": 6.956345086501797e-05,
+    "hi": 0.0028777841879957565,
+    "p": 0.015625,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Mass",
+    "map": "Grad-CAM",
+    "n_images": 11,
+    "mean": -0.0041532736253835694,
+    "lo": -0.013898686856342969,
+    "hi": 0.0014412017513894609,
+    "p": 0.75,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Mass",
+    "map": "HiResCAM",
+    "n_images": 11,
+    "mean": 0.008675107801367578,
+    "lo": -0.01172449260195779,
+    "hi": 0.03408442869180087,
+    "p": 0.359375,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Mass",
+    "map": "Grad-CAM++",
+    "n_images": 11,
+    "mean": 0.020092257466823193,
+    "lo": -7.124468729449646e-06,
+    "hi": 0.042895887604116674,
+    "p": 0.15625,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Mass",
+    "map": "Score-CAM",
+    "n_images": 11,
+    "mean": 0.008237355258572917,
+    "lo": 0.001263764576452914,
+    "hi": 0.01689811970568818,
+    "p": 0.0625,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Mass",
+    "map": "Integrated Gradients",
+    "n_images": 11,
+    "mean": -0.0024728918917295817,
+    "lo": -0.01347826931924009,
+    "hi": 0.004482360865744642,
+    "p": 0.42578125,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Mass",
+    "map": "GradientSHAP",
+    "n_images": 11,
+    "mean": -0.004761353984361406,
+    "lo": -0.014909860370050576,
+    "hi": 0.001544609333306797,
+    "p": 0.431640625,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Nodule",
+    "map": "Grad-CAM",
+    "n_images": 11,
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Nodule",
+    "map": "HiResCAM",
+    "n_images": 11,
+    "mean": 0.04246621727998727,
+    "lo": 0.0,
+    "hi": 0.10808119010663718,
+    "p": 0.25,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Nodule",
+    "map": "Grad-CAM++",
+    "n_images": 11,
+    "mean": 0.009995276107808072,
+    "lo": 0.0,
+    "hi": 0.026428516070459804,
+    "p": 0.5,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Nodule",
+    "map": "Score-CAM",
+    "n_images": 11,
+    "mean": 0.01806262580341442,
+    "lo": 0.0,
+    "hi": 0.05218713090400226,
+    "p": 0.5,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Nodule",
+    "map": "Integrated Gradients",
+    "n_images": 11,
+    "mean": 0.0004059353256924029,
+    "lo": 2.6385641989055235e-06,
+    "hi": 0.0009993104414737187,
+    "p": 0.0625,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Nodule",
+    "map": "GradientSHAP",
+    "n_images": 11,
+    "mean": 0.00012379707314544191,
+    "lo": 1.4014477495692254e-05,
+    "hi": 0.00029987036995141996,
+    "p": 0.015625,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Pleural Thickening",
+    "map": "Grad-CAM",
+    "n_images": 11,
+    "mean": 0.0274137282878567,
+    "lo": 0.002753434165465368,
+    "hi": 0.06418617653074571,
+    "p": 0.25,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Pleural Thickening",
+    "map": "HiResCAM",
+    "n_images": 11,
+    "mean": 0.002654504651851071,
+    "lo": 5.720469011294134e-05,
+    "hi": 0.0072977357047793795,
+    "p": 0.0625,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Pleural Thickening",
+    "map": "Grad-CAM++",
+    "n_images": 11,
+    "mean": 0.02988457988148409,
+    "lo": 0.0,
+    "hi": 0.06866654329101611,
+    "p": 0.25,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Pleural Thickening",
+    "map": "Score-CAM",
+    "n_images": 11,
+    "mean": 0.02068733498599895,
+    "lo": 0.0007528703180877092,
+    "hi": 0.05463384673863308,
+    "p": 0.25,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Pleural Thickening",
+    "map": "Integrated Gradients",
+    "n_images": 11,
+    "mean": 0.00019608131125607356,
+    "lo": 5.73816475764453e-06,
+    "hi": 0.0004507517385297269,
+    "p": 0.0625,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Pleural Thickening",
+    "map": "GradientSHAP",
+    "n_images": 11,
+    "mean": 0.0009756261796488226,
+    "lo": 9.188907099283695e-05,
+    "hi": 0.00231511279338398,
+    "p": 0.0078125,
+    "p_holm": 0.546875
+   },
+   {
+    "cls": "Pneumothorax",
+    "map": "Grad-CAM",
+    "n_images": 11,
+    "mean": 6.038437512787272e-05,
+    "lo": 0.0,
+    "hi": 0.00018115312538361818,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Pneumothorax",
+    "map": "HiResCAM",
+    "n_images": 11,
+    "mean": 0.0010183195979478774,
+    "lo": 0.0,
+    "hi": 0.003054958793843632,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Pneumothorax",
+    "map": "Grad-CAM++",
+    "n_images": 11,
+    "mean": 0.0005873450564233808,
+    "lo": 0.0,
+    "hi": 0.0016981250761485425,
+    "p": 0.5,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Pneumothorax",
+    "map": "Score-CAM",
+    "n_images": 11,
+    "mean": 0.0016248369787468483,
+    "lo": 0.0,
+    "hi": 0.004874510936240545,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Pneumothorax",
+    "map": "Integrated Gradients",
+    "n_images": 11,
+    "mean": 3.969526711445239e-05,
+    "lo": -4.6766347832756697e-05,
+    "hi": 0.00015510314704565906,
+    "p": 0.625,
+    "p_holm": 1.0
+   },
+   {
+    "cls": "Pneumothorax",
+    "map": "GradientSHAP",
+    "n_images": 11,
+    "mean": 0.0005299541779038986,
+    "lo": -0.00015699467330538937,
+    "hi": 0.0014373343209599784,
+    "p": 0.3125,
+    "p_holm": 1.0
+   }
+  ],
+  "n_tests": 78,
+  "n_sig_holm_pos": 0,
+  "n_sig_holm_neg": 1,
+  "n_ci_above_zero": 21,
+  "n_classes": 13,
+  "n_classes_best_mean_pos": 12,
+  "split_half": {
+   "insample_margin": 0.0195557432093593,
+   "heldout_margin": 0.007952401280732067,
+   "frac_heldout_positive": 0.703
+  }
+ },
+ "seeds": {
+  "cxr": {
+   "seeds": {
+    "seed 42 (main)": {
+     "n": 150,
+     "margins": {
+      "Grad-CAM": {
+       "mean": -0.013920079289957296,
+       "lo": -0.030756274007818725,
+       "hi": 0.0030174472847195374
+      },
+      "HiResCAM": {
+       "mean": -0.00857577590247124,
+       "lo": -0.022373844038411476,
+       "hi": 0.004970842450090976
+      },
+      "Grad-CAM++": {
+       "mean": 0.01023876970078683,
+       "lo": -0.004091950648274557,
+       "hi": 0.0257405653804677
+      },
+      "Score-CAM": {
+       "mean": 0.006610529271217163,
+       "lo": -0.008299685460103314,
+       "hi": 0.0232418794054629
+      },
+      "Integrated Gradients": {
+       "mean": -0.029975082879246263,
+       "lo": -0.0434177596014156,
+       "hi": -0.017197564093956785
+      },
+      "GradientSHAP": {
+       "mean": -0.028366563434882242,
+       "lo": -0.04111545401865508,
+       "hi": -0.016717746690657863
+      }
+     },
+     "best": "Grad-CAM++",
+     "n_sig_above": 0,
+     "cfs_order": [
+      "Grad-CAM++",
+      "Score-CAM",
+      "HiResCAM",
+      "Grad-CAM",
+      "GradientSHAP",
+      "Integrated Gradients"
+     ]
+    },
+    "seed 104": {
+     "n": 50,
+     "margins": {
+      "Grad-CAM": {
+       "mean": -0.008303955102511041,
+       "lo": -0.04488143730214203,
+       "hi": 0.028593317378342732
+      },
+      "HiResCAM": {
+       "mean": 0.0031723663978568267,
+       "lo": -0.021237665217727165,
+       "hi": 0.02879749880760962
+      },
+      "Grad-CAM++": {
+       "mean": 0.02158754423022068,
+       "lo": -0.00712653756760648,
+       "hi": 0.05921975893126808
+      },
+      "Score-CAM": {
+       "mean": 0.015055715999415954,
+       "lo": -0.012266146686491904,
+       "hi": 0.048871122484037605
+      },
+      "Integrated Gradients": {
+       "mean": -0.03411591367384972,
+       "lo": -0.06223890091043329,
+       "hi": -0.008830036827008106
+      },
+      "GradientSHAP": {
+       "mean": -0.03579852789487004,
+       "lo": -0.06250806709493033,
+       "hi": -0.012602844354469383
+      }
+     },
+     "best": "Grad-CAM++",
+     "n_sig_above": 0,
+     "cfs_order": [
+      "Grad-CAM++",
+      "Score-CAM",
+      "HiResCAM",
+      "Grad-CAM",
+      "Integrated Gradients",
+      "GradientSHAP"
+     ]
+    },
+    "seed 105": {
+     "n": 50,
+     "margins": {
+      "Grad-CAM": {
+       "mean": -0.02957833984124641,
+       "lo": -0.06548269733829853,
+       "hi": 0.005316522394686379
+      },
+      "HiResCAM": {
+       "mean": -0.008931878411699162,
+       "lo": -0.03782302710203335,
+       "hi": 0.019729941117693994
+      },
+      "Grad-CAM++": {
+       "mean": -0.010849477513600714,
+       "lo": -0.041698961642107076,
+       "hi": 0.02173197315809985
+      },
+      "Score-CAM": {
+       "mean": -0.005713384327953233,
+       "lo": -0.039744043326178834,
+       "hi": 0.028816198506106113
+      },
+      "Integrated Gradients": {
+       "mean": -0.035106905493128525,
+       "lo": -0.061965568917832725,
+       "hi": -0.008623562267362004
+      },
+      "GradientSHAP": {
+       "mean": -0.038046627879699826,
+       "lo": -0.06736911456577752,
+       "hi": -0.015038796267939561
+      }
+     },
+     "best": "Score-CAM",
+     "n_sig_above": 0,
+     "cfs_order": [
+      "Score-CAM",
+      "HiResCAM",
+      "Grad-CAM++",
+      "Grad-CAM",
+      "Integrated Gradients",
+      "GradientSHAP"
+     ]
+    }
+   },
+   "kendall_between_seeds": [
+    0.8666666666666666,
+    0.6,
+    0.7333333333333333
+   ]
+  },
+  "isic": {
+   "seeds": {
+    "seed 42 (main)": {
+     "n": 150,
+     "margins": {
+      "Grad-CAM": {
+       "mean": -0.22269955067703326,
+       "lo": -0.26041080055411725,
+       "hi": -0.1836971874772335
+      },
+      "HiResCAM": {
+       "mean": -0.29400233839487333,
+       "lo": -0.3258324901779938,
+       "hi": -0.2613895599533511
+      },
+      "Grad-CAM++": {
+       "mean": -0.13873426371491537,
+       "lo": -0.18467129528536694,
+       "hi": -0.09297190568107759
+      },
+      "Score-CAM": {
+       "mean": -0.1245239833743173,
+       "lo": -0.16380712494746677,
+       "hi": -0.08503666387684582
+      },
+      "Integrated Gradients": {
+       "mean": -0.22037170679851115,
+       "lo": -0.25441616705345443,
+       "hi": -0.18634946913378087
+      },
+      "GradientSHAP": {
+       "mean": -0.25817508087474245,
+       "lo": -0.285860900596138,
+       "hi": -0.23302240628939658
+      }
+     },
+     "best": "Score-CAM",
+     "n_sig_above": 0,
+     "cfs_order": [
+      "Score-CAM",
+      "Grad-CAM++",
+      "Integrated Gradients",
+      "Grad-CAM",
+      "GradientSHAP",
+      "HiResCAM"
+     ]
+    },
+    "seed 104": {
+     "n": 50,
+     "margins": {
+      "Grad-CAM": {
+       "mean": -0.29943714677977684,
+       "lo": -0.36330098843270775,
+       "hi": -0.23175553913367944
+      },
+      "HiResCAM": {
+       "mean": -0.3081741878512819,
+       "lo": -0.3541231427216092,
+       "hi": -0.26168337632590305
+      },
+      "Grad-CAM++": {
+       "mean": -0.2097475455630594,
+       "lo": -0.2777466931566904,
+       "hi": -0.14017117197985618
+      },
+      "Score-CAM": {
+       "mean": -0.20379428254562917,
+       "lo": -0.2621803376634031,
+       "hi": -0.14416587195523792
+      },
+      "Integrated Gradients": {
+       "mean": -0.21470888796460252,
+       "lo": -0.2704662840433525,
+       "hi": -0.15610388833003735
+      },
+      "GradientSHAP": {
+       "mean": -0.2871923712741425,
+       "lo": -0.3352372958385782,
+       "hi": -0.24026496141918746
+      }
+     },
+     "best": "Score-CAM",
+     "n_sig_above": 0,
+     "cfs_order": [
+      "Score-CAM",
+      "Grad-CAM++",
+      "Integrated Gradients",
+      "GradientSHAP",
+      "Grad-CAM",
+      "HiResCAM"
+     ]
+    },
+    "seed 105": {
+     "n": 50,
+     "margins": {
+      "Grad-CAM": {
+       "mean": -0.28384777763040037,
+       "lo": -0.3417582396790497,
+       "hi": -0.2213180021929909
+      },
+      "HiResCAM": {
+       "mean": -0.2841988585643859,
+       "lo": -0.33675454119787457,
+       "hi": -0.2310223245152386
+      },
+      "Grad-CAM++": {
+       "mean": -0.21112663024518824,
+       "lo": -0.277106251823062,
+       "hi": -0.14847550729873962
+      },
+      "Score-CAM": {
+       "mean": -0.1486946642092091,
+       "lo": -0.20533327270745816,
+       "hi": -0.09152097591999597
+      },
+      "Integrated Gradients": {
+       "mean": -0.21932226812384,
+       "lo": -0.27564695208396517,
+       "hi": -0.1593467695551199
+      },
+      "GradientSHAP": {
+       "mean": -0.2746320847194069,
+       "lo": -0.32593193966340067,
+       "hi": -0.2295533590949378
+      }
+     },
+     "best": "Score-CAM",
+     "n_sig_above": 0,
+     "cfs_order": [
+      "Score-CAM",
+      "Grad-CAM++",
+      "Integrated Gradients",
+      "GradientSHAP",
+      "Grad-CAM",
+      "HiResCAM"
+     ]
+    }
+   },
+   "kendall_between_seeds": [
+    0.8666666666666666,
+    0.8666666666666666,
+    0.9999999999999999
+   ]
+  }
+ }
+}

@@ -1,0 +1,19 @@
+\begin{tabular}{@{}llccc@{}}
+\toprule
+Data & Classifier & AUROC & Best: margin [95\% CI] & $n_{>0}$ \\
+\midrule
+CXR & ResNet-18, seed 42 & 0.826 & GC{+}{+}: $+0.010$ [$-0.005$, $+0.025$] & 0 \\
+CXR & EfficientNet-B0, seed 42 & 0.817 & Score: $-0.001$ [$-0.012$, $+0.011$] & 0 \\
+CXR & ResNet-18, seed 43 & 0.821 & GC{+}{+}: $+0.009$ [$-0.007$, $+0.025$] & 0 \\
+CXR & ResNet-18, seed 44 & 0.821 & HiRes: $0.000$ [$-0.015$, $+0.015$] & 0 \\
+CXR & ResNet-18, seed 42 rerun & 0.835 & GC{+}{+}: $+0.009$ [$-0.006$, $+0.023$] & 0 \\
+CXR & ViT-Tiny, seed 42 & 0.800 & HiRes: $-0.009$ [$-0.022$, $+0.002$] & 0 \\
+CXR & ResNet-18, $224\times224$ & 0.836 & Score: $+0.010$ [$-0.007$, $+0.029$] & 0 \\
+\midrule
+ISIC & ResNet-18, seed 42 & 0.860 & Score: $-0.125$ [$-0.165$, $-0.085$] & 0 \\
+ISIC & EfficientNet-B0, seed 42 & 0.857 & GC{+}{+}: $-0.049$ [$-0.082$, $-0.015$] & 0 \\
+ISIC & ResNet-18, seed 43 & 0.844 & Score: $-0.178$ [$-0.214$, $-0.143$] & 0 \\
+ISIC & ResNet-18, seed 44 & 0.843 & GC{+}{+}: $-0.092$ [$-0.133$, $-0.049$] & 0 \\
+ISIC & ViT-Tiny, seed 42 & 0.827 & HiRes: $-0.266$ [$-0.300$, $-0.233$] & 0 \\
+\bottomrule
+\end{tabular}

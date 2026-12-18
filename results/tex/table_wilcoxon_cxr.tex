@@ -1,0 +1,21 @@
+\begin{tabular}{lcccc}
+\toprule
+Pair & Median $\Delta$ & Cliff's $\delta$ & $p_{\mathrm{Holm}}$ & Sig. \\
+\midrule
+HiResCAM vs.\ GradientSHAP & +0.045 & +0.45 & $<10^{-6}$ & yes \\
+HiResCAM vs.\ Integrated Gradients & +0.037 & +0.36 & $<10^{-6}$ & yes \\
+Grad-CAM vs.\ GradientSHAP & +0.044 & +0.39 & $<10^{-6}$ & yes \\
+Grad-CAM vs.\ Integrated Gradients & +0.033 & +0.29 & $<10^{-6}$ & yes \\
+HiResCAM vs.\ Score-CAM & +0.033 & +0.27 & $<10^{-6}$ & yes \\
+HiResCAM vs.\ Grad-CAM{+}{+} & +0.026 & +0.27 & $<10^{-6}$ & yes \\
+Grad-CAM vs.\ Grad-CAM{+}{+} & +0.013 & +0.21 & $<10^{-6}$ & yes \\
+Grad-CAM vs.\ Score-CAM & +0.015 & +0.21 & $<10^{-6}$ & yes \\
+Grad-CAM{+}{+} vs.\ GradientSHAP & +0.016 & +0.14 & $<10^{-6}$ & yes \\
+Score-CAM vs.\ GradientSHAP & +0.016 & +0.14 & $4.73\times 10^{-6}$ & yes \\
+Integrated Gradients vs.\ GradientSHAP & +0.007 & +0.09 & $3.67\times 10^{-2}$ & yes \\
+Grad-CAM{+}{+} vs.\ Integrated Gradients & +0.005 & +0.06 & $4.66\times 10^{-2}$ & yes \\
+Grad-CAM vs.\ HiResCAM & -0.007 & -0.07 & $1.07\times 10^{-1}$ & no \\
+Score-CAM vs.\ Integrated Gradients & +0.005 & +0.06 & $1.07\times 10^{-1}$ & no \\
+Grad-CAM{+}{+} vs.\ Score-CAM & +0.000 & 0.00 & $4.38\times 10^{-1}$ & no \\
+\bottomrule
+\end{tabular}

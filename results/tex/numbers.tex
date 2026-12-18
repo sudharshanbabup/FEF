@@ -1,0 +1,196 @@
+\newcommand{\BestCxr}{HiResCAM}
+\newcommand{\WorstCxr}{GradientSHAP}
+\newcommand{\BestCxrScore}{0.486}
+\newcommand{\WorstCxrScore}{0.428}
+\newcommand{\BestCxrLo}{0.478}
+\newcommand{\BestCxrHi}{0.494}
+\newcommand{\NCxr}{300}
+\newcommand{\CGradCAMCxr}{0.478}
+\newcommand{\CHiResCAMCxr}{0.486}
+\newcommand{\CGradCAMppCxr}{0.449}
+\newcommand{\CScoreCAMCxr}{0.449}
+\newcommand{\CIGCxr}{0.438}
+\newcommand{\CGradSHAPCxr}{0.428}
+\newcommand{\CNoiseCxr}{0.418}
+\newcommand{\CCenterCxr}{0.437}
+\newcommand{\CSobelCxr}{0.403}
+\newcommand{\BestBaseCxr}{Center prior}
+\newcommand{\BestBaseCxrScore}{0.437}
+\newcommand{\WorstOverBaseCxr}{\ensuremath{-}2.1}
+\newcommand{\NSigCxr}{12}
+\newcommand{\NPairsCxr}{15}
+\newcommand{\BonfThreshCxr}{3.33\times 10^{-3}}
+\newcommand{\AggAgreeCxr}{the same}
+\newcommand{\AggTopsCxr}{HiResCAM}
+\newcommand{\BestIsic}{Grad-CAM{+}{+}}
+\newcommand{\WorstIsic}{Integrated Gradients}
+\newcommand{\BestIsicScore}{0.530}
+\newcommand{\WorstIsicScore}{0.479}
+\newcommand{\BestIsicLo}{0.519}
+\newcommand{\BestIsicHi}{0.541}
+\newcommand{\NIsic}{300}
+\newcommand{\CGradCAMIsic}{0.523}
+\newcommand{\CHiResCAMIsic}{0.510}
+\newcommand{\CGradCAMppIsic}{0.530}
+\newcommand{\CScoreCAMIsic}{0.522}
+\newcommand{\CIGIsic}{0.479}
+\newcommand{\CGradSHAPIsic}{0.483}
+\newcommand{\CNoiseIsic}{0.422}
+\newcommand{\CCenterIsic}{0.532}
+\newcommand{\CSobelIsic}{0.443}
+\newcommand{\BestBaseIsic}{Center prior}
+\newcommand{\BestBaseIsicScore}{0.532}
+\newcommand{\WorstOverBaseIsic}{\ensuremath{-}10.0}
+\newcommand{\NSigIsic}{13}
+\newcommand{\NPairsIsic}{15}
+\newcommand{\BonfThreshIsic}{3.33\times 10^{-3}}
+\newcommand{\AggAgreeIsic}{two distinct}
+\newcommand{\AggTopsIsic}{Grad-CAM{+}{+}, HiResCAM}
+\newcommand{\BestCtrlCxr}{Center prior}
+\newcommand{\BestCtrlCxrScore}{0.437}
+\newcommand{\NBelowCtrlCxr}{1}
+\newcommand{\BelowCtrlCxr}{GradientSHAP}
+\newcommand{\BestCtrlIsic}{Center prior}
+\newcommand{\BestCtrlIsicScore}{0.532}
+\newcommand{\NBelowCtrlIsic}{6}
+\newcommand{\BelowCtrlIsic}{Grad-CAM, HiResCAM, Grad-CAM{+}{+}, Score-CAM, Integrated Gradients, GradientSHAP}
+\newcommand{\WorstCfg}{ISIC 2017 ResNet-18}
+\newcommand{\WorstCfgNBelow}{6}
+\newcommand{\WorstCfgBelow}{Grad-CAM, HiResCAM, Grad-CAM{+}{+}, Score-CAM, Integrated Gradients, GradientSHAP}
+\newcommand{\KendallMin}{\ensuremath{-}0.07}
+\newcommand{\KendallMax}{0.60}
+\newcommand{\KendallMean}{0.29}
+\newcommand{\TopCxrEb}{HiResCAM}
+\newcommand{\TopCxrRn}{Grad-CAM}
+\newcommand{\TopIsicEb}{Grad-CAM{+}{+}}
+\newcommand{\TopIsicRn}{Score-CAM}
+\newcommand{\Fastest}{HiResCAM}
+\newcommand{\FastestMs}{85.9}
+\newcommand{\Slowest}{GradientSHAP}
+\newcommand{\SlowestMs}{1075.1}
+\newcommand{\RuntimeRatio}{13}
+\newcommand{\MsGradCAM}{87.3}
+\newcommand{\MsHiResCAM}{85.9}
+\newcommand{\MsGradCAMpp}{86.6}
+\newcommand{\MsScoreCAM}{787.7}
+\newcommand{\MsIG}{924.3}
+\newcommand{\MsGradSHAP}{1075.1}
+\newcommand{\CFSMaxRhoCxr}{0.20}
+\newcommand{\CFSMaxRhoIsic}{0.14}
+\newcommand{\NInstances}{600}
+\newcommand{\NRows}{5400}
+\newcommand{\InstCxrEb}{150}
+\newcommand{\InstCxrRn}{150}
+\newcommand{\InstIsicEb}{150}
+\newcommand{\InstIsicRn}{150}
+\newcommand{\AurocCxrRn}{0.826}
+\newcommand{\ApCxrRn}{0.553}
+\newcommand{\AurocCxrEb}{0.817}
+\newcommand{\ApCxrEb}{0.546}
+\newcommand{\AurocIsicRn}{0.860}
+\newcommand{\BaccIsicRn}{0.723}
+\newcommand{\AurocIsicEb}{0.857}
+\newcommand{\BaccIsicEb}{0.722}
+\newcommand{\MarginCtrlCxr}{Center prior}
+\newcommand{\MarginCtrlCFSCxr}{0.050}
+\newcommand{\NBeatCtrlCFSCxr}{0}
+\newcommand{\BeatCtrlCFSCxr}{none}
+\newcommand{\BestMarginCxr}{Grad-CAM{+}{+}}
+\newcommand{\BestMarginValCxr}{+0.004}
+\newcommand{\BestMarginLoCxr}{\ensuremath{-}0.005}
+\newcommand{\BestMarginHiCxr}{+0.014}
+\newcommand{\MarginCtrlIsic}{Center prior}
+\newcommand{\MarginCtrlCFSIsic}{0.441}
+\newcommand{\NBeatCtrlCFSIsic}{0}
+\newcommand{\BeatCtrlCFSIsic}{none}
+\newcommand{\BestMarginIsic}{Grad-CAM{+}{+}}
+\newcommand{\BestMarginValIsic}{\ensuremath{-}0.094}
+\newcommand{\BestMarginLoIsic}{\ensuremath{-}0.122}
+\newcommand{\BestMarginHiIsic}{\ensuremath{-}0.065}
+\newcommand{\SizeSmallAreaCxr}{0.3}
+\newcommand{\SizeSmallCFSCxr}{0.004}
+\newcommand{\SizeLargeAreaCxr}{15.6}
+\newcommand{\SizeLargeCFSCxr}{0.146}
+\newcommand{\SizeSmallAreaIsic}{4.7}
+\newcommand{\SizeSmallCFSIsic}{0.229}
+\newcommand{\SizeLargeAreaIsic}{48.8}
+\newcommand{\SizeLargeCFSIsic}{0.488}
+\newcommand{\QualNConfigs}{4}
+\newcommand{\QualPoints}{24}
+\newcommand{\QualAurocLo}{0.677}
+\newcommand{\QualAurocHi}{0.841}
+\newcommand{\QualRhoMin}{0.14}
+\newcommand{\QualRhoMax}{0.98}
+\newcommand{\QualRhoMean}{0.73}
+\newcommand{\QualNPos}{24}
+\newcommand{\QualNTotal}{24}
+\newcommand{\QualNSig}{12}
+\newcommand{\QualNCtrlConstant}{12}
+\newcommand{\QualNCtrlTotal}{12}
+\newcommand{\QualGainMax}{52}
+\newcommand{\QualGainMin}{17}
+\newcommand{\QualMethodRhoMean}{0.73}
+\newcommand{\QualMethodRhoMin}{0.14}
+\newcommand{\QualMethodRhoMax}{0.98}
+\newcommand{\QualMethodGainMax}{52}
+\newcommand{\QualMethodGainMin}{17}
+\newcommand{\IndNConfigs}{2}
+\newcommand{\IndPoints}{12}
+\newcommand{\IndAurocLo}{0.648}
+\newcommand{\IndAurocHi}{0.833}
+\newcommand{\IndRhoMin}{0.40}
+\newcommand{\IndRhoMax}{0.95}
+\newcommand{\IndRhoMean}{0.63}
+\newcommand{\IndNPos}{12}
+\newcommand{\IndNTotal}{12}
+\newcommand{\IndNSig}{3}
+\newcommand{\IndNCtrlConstant}{6}
+\newcommand{\IndNCtrlTotal}{6}
+\newcommand{\IndGainMax}{55}
+\newcommand{\IndGainMin}{12}
+\newcommand{\SanityFullLabel}{all layers}
+\newcommand{\SanityRhoMax}{0.18}
+\newcommand{\SanityCFSDropMin}{66}
+\newcommand{\SanityCFSDropMax}{89}
+\newcommand{\SanityMostStable}{Score-CAM}
+\newcommand{\SanityMostStableRho}{0.18}
+\newcommand{\SanityCompMax}{0.411}
+\newcommand{\SanityCompMin}{0.406}
+\newcommand{\SensNSweepTops}{Grad-CAM, HiResCAM}
+\newcommand{\SensNSweepStable}{stable in its lower half but not its top two positions}
+\newcommand{\SensNSweepN}{4}
+\newcommand{\HiResFinalCFS}{0.150}
+\newcommand{\HiResPenultCFS}{0.107}
+\newcommand{\GradCAMFinalCFS}{0.150}
+\newcommand{\GradCAMPenultCFS}{0.074}
+\newcommand{\PenultGainMean}{\ensuremath{-}0.092}
+\newcommand{\CFSTauStableCxr}{stable except for the leading pair}
+\newcommand{\CFSTauTopCxr}{Grad-CAM{+}{+}, HiResCAM, Score-CAM}
+\newcommand{\CFSTauStableIsic}{stable except for the leading pair}
+\newcommand{\CFSTauTopIsic}{Grad-CAM{+}{+}, Score-CAM}
+\newcommand{\MaskTrueOverRandomCxr}{1.5}
+\newcommand{\MaskShiftedMaxCxr}{0.010}
+\newcommand{\MaskTrueOverRandomIsic}{1.3}
+\newcommand{\MaskShiftedMaxIsic}{0.076}
+\newcommand{\BestCFSCxr}{Grad-CAM{+}{+}}
+\newcommand{\BestCFSValCxr}{0.055}
+\newcommand{\CtrlCFSCxr}{0.050}
+\newcommand{\BestCFSIsic}{Grad-CAM{+}{+}}
+\newcommand{\BestCFSValIsic}{0.347}
+\newcommand{\CtrlCFSIsic}{0.441}
+\newcommand{\RemovalN}{40}
+\newcommand{\RemovalTau}{0.20}
+\newcommand{\RemovalTopMean}{Grad-CAM}
+\newcommand{\RemovalTopBlur}{Score-CAM}
+\newcommand{\RemovalNBelowRandomBlur}{1}
+\newcommand{\NClassAboveCtrl}{12}
+\newcommand{\NClassTotal}{13}
+\newcommand{\ClassBest}{Emphysema}
+\newcommand{\ClassBestCFS}{0.236}
+\newcommand{\ClassWorst}{Pneumothorax}
+\newcommand{\ClassWorstCFS}{0.002}
+\newcommand{\GranN}{40}
+\newcommand{\PixelRandomAOPC}{0.180}
+\newcommand{\PixelBeatenByRandom}{2}
+\newcommand{\PatchBeatenByRandom}{1}
+\newcommand{\PixelMaxAbsSensN}{0.025}

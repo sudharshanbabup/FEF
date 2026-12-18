@@ -1,0 +1,16 @@
+\begin{tabular}{lccccc c}
+\toprule
+Map & AOPC$\uparrow$ & Del.\ AUC$\downarrow$ & Ins.\ AUC$\uparrow$ & Sens.-$n\uparrow$ & CFS$\uparrow$ & FEF$_{\mathrm{comp}}$ [95\% CI]$\uparrow$ \\
+\midrule
+Grad-CAM & 0.206 & 0.356 & 0.506 & 0.213 & 0.253 & 0.523 [0.512, 0.534] \\
+HiResCAM & 0.223 & 0.351 & 0.512 & 0.224 & 0.167 & 0.510 [0.502, 0.519] \\
+Grad-CAM{+}{+} & 0.188 & 0.367 & 0.495 & 0.163 & 0.347 & 0.530 [0.519, 0.541] \\
+Score-CAM & 0.177 & 0.372 & 0.492 & 0.140 & 0.332 & 0.522 [0.511, 0.533] \\
+Integrated Gradients & 0.146 & 0.390 & 0.481 & 0.106 & 0.176 & 0.479 [0.468, 0.488] \\
+GradientSHAP & 0.153 & 0.378 & 0.489 & 0.102 & 0.175 & 0.483 [0.473, 0.493] \\
+\midrule
+Uniform noise & 0.069 & 0.439 & 0.439 & 0.007 & 0.071 & 0.422 [0.417, 0.427] \\
+Center prior & 0.164 & 0.385 & 0.476 & 0.092 & 0.441 & 0.532 [0.521, 0.542] \\
+Sobel edges & 0.109 & 0.412 & 0.452 & 0.031 & 0.107 & 0.443 [0.435, 0.452] \\
+\bottomrule
+\end{tabular}

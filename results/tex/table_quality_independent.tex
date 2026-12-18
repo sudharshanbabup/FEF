@@ -1,0 +1,16 @@
+\begin{tabular}{lccccl}
+\toprule
+Map & CFS at the weakest & CFS at the strongest & mean $r$ & range & across configurations \\
+\midrule
+Grad-CAM & 0.074 & 0.097 & +0.50 & [+0.50, +0.51] & 2/2 positive, 0 significant \\
+HiResCAM & 0.064 & 0.099 & +0.66 & [+0.44, +0.87] & 2/2 positive, 1 significant \\
+Grad-CAM{+}{+} & 0.128 & 0.157 & +0.49 & [+0.40, +0.59] & 2/2 positive, 0 significant \\
+Score-CAM & 0.140 & 0.157 & +0.53 & [+0.41, +0.66] & 2/2 positive, 0 significant \\
+Integrated Gradients & 0.088 & 0.127 & +0.87 & [+0.80, +0.93] & 2/2 positive, 1 significant \\
+GradientSHAP & 0.079 & 0.090 & +0.71 & [+0.47, +0.95] & 2/2 positive, 1 significant \\
+\midrule
+Uniform noise & 0.038 & 0.038 & n/a & n/a & constant by construction \\
+Center prior & 0.251 & 0.251 & n/a & n/a & constant by construction \\
+Sobel edges & 0.059 & 0.059 & n/a & n/a & constant by construction \\
+\bottomrule
+\end{tabular}

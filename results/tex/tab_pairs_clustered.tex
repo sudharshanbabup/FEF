@@ -1,0 +1,37 @@
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+Data & Pair & Mean diff. [95\% CI] & Median & $r_{rb}$ & $p_{\mathrm{Holm}}$ \\
+\midrule
+ChestX-Det & Grad-CAM vs HiResCAM & $-0.008$ [$-0.015$, $-0.001$] & $-0.007$ & $-0.17$ & 0.174 \\
+ChestX-Det & Grad-CAM vs Grad-CAM{+}{+} & $+0.029$ [$+0.021$, $+0.036$] & $+0.013$ & $+0.67$ & $3.0\times10^{-10}$ \\
+ChestX-Det & Grad-CAM vs Score-CAM & $+0.029$ [$+0.021$, $+0.037$] & $+0.015$ & $+0.65$ & $8.7\times10^{-10}$ \\
+ChestX-Det & Grad-CAM vs Integrated Gradients & $+0.040$ [$+0.031$, $+0.048$] & $+0.033$ & $+0.78$ & $1.0\times10^{-13}$ \\
+ChestX-Det & Grad-CAM vs GradientSHAP & $+0.050$ [$+0.041$, $+0.059$] & $+0.044$ & $+0.83$ & $2.3\times10^{-15}$ \\
+ChestX-Det & HiResCAM vs Grad-CAM{+}{+} & $+0.037$ [$+0.029$, $+0.044$] & $+0.026$ & $+0.77$ & $1.9\times10^{-13}$ \\
+ChestX-Det & HiResCAM vs Score-CAM & $+0.037$ [$+0.030$, $+0.044$] & $+0.033$ & $+0.78$ & $1.0\times10^{-13}$ \\
+ChestX-Det & HiResCAM vs Integrated Gradients & $+0.048$ [$+0.039$, $+0.056$] & $+0.037$ & $+0.88$ & $3.5\times10^{-17}$ \\
+ChestX-Det & HiResCAM vs GradientSHAP & $+0.058$ [$+0.050$, $+0.066$] & $+0.045$ & $+0.92$ & $4.8\times10^{-19}$ \\
+ChestX-Det & Grad-CAM{+}{+} vs Score-CAM & $+0.001$ [$-0.002$, $+0.003$] & $+0.000$ & $+0.09$ & 0.360 \\
+ChestX-Det & Grad-CAM{+}{+} vs Integrated Gradients & $+0.011$ [$+0.003$, $+0.019$] & $+0.005$ & $+0.22$ & 0.140 \\
+ChestX-Det & Grad-CAM{+}{+} vs GradientSHAP & $+0.021$ [$+0.013$, $+0.029$] & $+0.016$ & $+0.44$ & $8.3\times10^{-5}$ \\
+ChestX-Det & Score-CAM vs Integrated Gradients & $+0.010$ [$+0.002$, $+0.019$] & $+0.005$ & $+0.21$ & 0.162 \\
+ChestX-Det & Score-CAM vs GradientSHAP & $+0.021$ [$+0.012$, $+0.029$] & $+0.016$ & $+0.43$ & $1.3\times10^{-4}$ \\
+ChestX-Det & Integrated Gradients vs GradientSHAP & $+0.010$ [$+0.002$, $+0.018$] & $+0.007$ & $+0.20$ & 0.162 \\
+\midrule
+ISIC 2017 & Grad-CAM vs HiResCAM & $+0.013$ [$+0.004$, $+0.022$] & $+0.013$ & $+0.22$ & 0.066 \\
+ISIC 2017 & Grad-CAM vs Grad-CAM{+}{+} & $-0.007$ [$-0.013$, $-0.002$] & $-0.004$ & $-0.25$ & 0.034 \\
+ISIC 2017 & Grad-CAM vs Score-CAM & $+0.000$ [$-0.006$, $+0.007$] & $0.000$ & $+0.00$ & 0.984 \\
+ISIC 2017 & Grad-CAM vs Integrated Gradients & $+0.044$ [$+0.035$, $+0.053$] & $+0.046$ & $+0.75$ & $2.0\times10^{-14}$ \\
+ISIC 2017 & Grad-CAM vs GradientSHAP & $+0.040$ [$+0.032$, $+0.048$] & $+0.039$ & $+0.77$ & $3.4\times10^{-15}$ \\
+ISIC 2017 & HiResCAM vs Grad-CAM{+}{+} & $-0.020$ [$-0.029$, $-0.010$] & $-0.021$ & $-0.36$ & $8.4\times10^{-4}$ \\
+ISIC 2017 & HiResCAM vs Score-CAM & $-0.012$ [$-0.022$, $-0.002$] & $-0.014$ & $-0.25$ & 0.034 \\
+ISIC 2017 & HiResCAM vs Integrated Gradients & $+0.032$ [$+0.022$, $+0.041$] & $+0.039$ & $+0.55$ & $4.9\times10^{-8}$ \\
+ISIC 2017 & HiResCAM vs GradientSHAP & $+0.027$ [$+0.018$, $+0.037$] & $+0.025$ & $+0.51$ & $4.8\times10^{-7}$ \\
+ISIC 2017 & Grad-CAM{+}{+} vs Score-CAM & $+0.008$ [$+0.002$, $+0.013$] & $+0.004$ & $+0.28$ & 0.020 \\
+ISIC 2017 & Grad-CAM{+}{+} vs Integrated Gradients & $+0.051$ [$+0.043$, $+0.060$] & $+0.053$ & $+0.85$ & $2.4\times10^{-18}$ \\
+ISIC 2017 & Grad-CAM{+}{+} vs GradientSHAP & $+0.047$ [$+0.040$, $+0.054$] & $+0.048$ & $+0.87$ & $2.9\times10^{-19}$ \\
+ISIC 2017 & Score-CAM vs Integrated Gradients & $+0.044$ [$+0.035$, $+0.052$] & $+0.045$ & $+0.77$ & $3.4\times10^{-15}$ \\
+ISIC 2017 & Score-CAM vs GradientSHAP & $+0.039$ [$+0.032$, $+0.047$] & $+0.042$ & $+0.77$ & $3.4\times10^{-15}$ \\
+ISIC 2017 & Integrated Gradients vs GradientSHAP & $-0.004$ [$-0.012$, $+0.004$] & $-0.003$ & $-0.13$ & 0.333 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,16 @@
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+& \multicolumn{2}{c}{Within corpus (5-fold, image-grouped)} & \multicolumn{2}{c}{Across corpora} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Annotation-free features (no.) & ChestX-Det & ISIC 2017 & CXR$\to$ISIC & ISIC$\to$CXR \\
+\midrule
+Fidelity metrics (4) & 0.621 [0.56, 0.68] & 0.569 [0.51, 0.63] & 0.473 & 0.440 \\
+\,+ margin over random control (8) & 0.630 [0.57, 0.69] & 0.566 [0.50, 0.62] & 0.471 & 0.431 \\
+\,+ cross-method agreement (12) & 0.642 [0.58, 0.70] & 0.563 [0.51, 0.62] & 0.474 & 0.428 \\
+\midrule
+Method identity only (6) & 0.553 [0.52, 0.59] & 0.704 [0.67, 0.74] & 0.356 & 0.454 \\
+All annotation-free features (18) & 0.666 [0.61, 0.71] & 0.730 [0.69, 0.77] & 0.417 & 0.429 \\
+\midrule
+Failure prevalence & 0.69 & 0.81 & 0.81 & 0.69 \\
+\bottomrule
+\end{tabular}

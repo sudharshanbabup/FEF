@@ -1,0 +1,601 @@
+depth,method,instance,spearman,cfs
+intact,Grad-CAM,0,1.0,0.0
+intact,HiResCAM,0,1.0,2.384152367553899e-06
+intact,Grad-CAM++,0,1.0,0.11027848101265823
+intact,Score-CAM,0,1.0,0.13925066880227321
+intact,Integrated Gradients,0,1.0,0.025944878355328126
+intact,GradientSHAP,0,1.0,0.011605757070664807
+logits+stage8,Grad-CAM,0,-0.04952487855109991,0.0
+logits+stage8,HiResCAM,0,0.0854103179818862,0.00017780814011242974
+logits+stage8,Grad-CAM++,0,0.29918692510719463,0.0
+logits+stage8,Score-CAM,0,0.9462788081637515,0.16145853617333786
+logits+stage8,Integrated Gradients,0,0.634052708330824,0.027074296181622045
+logits+stage8,GradientSHAP,0,0.3382004824175656,0.010830237551583974
+…+stage5,Grad-CAM,0,-0.18128856702218574,0.0
+…+stage5,HiResCAM,0,0.0,0.0
+…+stage5,Grad-CAM++,0,0.0,0.0
+…+stage5,Score-CAM,0,-0.6838115216563179,0.0
+…+stage5,Integrated Gradients,0,0.0,0.0
+…+stage5,GradientSHAP,0,0.0,0.0
+…+stage1,Grad-CAM,0,-0.18128856702218574,0.0
+…+stage1,HiResCAM,0,0.0,0.0
+…+stage1,Grad-CAM++,0,0.0,0.0
+…+stage1,Score-CAM,0,-0.6838115216563179,0.0
+…+stage1,Integrated Gradients,0,0.0,0.0
+…+stage1,GradientSHAP,0,0.0,0.0
+all layers,Grad-CAM,0,-0.18128856702218574,0.0
+all layers,HiResCAM,0,0.0,0.0
+all layers,Grad-CAM++,0,0.0,0.0
+all layers,Score-CAM,0,-0.6838115216563179,0.0
+all layers,Integrated Gradients,0,0.0,0.0
+all layers,GradientSHAP,0,0.0,0.0
+intact,Grad-CAM,1,1.0,0.0
+intact,HiResCAM,1,1.0,0.0
+intact,Grad-CAM++,1,1.0,0.0
+intact,Score-CAM,1,1.0,0.0
+intact,Integrated Gradients,1,1.0,0.0
+intact,GradientSHAP,1,1.0,0.0
+logits+stage8,Grad-CAM,1,-0.5239228271476237,0.0
+logits+stage8,HiResCAM,1,0.3649275224156667,0.0
+logits+stage8,Grad-CAM++,1,0.7696318259895002,0.0
+logits+stage8,Score-CAM,1,0.9544263845926882,0.0
+logits+stage8,Integrated Gradients,1,0.6554144472233491,0.0
+logits+stage8,GradientSHAP,1,0.43432567560474994,0.0
+…+stage5,Grad-CAM,1,0.0,0.0
+…+stage5,HiResCAM,1,0.0,0.0
+…+stage5,Grad-CAM++,1,0.0,0.0
+…+stage5,Score-CAM,1,-0.3867805023756398,0.0
+…+stage5,Integrated Gradients,1,0.0,0.0
+…+stage5,GradientSHAP,1,0.0,0.0
+…+stage1,Grad-CAM,1,0.0,0.0
+…+stage1,HiResCAM,1,0.0,0.0
+…+stage1,Grad-CAM++,1,0.0,0.0
+…+stage1,Score-CAM,1,-0.3867805023756398,0.0
+…+stage1,Integrated Gradients,1,0.0,0.0
+…+stage1,GradientSHAP,1,0.0,0.0
+all layers,Grad-CAM,1,0.0,0.0
+all layers,HiResCAM,1,0.0,0.0
+all layers,Grad-CAM++,1,0.0,0.0
+all layers,Score-CAM,1,-0.3867805023756398,0.0
+all layers,Integrated Gradients,1,0.0,0.0
+all layers,GradientSHAP,1,0.0,0.0
+intact,Grad-CAM,2,1.0,0.011869228960856888
+intact,HiResCAM,2,1.0,0.054866529019660625
+intact,Grad-CAM++,2,1.0,0.02120409102707828
+intact,Score-CAM,2,1.0,0.007893123427499522
+intact,Integrated Gradients,2,1.0,0.045438627857460535
+intact,GradientSHAP,2,1.0,0.00043599513955714243
+logits+stage8,Grad-CAM,2,0.6918705161955356,0.007374329479794157
+logits+stage8,HiResCAM,2,0.2087102558526954,0.00031144950142340144
+logits+stage8,Grad-CAM++,2,0.9334071513116747,0.00827519299069585
+logits+stage8,Score-CAM,2,0.9641990260865835,0.005484795225494211
+logits+stage8,Integrated Gradients,2,0.689886461785317,0.006060003773653319
+logits+stage8,GradientSHAP,2,0.3952847394531492,0.0002197956045374547
+…+stage5,Grad-CAM,2,0.0,0.0
+…+stage5,HiResCAM,2,0.0,0.0
+…+stage5,Grad-CAM++,2,0.0,0.0
+…+stage5,Score-CAM,2,-0.26650673214249826,0.0
+…+stage5,Integrated Gradients,2,0.0,0.0
+…+stage5,GradientSHAP,2,0.0,0.0
+…+stage1,Grad-CAM,2,0.0,0.0
+…+stage1,HiResCAM,2,0.0,0.0
+…+stage1,Grad-CAM++,2,0.0,0.0
+…+stage1,Score-CAM,2,-0.26650673214249826,0.0
+…+stage1,Integrated Gradients,2,0.0,0.0
+…+stage1,GradientSHAP,2,0.0,0.0
+all layers,Grad-CAM,2,0.0,0.0
+all layers,HiResCAM,2,0.0,0.0
+all layers,Grad-CAM++,2,0.0,0.0
+all layers,Score-CAM,2,-0.26650673214249826,0.0
+all layers,Integrated Gradients,2,0.0,0.0
+all layers,GradientSHAP,2,0.0,0.0
+intact,Grad-CAM,3,1.0,0.0015570740735091494
+intact,HiResCAM,3,1.0,0.004473097105207567
+intact,Grad-CAM++,3,1.0,0.0
+intact,Score-CAM,3,1.0,0.0
+intact,Integrated Gradients,3,1.0,3.7554593826893806e-05
+intact,GradientSHAP,3,1.0,0.0011781371185697967
+logits+stage8,Grad-CAM,3,-0.07676661727023604,0.0
+logits+stage8,HiResCAM,3,-0.03134219391828871,0.0
+logits+stage8,Grad-CAM++,3,-0.2809161159757695,6.957199309845828e-07
+logits+stage8,Score-CAM,3,0.9638082950860172,0.0
+logits+stage8,Integrated Gradients,3,0.6498485916375192,0.0007722177469678576
+logits+stage8,GradientSHAP,3,0.5289212489343811,0.0007722177469678576
+…+stage5,Grad-CAM,3,0.1457727692951902,0.0
+…+stage5,HiResCAM,3,0.0,0.0007105072888207012
+…+stage5,Grad-CAM++,3,0.0,0.0007105072888207012
+…+stage5,Score-CAM,3,-0.2318869972828485,0.0
+…+stage5,Integrated Gradients,3,0.0,0.0007105072888207012
+…+stage5,GradientSHAP,3,0.0,0.0007105072888207012
+…+stage1,Grad-CAM,3,0.1457727692951902,0.0
+…+stage1,HiResCAM,3,0.0,0.0007105072888207012
+…+stage1,Grad-CAM++,3,0.0,0.0007105072888207012
+…+stage1,Score-CAM,3,-0.2318869972828485,0.0
+…+stage1,Integrated Gradients,3,0.0,0.0007105072888207012
+…+stage1,GradientSHAP,3,0.0,0.0007105072888207012
+all layers,Grad-CAM,3,0.1457727692951902,0.0
+all layers,HiResCAM,3,0.0,0.0007105072888207012
+all layers,Grad-CAM++,3,0.0,0.0007105072888207012
+all layers,Score-CAM,3,-0.2318869972828485,0.0
+all layers,Integrated Gradients,3,0.0,0.0007105072888207012
+all layers,GradientSHAP,3,0.0,0.0007105072888207012
+intact,Grad-CAM,4,1.0,0.0023239989142277073
+intact,HiResCAM,4,1.0,0.09548986028042245
+intact,Grad-CAM++,4,1.0,0.3121895424546755
+intact,Score-CAM,4,1.0,0.3225691935518184
+intact,Integrated Gradients,4,1.0,0.2012888855298668
+intact,GradientSHAP,4,1.0,0.06855001375731566
+logits+stage8,Grad-CAM,4,0.0,0.01092028977446133
+logits+stage8,HiResCAM,4,0.10102905770301444,0.18353082839933152
+logits+stage8,Grad-CAM++,4,-0.14326473519616797,0.01092028977446133
+logits+stage8,Score-CAM,4,0.9788924116008959,0.30979794163397106
+logits+stage8,Integrated Gradients,4,0.6758774789630262,0.17007766869566213
+logits+stage8,GradientSHAP,4,0.2888492049853146,0.08296155815272142
+…+stage5,Grad-CAM,4,0.0,0.01092028977446133
+…+stage5,HiResCAM,4,0.0,0.01092028977446133
+…+stage5,Grad-CAM++,4,0.0,0.01092028977446133
+…+stage5,Score-CAM,4,-0.4256137877987677,0.00018637132707875596
+…+stage5,Integrated Gradients,4,0.0,0.01092028977446133
+…+stage5,GradientSHAP,4,0.0,0.01092028977446133
+…+stage1,Grad-CAM,4,0.0,0.01092028977446133
+…+stage1,HiResCAM,4,0.0,0.01092028977446133
+…+stage1,Grad-CAM++,4,0.0,0.01092028977446133
+…+stage1,Score-CAM,4,-0.4256137877987677,0.00018637132707875596
+…+stage1,Integrated Gradients,4,0.0,0.01092028977446133
+…+stage1,GradientSHAP,4,0.0,0.01092028977446133
+all layers,Grad-CAM,4,0.0,0.01092028977446133
+all layers,HiResCAM,4,0.0,0.01092028977446133
+all layers,Grad-CAM++,4,0.0,0.01092028977446133
+all layers,Score-CAM,4,-0.4256137877987677,0.00018637132707875596
+all layers,Integrated Gradients,4,0.0,0.01092028977446133
+all layers,GradientSHAP,4,0.0,0.01092028977446133
+intact,Grad-CAM,5,1.0,0.19090360693235392
+intact,HiResCAM,5,1.0,0.2985125201507667
+intact,Grad-CAM++,5,1.0,0.13672042429938053
+intact,Score-CAM,5,1.0,0.20307381430449337
+intact,Integrated Gradients,5,1.0,0.02182965244655157
+intact,GradientSHAP,5,1.0,0.025752503578111745
+logits+stage8,Grad-CAM,5,-0.06552874410276185,0.0025445564558196298
+logits+stage8,HiResCAM,5,-0.19374398135682297,0.0
+logits+stage8,Grad-CAM++,5,0.484514309566505,0.13386185121093522
+logits+stage8,Score-CAM,5,0.9678488836924727,0.17189734611404314
+logits+stage8,Integrated Gradients,5,0.5902061989972922,0.012513689214373961
+logits+stage8,GradientSHAP,5,0.35517875795110454,0.001872435401484986
+…+stage5,Grad-CAM,5,0.5991889775348218,0.0
+…+stage5,HiResCAM,5,0.0,0.0
+…+stage5,Grad-CAM++,5,0.0,0.0
+…+stage5,Score-CAM,5,-0.6787993759668554,0.0
+…+stage5,Integrated Gradients,5,0.0,0.0
+…+stage5,GradientSHAP,5,0.0,0.0
+…+stage1,Grad-CAM,5,0.5991889775348218,0.0
+…+stage1,HiResCAM,5,0.0,0.0
+…+stage1,Grad-CAM++,5,0.0,0.0
+…+stage1,Score-CAM,5,-0.6787993759668554,0.0
+…+stage1,Integrated Gradients,5,0.0,0.0
+…+stage1,GradientSHAP,5,0.0,0.0
+all layers,Grad-CAM,5,0.5991889775348218,0.0
+all layers,HiResCAM,5,0.0,0.0
+all layers,Grad-CAM++,5,0.0,0.0
+all layers,Score-CAM,5,-0.6787993759668554,0.0
+all layers,Integrated Gradients,5,0.0,0.0
+all layers,GradientSHAP,5,0.0,0.0
+intact,Grad-CAM,6,1.0,0.0016770071849384759
+intact,HiResCAM,6,1.0,0.1309736322884841
+intact,Grad-CAM++,6,1.0,0.31610975440838573
+intact,Score-CAM,6,1.0,0.3864015911211409
+intact,Integrated Gradients,6,1.0,0.2322237831777106
+intact,GradientSHAP,6,1.0,0.08515524025762117
+logits+stage8,Grad-CAM,6,-0.1900041311832466,0.2060686884317792
+logits+stage8,HiResCAM,6,-0.028829707568643632,0.09293543495298008
+logits+stage8,Grad-CAM++,6,0.838448205024645,0.2477419931414796
+logits+stage8,Score-CAM,6,0.8917903740142312,0.3128286852431768
+logits+stage8,Integrated Gradients,6,0.6954335701262362,0.18004117408457707
+logits+stage8,GradientSHAP,6,0.18421498196318975,0.1605457109046517
+…+stage5,Grad-CAM,6,0.43672261453941214,0.0060172432907225635
+…+stage5,HiResCAM,6,0.0,0.05877681082593528
+…+stage5,Grad-CAM++,6,-0.19774174703716849,0.004149059792797928
+…+stage5,Score-CAM,6,-0.31767299752614825,0.006741495404772097
+…+stage5,Integrated Gradients,6,0.0,0.05877681082593528
+…+stage5,GradientSHAP,6,0.0,0.05877681082593528
+…+stage1,Grad-CAM,6,0.43672261453941214,0.0060172432907225635
+…+stage1,HiResCAM,6,0.0,0.05877681082593528
+…+stage1,Grad-CAM++,6,-0.19774174703716849,0.004149059792797928
+…+stage1,Score-CAM,6,-0.31767299752614825,0.006741495404772097
+…+stage1,Integrated Gradients,6,0.0,0.05877681082593528
+…+stage1,GradientSHAP,6,0.0,0.05877681082593528
+all layers,Grad-CAM,6,0.43672261453941214,0.0060172432907225635
+all layers,HiResCAM,6,0.0,0.05877681082593528
+all layers,Grad-CAM++,6,-0.19774174703716849,0.004149059792797928
+all layers,Score-CAM,6,-0.31767299752614825,0.006741495404772097
+all layers,Integrated Gradients,6,0.0,0.05877681082593528
+all layers,GradientSHAP,6,0.0,0.05877681082593528
+intact,Grad-CAM,7,1.0,0.0
+intact,HiResCAM,7,1.0,0.04796368352788586
+intact,Grad-CAM++,7,1.0,0.0
+intact,Score-CAM,7,1.0,0.0
+intact,Integrated Gradients,7,1.0,0.00020202020202020205
+intact,GradientSHAP,7,1.0,0.0
+logits+stage8,Grad-CAM,7,-0.2883201454165125,0.0
+logits+stage8,HiResCAM,7,-0.1502971409190481,0.0
+logits+stage8,Grad-CAM++,7,0.0,0.0
+logits+stage8,Score-CAM,7,0.9794165319334461,0.0
+logits+stage8,Integrated Gradients,7,0.7907274465923656,0.0
+logits+stage8,GradientSHAP,7,0.27837504389593537,8.948545861297541e-05
+…+stage5,Grad-CAM,7,0.0,0.0
+…+stage5,HiResCAM,7,0.0,0.0
+…+stage5,Grad-CAM++,7,0.0,0.0
+…+stage5,Score-CAM,7,-0.24936508295931212,0.0
+…+stage5,Integrated Gradients,7,0.0,0.0
+…+stage5,GradientSHAP,7,0.0,0.0
+…+stage1,Grad-CAM,7,0.0,0.0
+…+stage1,HiResCAM,7,0.0,0.0
+…+stage1,Grad-CAM++,7,0.0,0.0
+…+stage1,Score-CAM,7,-0.24936508295931212,0.0
+…+stage1,Integrated Gradients,7,0.0,0.0
+…+stage1,GradientSHAP,7,0.0,0.0
+all layers,Grad-CAM,7,0.0,0.0
+all layers,HiResCAM,7,0.0,0.0
+all layers,Grad-CAM++,7,0.0,0.0
+all layers,Score-CAM,7,-0.24936508295931212,0.0
+all layers,Integrated Gradients,7,0.0,0.0
+all layers,GradientSHAP,7,0.0,0.0
+intact,Grad-CAM,8,1.0,0.0003636069812540401
+intact,HiResCAM,8,1.0,0.0
+intact,Grad-CAM++,8,1.0,0.0
+intact,Score-CAM,8,1.0,0.0
+intact,Integrated Gradients,8,1.0,0.0
+intact,GradientSHAP,8,1.0,0.0
+logits+stage8,Grad-CAM,8,0.1875077705370249,0.0
+logits+stage8,HiResCAM,8,0.3105761625546897,0.0
+logits+stage8,Grad-CAM++,8,-0.2519404180240965,0.0
+logits+stage8,Score-CAM,8,0.8983690057021034,0.0
+logits+stage8,Integrated Gradients,8,0.6462604653780745,0.0
+logits+stage8,GradientSHAP,8,0.31812081044607976,0.0
+…+stage5,Grad-CAM,8,0.0,0.0
+…+stage5,HiResCAM,8,0.0,0.0
+…+stage5,Grad-CAM++,8,0.0,0.0
+…+stage5,Score-CAM,8,-0.37085016306251684,0.0
+…+stage5,Integrated Gradients,8,0.0,0.0
+…+stage5,GradientSHAP,8,0.0,0.0
+…+stage1,Grad-CAM,8,0.0,0.0
+…+stage1,HiResCAM,8,0.0,0.0
+…+stage1,Grad-CAM++,8,0.0,0.0
+…+stage1,Score-CAM,8,-0.37085016306251684,0.0
+…+stage1,Integrated Gradients,8,0.0,0.0
+…+stage1,GradientSHAP,8,0.0,0.0
+all layers,Grad-CAM,8,0.0,0.0
+all layers,HiResCAM,8,0.0,0.0
+all layers,Grad-CAM++,8,0.0,0.0
+all layers,Score-CAM,8,-0.37085016306251684,0.0
+all layers,Integrated Gradients,8,0.0,0.0
+all layers,GradientSHAP,8,0.0,0.0
+intact,Grad-CAM,9,1.0,0.0
+intact,HiResCAM,9,1.0,0.00032921342377896366
+intact,Grad-CAM++,9,1.0,0.0
+intact,Score-CAM,9,1.0,0.0
+intact,Integrated Gradients,9,1.0,6.456663680459715e-05
+intact,GradientSHAP,9,1.0,0.0
+logits+stage8,Grad-CAM,9,-0.4282720485789795,0.0020045392044795653
+logits+stage8,HiResCAM,9,0.16993724790956294,0.0
+logits+stage8,Grad-CAM++,9,0.9615863824051541,0.0
+logits+stage8,Score-CAM,9,0.9651881300680476,0.0
+logits+stage8,Integrated Gradients,9,0.6275858992822632,0.0
+logits+stage8,GradientSHAP,9,0.472173368932626,0.0
+…+stage5,Grad-CAM,9,0.0,0.0
+…+stage5,HiResCAM,9,0.0,0.0
+…+stage5,Grad-CAM++,9,0.2957426834610182,0.0
+…+stage5,Score-CAM,9,-0.22811403337769828,0.0
+…+stage5,Integrated Gradients,9,0.0,0.0
+…+stage5,GradientSHAP,9,0.0,0.0
+…+stage1,Grad-CAM,9,0.0,0.0
+…+stage1,HiResCAM,9,0.0,0.0
+…+stage1,Grad-CAM++,9,0.2957426834610182,0.0
+…+stage1,Score-CAM,9,-0.22811403337769828,0.0
+…+stage1,Integrated Gradients,9,0.0,0.0
+…+stage1,GradientSHAP,9,0.0,0.0
+all layers,Grad-CAM,9,0.0,0.0
+all layers,HiResCAM,9,0.0,0.0
+all layers,Grad-CAM++,9,0.2957426834610182,0.0
+all layers,Score-CAM,9,-0.22811403337769828,0.0
+all layers,Integrated Gradients,9,0.0,0.0
+all layers,GradientSHAP,9,0.0,0.0
+intact,Grad-CAM,10,1.0,0.0
+intact,HiResCAM,10,1.0,0.09024798790701476
+intact,Grad-CAM++,10,1.0,0.0
+intact,Score-CAM,10,1.0,0.0
+intact,Integrated Gradients,10,1.0,0.0
+intact,GradientSHAP,10,1.0,0.0
+logits+stage8,Grad-CAM,10,-0.49290089200921916,0.0
+logits+stage8,HiResCAM,10,0.11990710753490082,0.0
+logits+stage8,Grad-CAM++,10,-0.1933959296300301,0.0
+logits+stage8,Score-CAM,10,0.976836757019525,0.0
+logits+stage8,Integrated Gradients,10,0.6543765836838785,0.00013328002132480344
+logits+stage8,GradientSHAP,10,0.04643043754073604,0.0
+…+stage5,Grad-CAM,10,0.10455476971287274,0.0
+…+stage5,HiResCAM,10,0.0,0.0
+…+stage5,Grad-CAM++,10,0.0,0.0
+…+stage5,Score-CAM,10,-0.061441936379729466,0.0
+…+stage5,Integrated Gradients,10,0.0,0.0
+…+stage5,GradientSHAP,10,0.0,0.0
+…+stage1,Grad-CAM,10,0.10455476971287274,0.0
+…+stage1,HiResCAM,10,0.0,0.0
+…+stage1,Grad-CAM++,10,0.0,0.0
+…+stage1,Score-CAM,10,-0.061441936379729466,0.0
+…+stage1,Integrated Gradients,10,0.0,0.0
+…+stage1,GradientSHAP,10,0.0,0.0
+all layers,Grad-CAM,10,0.10455476971287274,0.0
+all layers,HiResCAM,10,0.0,0.0
+all layers,Grad-CAM++,10,0.0,0.0
+all layers,Score-CAM,10,-0.061441936379729466,0.0
+all layers,Integrated Gradients,10,0.0,0.0
+all layers,GradientSHAP,10,0.0,0.0
+intact,Grad-CAM,11,1.0,0.0
+intact,HiResCAM,11,1.0,0.0
+intact,Grad-CAM++,11,1.0,0.0
+intact,Score-CAM,11,1.0,0.0
+intact,Integrated Gradients,11,1.0,0.0
+intact,GradientSHAP,11,1.0,0.0
+logits+stage8,Grad-CAM,11,-0.3287053185074489,0.0
+logits+stage8,HiResCAM,11,0.6378959992301548,0.0
+logits+stage8,Grad-CAM++,11,0.7339866832678108,0.0
+logits+stage8,Score-CAM,11,0.9821650817842629,0.0
+logits+stage8,Integrated Gradients,11,0.617053103255597,0.0
+logits+stage8,GradientSHAP,11,0.4142791245884951,0.0
+…+stage5,Grad-CAM,11,0.34615544681421656,0.0
+…+stage5,HiResCAM,11,0.0,0.0
+…+stage5,Grad-CAM++,11,0.0,0.0
+…+stage5,Score-CAM,11,-0.45644140900471525,0.0
+…+stage5,Integrated Gradients,11,0.0,0.0
+…+stage5,GradientSHAP,11,0.0,0.0
+…+stage1,Grad-CAM,11,0.34615544681421656,0.0
+…+stage1,HiResCAM,11,0.0,0.0
+…+stage1,Grad-CAM++,11,0.0,0.0
+…+stage1,Score-CAM,11,-0.45644140900471525,0.0
+…+stage1,Integrated Gradients,11,0.0,0.0
+…+stage1,GradientSHAP,11,0.0,0.0
+all layers,Grad-CAM,11,0.34615544681421656,0.0
+all layers,HiResCAM,11,0.0,0.0
+all layers,Grad-CAM++,11,0.0,0.0
+all layers,Score-CAM,11,-0.45644140900471525,0.0
+all layers,Integrated Gradients,11,0.0,0.0
+all layers,GradientSHAP,11,0.0,0.0
+intact,Grad-CAM,12,1.0,0.0006333721258794173
+intact,HiResCAM,12,1.0,0.024287755273552397
+intact,Grad-CAM++,12,1.0,2.941584831776647e-07
+intact,Score-CAM,12,1.0,1.0610054559258333e-05
+intact,Integrated Gradients,12,1.0,0.0002677207327694936
+intact,GradientSHAP,12,1.0,5.794400480580481e-05
+logits+stage8,Grad-CAM,12,0.7311996694589068,0.0
+logits+stage8,HiResCAM,12,-0.033688329270371145,0.0
+logits+stage8,Grad-CAM++,12,0.46960593984441584,0.0058249311647007125
+logits+stage8,Score-CAM,12,0.9676968090714372,5.794400480580481e-05
+logits+stage8,Integrated Gradients,12,0.6996474268678176,0.0006333721258794173
+logits+stage8,GradientSHAP,12,0.3244120904639775,0.00018555728940286776
+…+stage5,Grad-CAM,12,0.0,0.0
+…+stage5,HiResCAM,12,0.0,0.0
+…+stage5,Grad-CAM++,12,0.0,0.0
+…+stage5,Score-CAM,12,-0.31602704013972766,0.0
+…+stage5,Integrated Gradients,12,0.0,0.0
+…+stage5,GradientSHAP,12,0.0,0.0
+…+stage1,Grad-CAM,12,0.0,0.0
+…+stage1,HiResCAM,12,0.0,0.0
+…+stage1,Grad-CAM++,12,0.0,0.0
+…+stage1,Score-CAM,12,-0.31602704013972766,0.0
+…+stage1,Integrated Gradients,12,0.0,0.0
+…+stage1,GradientSHAP,12,0.0,0.0
+all layers,Grad-CAM,12,0.0,0.0
+all layers,HiResCAM,12,0.0,0.0
+all layers,Grad-CAM++,12,0.0,0.0
+all layers,Score-CAM,12,-0.31602704013972766,0.0
+all layers,Integrated Gradients,12,0.0,0.0
+all layers,GradientSHAP,12,0.0,0.0
+intact,Grad-CAM,13,1.0,2.5972002181648184e-05
+intact,HiResCAM,13,1.0,0.09210684927993434
+intact,Grad-CAM++,13,1.0,0.01360161870503597
+intact,Score-CAM,13,1.0,0.0017929614795931972
+intact,Integrated Gradients,13,1.0,0.00015035866807279865
+intact,GradientSHAP,13,1.0,0.0
+logits+stage8,Grad-CAM,13,-0.2436530934548094,0.0
+logits+stage8,HiResCAM,13,0.26625669095135235,0.0054990427673024585
+logits+stage8,Grad-CAM++,13,0.7983055751283418,0.00017659075354095808
+logits+stage8,Score-CAM,13,0.9120398221271769,0.010027499236132331
+logits+stage8,Integrated Gradients,13,0.621736755270341,6.663265624837322e-05
+logits+stage8,GradientSHAP,13,0.17495535486928562,4.146538676839508e-06
+…+stage5,Grad-CAM,13,-0.25255765531714924,0.0
+…+stage5,HiResCAM,13,0.0,0.0
+…+stage5,Grad-CAM++,13,0.0,0.0
+…+stage5,Score-CAM,13,-0.11770273895871906,0.0
+…+stage5,Integrated Gradients,13,0.0,0.0
+…+stage5,GradientSHAP,13,0.0,0.0
+…+stage1,Grad-CAM,13,-0.25255765531714924,0.0
+…+stage1,HiResCAM,13,0.0,0.0
+…+stage1,Grad-CAM++,13,0.0,0.0
+…+stage1,Score-CAM,13,-0.11770273895871906,0.0
+…+stage1,Integrated Gradients,13,0.0,0.0
+…+stage1,GradientSHAP,13,0.0,0.0
+all layers,Grad-CAM,13,-0.25255765531714924,0.0
+all layers,HiResCAM,13,0.0,0.0
+all layers,Grad-CAM++,13,0.0,0.0
+all layers,Score-CAM,13,-0.11770273895871906,0.0
+all layers,Integrated Gradients,13,0.0,0.0
+all layers,GradientSHAP,13,0.0,0.0
+intact,Grad-CAM,14,1.0,0.0
+intact,HiResCAM,14,1.0,0.0
+intact,Grad-CAM++,14,1.0,0.0
+intact,Score-CAM,14,1.0,0.0
+intact,Integrated Gradients,14,1.0,0.0
+intact,GradientSHAP,14,1.0,0.0
+logits+stage8,Grad-CAM,14,0.0,0.0
+logits+stage8,HiResCAM,14,0.5220351035316273,0.0
+logits+stage8,Grad-CAM++,14,-0.0862974638237759,0.0
+logits+stage8,Score-CAM,14,0.9513748974066436,0.0
+logits+stage8,Integrated Gradients,14,0.6346102423396607,0.0
+logits+stage8,GradientSHAP,14,0.7021954254755984,0.0
+…+stage5,Grad-CAM,14,0.0,0.0
+…+stage5,HiResCAM,14,0.0,0.0
+…+stage5,Grad-CAM++,14,0.0,0.0
+…+stage5,Score-CAM,14,-0.30473423520520027,0.0
+…+stage5,Integrated Gradients,14,0.0,0.0
+…+stage5,GradientSHAP,14,0.0,0.0
+…+stage1,Grad-CAM,14,0.0,0.0
+…+stage1,HiResCAM,14,0.0,0.0
+…+stage1,Grad-CAM++,14,0.0,0.0
+…+stage1,Score-CAM,14,-0.30473423520520027,0.0
+…+stage1,Integrated Gradients,14,0.0,0.0
+…+stage1,GradientSHAP,14,0.0,0.0
+all layers,Grad-CAM,14,0.0,0.0
+all layers,HiResCAM,14,0.0,0.0
+all layers,Grad-CAM++,14,0.0,0.0
+all layers,Score-CAM,14,-0.30473423520520027,0.0
+all layers,Integrated Gradients,14,0.0,0.0
+all layers,GradientSHAP,14,0.0,0.0
+intact,Grad-CAM,15,1.0,0.0
+intact,HiResCAM,15,1.0,0.1677310022273389
+intact,Grad-CAM++,15,1.0,0.009655142928523255
+intact,Score-CAM,15,1.0,0.016273427975395775
+intact,Integrated Gradients,15,1.0,0.04757880208016075
+intact,GradientSHAP,15,1.0,0.0002500799155039311
+logits+stage8,Grad-CAM,15,-0.3331558201433141,0.11083431308475228
+logits+stage8,HiResCAM,15,0.3755298605060014,0.036103663798994476
+logits+stage8,Grad-CAM++,15,0.420031191681355,0.012198400764765045
+logits+stage8,Score-CAM,15,0.9237696641772385,0.036103663798994476
+logits+stage8,Integrated Gradients,15,0.7177333002302788,0.026191761144956374
+logits+stage8,GradientSHAP,15,0.4313120582981664,0.012264438265416155
+…+stage5,Grad-CAM,15,0.0,0.0
+…+stage5,HiResCAM,15,0.0,0.0
+…+stage5,Grad-CAM++,15,0.0,0.0
+…+stage5,Score-CAM,15,-0.25150659991534985,0.0
+…+stage5,Integrated Gradients,15,0.0,0.0
+…+stage5,GradientSHAP,15,0.0,0.0
+…+stage1,Grad-CAM,15,0.0,0.0
+…+stage1,HiResCAM,15,0.0,0.0
+…+stage1,Grad-CAM++,15,0.0,0.0
+…+stage1,Score-CAM,15,-0.25150659991534985,0.0
+…+stage1,Integrated Gradients,15,0.0,0.0
+…+stage1,GradientSHAP,15,0.0,0.0
+all layers,Grad-CAM,15,0.0,0.0
+all layers,HiResCAM,15,0.0,0.0
+all layers,Grad-CAM++,15,0.0,0.0
+all layers,Score-CAM,15,-0.25150659991534985,0.0
+all layers,Integrated Gradients,15,0.0,0.0
+all layers,GradientSHAP,15,0.0,0.0
+intact,Grad-CAM,16,1.0,0.0010331912695337724
+intact,HiResCAM,16,1.0,0.0
+intact,Grad-CAM++,16,1.0,0.009248886876972034
+intact,Score-CAM,16,1.0,0.06438323063912045
+intact,Integrated Gradients,16,1.0,0.02637228039619663
+intact,GradientSHAP,16,1.0,0.0007887704838865459
+logits+stage8,Grad-CAM,16,-0.666941897389874,0.0
+logits+stage8,HiResCAM,16,-0.22484485529580667,0.00043303908882426047
+logits+stage8,Grad-CAM++,16,-0.6166913011714256,0.0
+logits+stage8,Score-CAM,16,0.9668433423727967,0.008141021328130257
+logits+stage8,Integrated Gradients,16,0.6605870512804155,0.005142508035168805
+logits+stage8,GradientSHAP,16,0.3313654310484271,2.2801261669812396e-05
+…+stage5,Grad-CAM,16,0.6353333000407364,0.0
+…+stage5,HiResCAM,16,0.0,0.0
+…+stage5,Grad-CAM++,16,0.0,0.0
+…+stage5,Score-CAM,16,-0.2657387034463257,0.0
+…+stage5,Integrated Gradients,16,0.0,0.0
+…+stage5,GradientSHAP,16,0.0,0.0
+…+stage1,Grad-CAM,16,0.6353333000407364,0.0
+…+stage1,HiResCAM,16,0.0,0.0
+…+stage1,Grad-CAM++,16,0.0,0.0
+…+stage1,Score-CAM,16,-0.2657387034463257,0.0
+…+stage1,Integrated Gradients,16,0.0,0.0
+…+stage1,GradientSHAP,16,0.0,0.0
+all layers,Grad-CAM,16,0.6353333000407364,0.0
+all layers,HiResCAM,16,0.0,0.0
+all layers,Grad-CAM++,16,0.0,0.0
+all layers,Score-CAM,16,-0.2657387034463257,0.0
+all layers,Integrated Gradients,16,0.0,0.0
+all layers,GradientSHAP,16,0.0,0.0
+intact,Grad-CAM,17,1.0,0.0006326814272704132
+intact,HiResCAM,17,1.0,0.15407272818998563
+intact,Grad-CAM++,17,1.0,0.2537974320430664
+intact,Score-CAM,17,1.0,0.26605492101117906
+intact,Integrated Gradients,17,1.0,0.07405535841756457
+intact,GradientSHAP,17,1.0,0.005185279939083537
+logits+stage8,Grad-CAM,17,0.0,0.0
+logits+stage8,HiResCAM,17,0.03739608954722622,0.14374475502848114
+logits+stage8,Grad-CAM++,17,-0.4868695651739594,0.0
+logits+stage8,Score-CAM,17,0.9678498878719687,0.1269706625336155
+logits+stage8,Integrated Gradients,17,0.6381503243861993,0.044162260314969295
+logits+stage8,GradientSHAP,17,0.2780248908268469,0.010322592651590608
+…+stage5,Grad-CAM,17,0.0,0.0
+…+stage5,HiResCAM,17,0.0,0.0
+…+stage5,Grad-CAM++,17,0.0,0.0
+…+stage5,Score-CAM,17,-0.3609514588881457,0.0
+…+stage5,Integrated Gradients,17,0.0,0.0
+…+stage5,GradientSHAP,17,0.0,0.0
+…+stage1,Grad-CAM,17,0.0,0.0
+…+stage1,HiResCAM,17,0.0,0.0
+…+stage1,Grad-CAM++,17,0.0,0.0
+…+stage1,Score-CAM,17,-0.3609514588881457,0.0
+…+stage1,Integrated Gradients,17,0.0,0.0
+…+stage1,GradientSHAP,17,0.0,0.0
+all layers,Grad-CAM,17,0.0,0.0
+all layers,HiResCAM,17,0.0,0.0
+all layers,Grad-CAM++,17,0.0,0.0
+all layers,Score-CAM,17,-0.3609514588881457,0.0
+all layers,Integrated Gradients,17,0.0,0.0
+all layers,GradientSHAP,17,0.0,0.0
+intact,Grad-CAM,18,1.0,0.00220613497702482
+intact,HiResCAM,18,1.0,0.07659428191354421
+intact,Grad-CAM++,18,1.0,0.00043207499951874025
+intact,Score-CAM,18,1.0,0.0
+intact,Integrated Gradients,18,1.0,0.012577477259921114
+intact,GradientSHAP,18,1.0,0.002358316469284658
+logits+stage8,Grad-CAM,18,0.5912489015545891,0.0
+logits+stage8,HiResCAM,18,0.2029267330625471,0.0008555873845596106
+logits+stage8,Grad-CAM++,18,0.7307807666884842,0.0
+logits+stage8,Score-CAM,18,0.9091705537683172,0.0
+logits+stage8,Integrated Gradients,18,0.6653647786905749,0.009323035266458316
+logits+stage8,GradientSHAP,18,0.32147032373874385,0.00034597181175443075
+…+stage5,Grad-CAM,18,-0.07844905039796818,0.0
+…+stage5,HiResCAM,18,0.0,0.0
+…+stage5,Grad-CAM++,18,0.0,0.0
+…+stage5,Score-CAM,18,-0.23046202260718096,0.0
+…+stage5,Integrated Gradients,18,0.0,0.0
+…+stage5,GradientSHAP,18,0.0,0.0
+…+stage1,Grad-CAM,18,-0.07844905039796818,0.0
+…+stage1,HiResCAM,18,0.0,0.0
+…+stage1,Grad-CAM++,18,0.0,0.0
+…+stage1,Score-CAM,18,-0.23046202260718096,0.0
+…+stage1,Integrated Gradients,18,0.0,0.0
+…+stage1,GradientSHAP,18,0.0,0.0
+all layers,Grad-CAM,18,-0.07844905039796818,0.0
+all layers,HiResCAM,18,0.0,0.0
+all layers,Grad-CAM++,18,0.0,0.0
+all layers,Score-CAM,18,-0.23046202260718096,0.0
+all layers,Integrated Gradients,18,0.0,0.0
+all layers,GradientSHAP,18,0.0,0.0
+intact,Grad-CAM,19,1.0,0.2487110433926575
+intact,HiResCAM,19,1.0,0.18264263395813432
+intact,Grad-CAM++,19,1.0,0.2914310875873321
+intact,Score-CAM,19,1.0,0.2651455095534768
+intact,Integrated Gradients,19,1.0,0.23490149737510468
+intact,GradientSHAP,19,1.0,0.038749145379650886
+logits+stage8,Grad-CAM,19,0.3165968958858697,0.21615019014114403
+logits+stage8,HiResCAM,19,0.2673351261450666,0.1882426774555215
+logits+stage8,Grad-CAM++,19,0.9118866366019536,0.1968545384255832
+logits+stage8,Score-CAM,19,0.9559657252623819,0.28061498070788854
+logits+stage8,Integrated Gradients,19,0.7103779993561857,0.21396035555392098
+logits+stage8,GradientSHAP,19,0.5001796554510507,0.009329014571539368
+…+stage5,Grad-CAM,19,-0.26436259796182504,0.0
+…+stage5,HiResCAM,19,0.0,0.0003390269823576303
+…+stage5,Grad-CAM++,19,-0.47795696731553594,0.0
+…+stage5,Score-CAM,19,-0.1515968998122062,0.00048504750036276024
+…+stage5,Integrated Gradients,19,0.0,0.0003390269823576303
+…+stage5,GradientSHAP,19,0.0,0.0003390269823576303
+…+stage1,Grad-CAM,19,-0.26436259796182504,0.0
+…+stage1,HiResCAM,19,0.0,0.0003390269823576303
+…+stage1,Grad-CAM++,19,-0.47795696731553594,0.0
+…+stage1,Score-CAM,19,-0.1515968998122062,0.00048504750036276024
+…+stage1,Integrated Gradients,19,0.0,0.0003390269823576303
+…+stage1,GradientSHAP,19,0.0,0.0003390269823576303
+all layers,Grad-CAM,19,-0.26436259796182504,0.0
+all layers,HiResCAM,19,0.0,0.0003390269823576303
+all layers,Grad-CAM++,19,-0.47795696731553594,0.0
+all layers,Score-CAM,19,-0.1515968998122062,0.00048504750036276024
+all layers,Integrated Gradients,19,0.0,0.0003390269823576303
+all layers,GradientSHAP,19,0.0,0.0003390269823576303

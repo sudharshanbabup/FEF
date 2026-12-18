@@ -1,0 +1,18 @@
+\begin{tabular}{lcccc|cccc}
+\toprule
+& \multicolumn{4}{c|}{$16\times16$ patch units} & \multicolumn{4}{c}{single-pixel units} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Map & AOPC & Del. & Sens.-$n$ & FEF & AOPC & Del. & Sens.-$n$ & FEF \\
+\midrule
+Grad-CAM & 0.203 & 0.135 & 0.145 & 0.485 & 0.213 & 0.142 & 0.003 & 0.466 \\
+HiResCAM & 0.165 & 0.155 & 0.146 & 0.473 & 0.225 & 0.135 & -0.013 & 0.458 \\
+Grad-CAM{+}{+} & 0.165 & 0.160 & 0.084 & 0.478 & 0.191 & 0.165 & 0.025 & 0.465 \\
+Score-CAM & 0.151 & 0.167 & 0.063 & 0.472 & 0.179 & 0.163 & 0.023 & 0.462 \\
+Integrated Gradients & 0.118 & 0.210 & 0.089 & 0.436 & 0.176 & 0.204 & -0.008 & 0.428 \\
+GradientSHAP & 0.111 & 0.183 & 0.049 & 0.437 & 0.180 & 0.192 & 0.004 & 0.431 \\
+\midrule
+Uniform noise & 0.116 & 0.197 & 0.008 & 0.415 & 0.180 & 0.173 & -0.001 & 0.419 \\
+Center prior & 0.147 & 0.176 & 0.043 & 0.457 & 0.224 & 0.165 & -0.003 & 0.447 \\
+Sobel edges & 0.047 & 0.237 & -0.023 & 0.400 & 0.067 & 0.237 & -0.020 & 0.405 \\
+\bottomrule
+\end{tabular}

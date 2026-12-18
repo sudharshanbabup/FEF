@@ -1,0 +1,19 @@
+\begin{tabular}{llcccc}
+\toprule
+Corpus & Method & Precision & Recall & F$_1$ & IoU \\
+\midrule
+ChestX-Det & Grad-CAM & 0.108 & 0.108 & 0.108 & 0.070 \\
+ChestX-Det & HiResCAM & 0.154 & 0.154 & 0.154 & 0.099 \\
+ChestX-Det & Grad-CAM{+}{+} & 0.159 & 0.159 & 0.159 & 0.107 \\
+ChestX-Det & Score-CAM & 0.151 & 0.151 & 0.151 & 0.102 \\
+ChestX-Det & Integrated Gradients & 0.108 & 0.108 & 0.108 & 0.065 \\
+ChestX-Det & GradientSHAP & 0.087 & 0.087 & 0.087 & 0.052 \\
+\midrule
+ISIC 2017 & Grad-CAM & 0.473 & 0.473 & 0.473 & 0.363 \\
+ISIC 2017 & HiResCAM & 0.425 & 0.425 & 0.425 & 0.296 \\
+ISIC 2017 & Grad-CAM{+}{+} & 0.607 & 0.607 & 0.607 & 0.477 \\
+ISIC 2017 & Score-CAM & 0.581 & 0.581 & 0.581 & 0.456 \\
+ISIC 2017 & Integrated Gradients & 0.437 & 0.437 & 0.437 & 0.307 \\
+ISIC 2017 & GradientSHAP & 0.435 & 0.435 & 0.435 & 0.305 \\
+\bottomrule
+\end{tabular}

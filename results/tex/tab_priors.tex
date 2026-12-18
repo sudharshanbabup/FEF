@@ -1,0 +1,19 @@
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Control (no attribution) & ChestX-Det & ISIC 2017 \\
+\midrule
+Center, $\sigma=0.125$ & 0.050 & 0.441 \\
+Center, $\sigma=0.25$ (protocol) & 0.050 & 0.441 \\
+Center, $\sigma=0.5$ & 0.050 & 0.441 \\
+Horizontal anisotropic & 0.037 & 0.194 \\
+Vertical anisotropic & 0.017 & 0.356 \\
+Training annotations, pooled & 0.082 & 0.476 \\
+Training annotations, same class & \textbf{0.121} & \textbf{0.479} \\
+Random rectangle, class area & 0.027 & 0.123 \\
+Gray level intensity & 0.003 & 0.038 \\
+Inverted gray level & 0.011 & 0.358 \\
+Sobel edges & 0.006 & 0.107 \\
+\midrule
+Best attribution method & 0.055 & 0.347 \\
+\bottomrule
+\end{tabular}

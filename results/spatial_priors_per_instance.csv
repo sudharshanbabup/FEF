@@ -1,0 +1,3301 @@
+dataset,instance,image_id,class_index,prior,CFS
+cxr,0,69508.png,0,"Centre, sigma 0.125",0.007837765038237552
+cxr,0,69508.png,0,"Centre, sigma 0.25 (protocol)",0.007837765038237552
+cxr,0,69508.png,0,"Centre, sigma 0.5",0.007837765038237552
+cxr,0,69508.png,0,Horizontal band,0.055784356077293276
+cxr,0,69508.png,0,Vertical band,8.630086860865355e-05
+cxr,0,69508.png,0,"Training prior, pooled",0.016525301015779596
+cxr,0,69508.png,0,"Training prior, class",0.019343166231244595
+cxr,0,69508.png,0,"Random rectangle, area matched",0.0015054911851023736
+cxr,0,69508.png,0,Image intensity,0.0
+cxr,0,69508.png,0,Inverted intensity,1.8728581573674802e-05
+cxr,0,69508.png,0,Sobel edge,0.003587730240849002
+cxr,1,47271.png,1,"Centre, sigma 0.125",0.0
+cxr,1,47271.png,1,"Centre, sigma 0.25 (protocol)",0.0
+cxr,1,47271.png,1,"Centre, sigma 0.5",0.0
+cxr,1,47271.png,1,Horizontal band,0.0
+cxr,1,47271.png,1,Vertical band,0.0
+cxr,1,47271.png,1,"Training prior, pooled",0.0
+cxr,1,47271.png,1,"Training prior, class",0.0
+cxr,1,47271.png,1,"Random rectangle, area matched",0.0
+cxr,1,47271.png,1,Image intensity,0.0
+cxr,1,47271.png,1,Inverted intensity,0.0
+cxr,1,47271.png,1,Sobel edge,0.0
+cxr,2,41110.png,2,"Centre, sigma 0.125",0.0033853325982911926
+cxr,2,41110.png,2,"Centre, sigma 0.25 (protocol)",0.0033853325982911926
+cxr,2,41110.png,2,"Centre, sigma 0.5",0.0033853325982911926
+cxr,2,41110.png,2,Horizontal band,0.0
+cxr,2,41110.png,2,Vertical band,0.04386969368732084
+cxr,2,41110.png,2,"Training prior, pooled",0.019689073174052284
+cxr,2,41110.png,2,"Training prior, class",0.18294497235196222
+cxr,2,41110.png,2,"Random rectangle, area matched",0.0
+cxr,2,41110.png,2,Image intensity,0.00020801606603097642
+cxr,2,41110.png,2,Inverted intensity,0.0
+cxr,2,41110.png,2,Sobel edge,0.0009377646392593477
+cxr,3,39968.png,3,"Centre, sigma 0.125",2.799418341354714e-05
+cxr,3,39968.png,3,"Centre, sigma 0.25 (protocol)",2.799418341354714e-05
+cxr,3,39968.png,3,"Centre, sigma 0.5",2.799418341354714e-05
+cxr,3,39968.png,3,Horizontal band,0.0
+cxr,3,39968.png,3,Vertical band,0.0020419831740586454
+cxr,3,39968.png,3,"Training prior, pooled",0.0
+cxr,3,39968.png,3,"Training prior, class",0.0
+cxr,3,39968.png,3,"Random rectangle, area matched",0.0
+cxr,3,39968.png,3,Image intensity,5.2493731813562135e-05
+cxr,3,39968.png,3,Inverted intensity,0.0
+cxr,3,39968.png,3,Sobel edge,0.0007105072888207012
+cxr,4,70313.png,4,"Centre, sigma 0.125",0.35359101725889314
+cxr,4,70313.png,4,"Centre, sigma 0.25 (protocol)",0.3538825492328753
+cxr,4,70313.png,4,"Centre, sigma 0.5",0.3538825492328753
+cxr,4,70313.png,4,Horizontal band,0.22299592931460674
+cxr,4,70313.png,4,Vertical band,0.06691269142956946
+cxr,4,70313.png,4,"Training prior, pooled",0.5225759948213199
+cxr,4,70313.png,4,"Training prior, class",0.5288599215426487
+cxr,4,70313.png,4,"Random rectangle, area matched",0.1398772546532243
+cxr,4,70313.png,4,Image intensity,0.024917456608845277
+cxr,4,70313.png,4,Inverted intensity,0.08352320442665295
+cxr,4,70313.png,4,Sobel edge,0.07650628932191435
+cxr,5,69493.png,5,"Centre, sigma 0.125",0.010561730940960452
+cxr,5,69493.png,5,"Centre, sigma 0.25 (protocol)",0.010561730940960452
+cxr,5,69493.png,5,"Centre, sigma 0.5",0.010561730940960452
+cxr,5,69493.png,5,Horizontal band,0.05157886756468726
+cxr,5,69493.png,5,Vertical band,2.4562595441034913e-07
+cxr,5,69493.png,5,"Training prior, pooled",0.0036283787852195
+cxr,5,69493.png,5,"Training prior, class",0.0
+cxr,5,69493.png,5,"Random rectangle, area matched",0.0
+cxr,5,69493.png,5,Image intensity,0.0
+cxr,5,69493.png,5,Inverted intensity,0.0
+cxr,5,69493.png,5,Sobel edge,0.0
+cxr,6,55840.png,6,"Centre, sigma 0.125",0.35461792434420447
+cxr,6,55840.png,6,"Centre, sigma 0.25 (protocol)",0.35461792434420447
+cxr,6,55840.png,6,"Centre, sigma 0.5",0.35461792434420447
+cxr,6,55840.png,6,Horizontal band,0.22103031591652172
+cxr,6,55840.png,6,Vertical band,0.10124731894437493
+cxr,6,55840.png,6,"Training prior, pooled",0.5459950441803755
+cxr,6,55840.png,6,"Training prior, class",0.7012667933258165
+cxr,6,55840.png,6,"Random rectangle, area matched",0.17340574994320368
+cxr,6,55840.png,6,Image intensity,0.0017655934845609148
+cxr,6,55840.png,6,Inverted intensity,0.14268344849239614
+cxr,6,55840.png,6,Sobel edge,0.035661945679400946
+cxr,7,60752.png,7,"Centre, sigma 0.125",0.0
+cxr,7,60752.png,7,"Centre, sigma 0.25 (protocol)",0.0
+cxr,7,60752.png,7,"Centre, sigma 0.5",0.0
+cxr,7,60752.png,7,Horizontal band,0.0
+cxr,7,60752.png,7,Vertical band,0.0
+cxr,7,60752.png,7,"Training prior, pooled",2.2296544035674476e-05
+cxr,7,60752.png,7,"Training prior, class",0.0
+cxr,7,60752.png,7,"Random rectangle, area matched",0.0
+cxr,7,60752.png,7,Image intensity,0.0
+cxr,7,60752.png,7,Inverted intensity,0.0
+cxr,7,60752.png,7,Sobel edge,0.0
+cxr,8,45969.png,8,"Centre, sigma 0.125",0.0
+cxr,8,45969.png,8,"Centre, sigma 0.25 (protocol)",0.0
+cxr,8,45969.png,8,"Centre, sigma 0.5",0.0
+cxr,8,45969.png,8,Horizontal band,0.0
+cxr,8,45969.png,8,Vertical band,0.0
+cxr,8,45969.png,8,"Training prior, pooled",0.0
+cxr,8,45969.png,8,"Training prior, class",0.0
+cxr,8,45969.png,8,"Random rectangle, area matched",0.0
+cxr,8,45969.png,8,Image intensity,0.0
+cxr,8,45969.png,8,Inverted intensity,0.0
+cxr,8,45969.png,8,Sobel edge,0.0
+cxr,9,58556.png,9,"Centre, sigma 0.125",0.0
+cxr,9,58556.png,9,"Centre, sigma 0.25 (protocol)",0.0
+cxr,9,58556.png,9,"Centre, sigma 0.5",0.0
+cxr,9,58556.png,9,Horizontal band,0.0
+cxr,9,58556.png,9,Vertical band,3.626707070869887e-05
+cxr,9,58556.png,9,"Training prior, pooled",0.0
+cxr,9,58556.png,9,"Training prior, class",0.0
+cxr,9,58556.png,9,"Random rectangle, area matched",0.0
+cxr,9,58556.png,9,Image intensity,0.0
+cxr,9,58556.png,9,Inverted intensity,0.0
+cxr,9,58556.png,9,Sobel edge,0.0
+cxr,10,47241.png,10,"Centre, sigma 0.125",0.0
+cxr,10,47241.png,10,"Centre, sigma 0.25 (protocol)",0.0
+cxr,10,47241.png,10,"Centre, sigma 0.5",0.0
+cxr,10,47241.png,10,Horizontal band,0.0
+cxr,10,47241.png,10,Vertical band,0.0
+cxr,10,47241.png,10,"Training prior, pooled",0.0008433694295449178
+cxr,10,47241.png,10,"Training prior, class",0.0
+cxr,10,47241.png,10,"Random rectangle, area matched",0.0
+cxr,10,47241.png,10,Image intensity,0.0
+cxr,10,47241.png,10,Inverted intensity,0.0
+cxr,10,47241.png,10,Sobel edge,0.0
+cxr,11,45210.png,11,"Centre, sigma 0.125",0.0
+cxr,11,45210.png,11,"Centre, sigma 0.25 (protocol)",0.0
+cxr,11,45210.png,11,"Centre, sigma 0.5",0.0
+cxr,11,45210.png,11,Horizontal band,0.0
+cxr,11,45210.png,11,Vertical band,0.0
+cxr,11,45210.png,11,"Training prior, pooled",0.0
+cxr,11,45210.png,11,"Training prior, class",0.00017307026652821044
+cxr,11,45210.png,11,"Random rectangle, area matched",0.0
+cxr,11,45210.png,11,Image intensity,0.0
+cxr,11,45210.png,11,Inverted intensity,0.0
+cxr,11,45210.png,11,Sobel edge,0.0
+cxr,12,55964.png,12,"Centre, sigma 0.125",0.0009423620593495779
+cxr,12,55964.png,12,"Centre, sigma 0.25 (protocol)",0.0009423620593495779
+cxr,12,55964.png,12,"Centre, sigma 0.5",0.0009423620593495779
+cxr,12,55964.png,12,Horizontal band,0.00011852722807483336
+cxr,12,55964.png,12,Vertical band,0.012871774808138838
+cxr,12,55964.png,12,"Training prior, pooled",0.0
+cxr,12,55964.png,12,"Training prior, class",0.005737883931939563
+cxr,12,55964.png,12,"Random rectangle, area matched",0.014384915554554113
+cxr,12,55964.png,12,Image intensity,0.0
+cxr,12,55964.png,12,Inverted intensity,0.0
+cxr,12,55964.png,12,Sobel edge,0.0005021855977591947
+cxr,13,58643.png,0,"Centre, sigma 0.125",0.0
+cxr,13,58643.png,0,"Centre, sigma 0.25 (protocol)",0.0
+cxr,13,58643.png,0,"Centre, sigma 0.5",0.0
+cxr,13,58643.png,0,Horizontal band,0.0
+cxr,13,58643.png,0,Vertical band,0.0
+cxr,13,58643.png,0,"Training prior, pooled",0.0014558641335268815
+cxr,13,58643.png,0,"Training prior, class",0.031977683159594775
+cxr,13,58643.png,0,"Random rectangle, area matched",0.0
+cxr,13,58643.png,0,Image intensity,0.0
+cxr,13,58643.png,0,Inverted intensity,0.0
+cxr,13,58643.png,0,Sobel edge,0.0
+cxr,14,61892.png,1,"Centre, sigma 0.125",0.0
+cxr,14,61892.png,1,"Centre, sigma 0.25 (protocol)",0.0
+cxr,14,61892.png,1,"Centre, sigma 0.5",0.0
+cxr,14,61892.png,1,Horizontal band,0.0
+cxr,14,61892.png,1,Vertical band,0.0
+cxr,14,61892.png,1,"Training prior, pooled",0.0
+cxr,14,61892.png,1,"Training prior, class",0.0
+cxr,14,61892.png,1,"Random rectangle, area matched",0.0
+cxr,14,61892.png,1,Image intensity,0.0
+cxr,14,61892.png,1,Inverted intensity,0.0
+cxr,14,61892.png,1,Sobel edge,0.0
+cxr,15,70465.png,2,"Centre, sigma 0.125",0.08100089525498111
+cxr,15,70465.png,2,"Centre, sigma 0.25 (protocol)",0.08100089525498111
+cxr,15,70465.png,2,"Centre, sigma 0.5",0.08100089525498111
+cxr,15,70465.png,2,Horizontal band,0.01729276022858101
+cxr,15,70465.png,2,Vertical band,0.10127793046247982
+cxr,15,70465.png,2,"Training prior, pooled",0.04535642843429478
+cxr,15,70465.png,2,"Training prior, class",0.37474117467633383
+cxr,15,70465.png,2,"Random rectangle, area matched",3.056543455871689e-05
+cxr,15,70465.png,2,Image intensity,0.0004948620177782272
+cxr,15,70465.png,2,Inverted intensity,0.0
+cxr,15,70465.png,2,Sobel edge,0.0003781293677800441
+cxr,16,60778.png,3,"Centre, sigma 0.125",1.582528881152081e-05
+cxr,16,60778.png,3,"Centre, sigma 0.25 (protocol)",1.582528881152081e-05
+cxr,16,60778.png,3,"Centre, sigma 0.5",1.582528881152081e-05
+cxr,16,60778.png,3,Horizontal band,0.02302070816732368
+cxr,16,60778.png,3,Vertical band,0.0
+cxr,16,60778.png,3,"Training prior, pooled",0.07503580646890773
+cxr,16,60778.png,3,"Training prior, class",0.04750320290986201
+cxr,16,60778.png,3,"Random rectangle, area matched",0.0
+cxr,16,60778.png,3,Image intensity,0.0
+cxr,16,60778.png,3,Inverted intensity,0.0
+cxr,16,60778.png,3,Sobel edge,4.058132751667639e-05
+cxr,17,70291.png,4,"Centre, sigma 0.125",0.31144688369795576
+cxr,17,70291.png,4,"Centre, sigma 0.25 (protocol)",0.31144688369795576
+cxr,17,70291.png,4,"Centre, sigma 0.5",0.31144688369795576
+cxr,17,70291.png,4,Horizontal band,0.20216592619008728
+cxr,17,70291.png,4,Vertical band,0.040776025435162545
+cxr,17,70291.png,4,"Training prior, pooled",0.5096076899199468
+cxr,17,70291.png,4,"Training prior, class",0.5035855226313952
+cxr,17,70291.png,4,"Random rectangle, area matched",0.1074071950307685
+cxr,17,70291.png,4,Image intensity,0.0025631773584863914
+cxr,17,70291.png,4,Inverted intensity,0.0
+cxr,17,70291.png,4,Sobel edge,0.010466459500714731
+cxr,18,58647.png,5,"Centre, sigma 0.125",2.3737740881099365e-06
+cxr,18,58647.png,5,"Centre, sigma 0.25 (protocol)",2.3737740881099365e-06
+cxr,18,58647.png,5,"Centre, sigma 0.5",2.3737740881099365e-06
+cxr,18,58647.png,5,Horizontal band,0.0
+cxr,18,58647.png,5,Vertical band,0.001548283507913449
+cxr,18,58647.png,5,"Training prior, pooled",0.0034953969625332684
+cxr,18,58647.png,5,"Training prior, class",0.0256036175420799
+cxr,18,58647.png,5,"Random rectangle, area matched",2.1410643583011255e-05
+cxr,18,58647.png,5,Image intensity,0.0
+cxr,18,58647.png,5,Inverted intensity,0.0
+cxr,18,58647.png,5,Sobel edge,0.0
+cxr,19,44865.png,6,"Centre, sigma 0.125",0.316292049027986
+cxr,19,44865.png,6,"Centre, sigma 0.25 (protocol)",0.316292049027986
+cxr,19,44865.png,6,"Centre, sigma 0.5",0.316292049027986
+cxr,19,44865.png,6,Horizontal band,0.16187233490966338
+cxr,19,44865.png,6,Vertical band,0.046857919758667564
+cxr,19,44865.png,6,"Training prior, pooled",0.5356243392565141
+cxr,19,44865.png,6,"Training prior, class",0.43063478904400077
+cxr,19,44865.png,6,"Random rectangle, area matched",0.23972191733001247
+cxr,19,44865.png,6,Image intensity,0.0004418311361510869
+cxr,19,44865.png,6,Inverted intensity,1.1840116430029547e-06
+cxr,19,44865.png,6,Sobel edge,0.028597525682277636
+cxr,20,44864.png,7,"Centre, sigma 0.125",0.0
+cxr,20,44864.png,7,"Centre, sigma 0.25 (protocol)",0.0
+cxr,20,44864.png,7,"Centre, sigma 0.5",0.0
+cxr,20,44864.png,7,Horizontal band,0.0
+cxr,20,44864.png,7,Vertical band,0.0
+cxr,20,44864.png,7,"Training prior, pooled",0.0
+cxr,20,44864.png,7,"Training prior, class",0.004046132615468006
+cxr,20,44864.png,7,"Random rectangle, area matched",0.0
+cxr,20,44864.png,7,Image intensity,0.0
+cxr,20,44864.png,7,Inverted intensity,0.0
+cxr,20,44864.png,7,Sobel edge,0.0
+cxr,21,41798.png,8,"Centre, sigma 0.125",0.0
+cxr,21,41798.png,8,"Centre, sigma 0.25 (protocol)",0.0
+cxr,21,41798.png,8,"Centre, sigma 0.5",0.0
+cxr,21,41798.png,8,Horizontal band,0.0
+cxr,21,41798.png,8,Vertical band,0.0
+cxr,21,41798.png,8,"Training prior, pooled",0.0
+cxr,21,41798.png,8,"Training prior, class",0.0
+cxr,21,41798.png,8,"Random rectangle, area matched",0.0
+cxr,21,41798.png,8,Image intensity,0.0
+cxr,21,41798.png,8,Inverted intensity,0.0
+cxr,21,41798.png,8,Sobel edge,0.0
+cxr,22,68970.png,9,"Centre, sigma 0.125",0.0
+cxr,22,68970.png,9,"Centre, sigma 0.25 (protocol)",0.0
+cxr,22,68970.png,9,"Centre, sigma 0.5",0.0
+cxr,22,68970.png,9,Horizontal band,0.0
+cxr,22,68970.png,9,Vertical band,0.0
+cxr,22,68970.png,9,"Training prior, pooled",0.0
+cxr,22,68970.png,9,"Training prior, class",0.0
+cxr,22,68970.png,9,"Random rectangle, area matched",0.0
+cxr,22,68970.png,9,Image intensity,0.0
+cxr,22,68970.png,9,Inverted intensity,0.0
+cxr,22,68970.png,9,Sobel edge,0.0
+cxr,23,56804.png,10,"Centre, sigma 0.125",0.0
+cxr,23,56804.png,10,"Centre, sigma 0.25 (protocol)",0.0
+cxr,23,56804.png,10,"Centre, sigma 0.5",0.0
+cxr,23,56804.png,10,Horizontal band,0.0
+cxr,23,56804.png,10,Vertical band,0.0
+cxr,23,56804.png,10,"Training prior, pooled",0.024930986887508628
+cxr,23,56804.png,10,"Training prior, class",0.0
+cxr,23,56804.png,10,"Random rectangle, area matched",0.0
+cxr,23,56804.png,10,Image intensity,0.0
+cxr,23,56804.png,10,Inverted intensity,0.0
+cxr,23,56804.png,10,Sobel edge,0.0
+cxr,24,40841.png,11,"Centre, sigma 0.125",0.0
+cxr,24,40841.png,11,"Centre, sigma 0.25 (protocol)",0.0
+cxr,24,40841.png,11,"Centre, sigma 0.5",0.0
+cxr,24,40841.png,11,Horizontal band,0.0
+cxr,24,40841.png,11,Vertical band,0.0
+cxr,24,40841.png,11,"Training prior, pooled",0.0
+cxr,24,40841.png,11,"Training prior, class",0.0
+cxr,24,40841.png,11,"Random rectangle, area matched",0.0
+cxr,24,40841.png,11,Image intensity,0.0
+cxr,24,40841.png,11,Inverted intensity,0.0
+cxr,24,40841.png,11,Sobel edge,0.0
+cxr,25,56618.png,12,"Centre, sigma 0.125",0.0
+cxr,25,56618.png,12,"Centre, sigma 0.25 (protocol)",0.0
+cxr,25,56618.png,12,"Centre, sigma 0.5",0.0
+cxr,25,56618.png,12,Horizontal band,0.0
+cxr,25,56618.png,12,Vertical band,0.0
+cxr,25,56618.png,12,"Training prior, pooled",0.0
+cxr,25,56618.png,12,"Training prior, class",6.0049240377109236e-05
+cxr,25,56618.png,12,"Random rectangle, area matched",0.0
+cxr,25,56618.png,12,Image intensity,0.0
+cxr,25,56618.png,12,Inverted intensity,0.0
+cxr,25,56618.png,12,Sobel edge,0.0
+cxr,26,59639.png,0,"Centre, sigma 0.125",0.0
+cxr,26,59639.png,0,"Centre, sigma 0.25 (protocol)",0.0
+cxr,26,59639.png,0,"Centre, sigma 0.5",0.0
+cxr,26,59639.png,0,Horizontal band,0.0
+cxr,26,59639.png,0,Vertical band,0.0
+cxr,26,59639.png,0,"Training prior, pooled",0.005625660550341895
+cxr,26,59639.png,0,"Training prior, class",0.11019536019536022
+cxr,26,59639.png,0,"Random rectangle, area matched",0.0
+cxr,26,59639.png,0,Image intensity,0.0
+cxr,26,59639.png,0,Inverted intensity,0.0
+cxr,26,59639.png,0,Sobel edge,0.0
+cxr,27,47302.png,1,"Centre, sigma 0.125",0.0
+cxr,27,47302.png,1,"Centre, sigma 0.25 (protocol)",0.0
+cxr,27,47302.png,1,"Centre, sigma 0.5",0.0
+cxr,27,47302.png,1,Horizontal band,0.0
+cxr,27,47302.png,1,Vertical band,0.0
+cxr,27,47302.png,1,"Training prior, pooled",0.0
+cxr,27,47302.png,1,"Training prior, class",0.0
+cxr,27,47302.png,1,"Random rectangle, area matched",0.0
+cxr,27,47302.png,1,Image intensity,0.0
+cxr,27,47302.png,1,Inverted intensity,0.0
+cxr,27,47302.png,1,Sobel edge,0.0
+cxr,28,59475.png,2,"Centre, sigma 0.125",0.4183996808282209
+cxr,28,59475.png,2,"Centre, sigma 0.25 (protocol)",0.4183996808282209
+cxr,28,59475.png,2,"Centre, sigma 0.5",0.4183996808282209
+cxr,28,59475.png,2,Horizontal band,0.31647361660348267
+cxr,28,59475.png,2,Vertical band,0.11141730539568517
+cxr,28,59475.png,2,"Training prior, pooled",0.07597587642799733
+cxr,28,59475.png,2,"Training prior, class",0.27985919849364815
+cxr,28,59475.png,2,"Random rectangle, area matched",0.12266453786703847
+cxr,28,59475.png,2,Image intensity,0.0
+cxr,28,59475.png,2,Inverted intensity,0.0
+cxr,28,59475.png,2,Sobel edge,8.513034988914325e-06
+cxr,29,41141.png,3,"Centre, sigma 0.125",0.0
+cxr,29,41141.png,3,"Centre, sigma 0.25 (protocol)",0.0
+cxr,29,41141.png,3,"Centre, sigma 0.5",0.0
+cxr,29,41141.png,3,Horizontal band,0.0016633167038115214
+cxr,29,41141.png,3,Vertical band,0.0
+cxr,29,41141.png,3,"Training prior, pooled",0.0
+cxr,29,41141.png,3,"Training prior, class",0.0
+cxr,29,41141.png,3,"Random rectangle, area matched",0.0
+cxr,29,41141.png,3,Image intensity,0.0
+cxr,29,41141.png,3,Inverted intensity,0.0
+cxr,29,41141.png,3,Sobel edge,3.8417374898087246e-05
+cxr,30,67511.png,4,"Centre, sigma 0.125",0.1927454513382695
+cxr,30,67511.png,4,"Centre, sigma 0.25 (protocol)",0.1927454513382695
+cxr,30,67511.png,4,"Centre, sigma 0.5",0.1927454513382695
+cxr,30,67511.png,4,Horizontal band,0.23169584754173234
+cxr,30,67511.png,4,Vertical band,0.010462614236902425
+cxr,30,67511.png,4,"Training prior, pooled",0.5561750481279069
+cxr,30,67511.png,4,"Training prior, class",0.599899365186135
+cxr,30,67511.png,4,"Random rectangle, area matched",0.04500128334931338
+cxr,30,67511.png,4,Image intensity,0.00036091239241905885
+cxr,30,67511.png,4,Inverted intensity,0.0038141187065303677
+cxr,30,67511.png,4,Sobel edge,0.029606081376131067
+cxr,31,69046.png,5,"Centre, sigma 0.125",0.0
+cxr,31,69046.png,5,"Centre, sigma 0.25 (protocol)",0.0
+cxr,31,69046.png,5,"Centre, sigma 0.5",0.0
+cxr,31,69046.png,5,Horizontal band,0.0
+cxr,31,69046.png,5,Vertical band,0.0
+cxr,31,69046.png,5,"Training prior, pooled",0.0
+cxr,31,69046.png,5,"Training prior, class",0.0
+cxr,31,69046.png,5,"Random rectangle, area matched",0.0
+cxr,31,69046.png,5,Image intensity,0.0
+cxr,31,69046.png,5,Inverted intensity,0.0
+cxr,31,69046.png,5,Sobel edge,0.0
+cxr,32,48932.png,6,"Centre, sigma 0.125",0.28176386238759593
+cxr,32,48932.png,6,"Centre, sigma 0.25 (protocol)",0.28128407992136045
+cxr,32,48932.png,6,"Centre, sigma 0.5",0.28128407992136045
+cxr,32,48932.png,6,Horizontal band,0.13418595843587344
+cxr,32,48932.png,6,Vertical band,0.0612996551676274
+cxr,32,48932.png,6,"Training prior, pooled",0.39143979773920656
+cxr,32,48932.png,6,"Training prior, class",0.28224421860925425
+cxr,32,48932.png,6,"Random rectangle, area matched",0.06202689212877527
+cxr,32,48932.png,6,Image intensity,0.002042222665697896
+cxr,32,48932.png,6,Inverted intensity,0.0
+cxr,32,48932.png,6,Sobel edge,0.06681486998400381
+cxr,33,41102.png,7,"Centre, sigma 0.125",0.0060819701909906
+cxr,33,41102.png,7,"Centre, sigma 0.25 (protocol)",0.0060819701909906
+cxr,33,41102.png,7,"Centre, sigma 0.5",0.0060819701909906
+cxr,33,41102.png,7,Horizontal band,0.06339911746254966
+cxr,33,41102.png,7,Vertical band,1.705191562285852e-06
+cxr,33,41102.png,7,"Training prior, pooled",0.13029259234842994
+cxr,33,41102.png,7,"Training prior, class",0.31210919326121916
+cxr,33,41102.png,7,"Random rectangle, area matched",0.020954721637811435
+cxr,33,41102.png,7,Image intensity,0.0
+cxr,33,41102.png,7,Inverted intensity,3.274051004957261e-05
+cxr,33,41102.png,7,Sobel edge,0.0005931915133316434
+cxr,34,56796.png,8,"Centre, sigma 0.125",0.0
+cxr,34,56796.png,8,"Centre, sigma 0.25 (protocol)",0.0
+cxr,34,56796.png,8,"Centre, sigma 0.5",0.0
+cxr,34,56796.png,8,Horizontal band,0.0
+cxr,34,56796.png,8,Vertical band,0.0
+cxr,34,56796.png,8,"Training prior, pooled",0.0
+cxr,34,56796.png,8,"Training prior, class",0.0
+cxr,34,56796.png,8,"Random rectangle, area matched",0.0
+cxr,34,56796.png,8,Image intensity,0.0
+cxr,34,56796.png,8,Inverted intensity,0.0
+cxr,34,56796.png,8,Sobel edge,0.0
+cxr,35,69089.png,9,"Centre, sigma 0.125",2.5693483169162682e-05
+cxr,35,69089.png,9,"Centre, sigma 0.25 (protocol)",2.5693483169162682e-05
+cxr,35,69089.png,9,"Centre, sigma 0.5",2.5693483169162682e-05
+cxr,35,69089.png,9,Horizontal band,0.0
+cxr,35,69089.png,9,Vertical band,1.4439622323656112e-05
+cxr,35,69089.png,9,"Training prior, pooled",0.0
+cxr,35,69089.png,9,"Training prior, class",0.004360779474661038
+cxr,35,69089.png,9,"Random rectangle, area matched",0.0
+cxr,35,69089.png,9,Image intensity,0.0
+cxr,35,69089.png,9,Inverted intensity,0.0
+cxr,35,69089.png,9,Sobel edge,0.0
+cxr,36,62061.png,10,"Centre, sigma 0.125",0.0
+cxr,36,62061.png,10,"Centre, sigma 0.25 (protocol)",0.0
+cxr,36,62061.png,10,"Centre, sigma 0.5",0.0
+cxr,36,62061.png,10,Horizontal band,0.0
+cxr,36,62061.png,10,Vertical band,0.0
+cxr,36,62061.png,10,"Training prior, pooled",0.0
+cxr,36,62061.png,10,"Training prior, class",0.0
+cxr,36,62061.png,10,"Random rectangle, area matched",0.0
+cxr,36,62061.png,10,Image intensity,0.0
+cxr,36,62061.png,10,Inverted intensity,0.0
+cxr,36,62061.png,10,Sobel edge,0.0
+cxr,37,62114.png,11,"Centre, sigma 0.125",0.0
+cxr,37,62114.png,11,"Centre, sigma 0.25 (protocol)",0.0
+cxr,37,62114.png,11,"Centre, sigma 0.5",0.0
+cxr,37,62114.png,11,Horizontal band,0.0
+cxr,37,62114.png,11,Vertical band,0.0
+cxr,37,62114.png,11,"Training prior, pooled",0.0
+cxr,37,62114.png,11,"Training prior, class",0.0
+cxr,37,62114.png,11,"Random rectangle, area matched",0.0
+cxr,37,62114.png,11,Image intensity,0.0
+cxr,37,62114.png,11,Inverted intensity,0.0
+cxr,37,62114.png,11,Sobel edge,0.0
+cxr,38,45618.png,12,"Centre, sigma 0.125",0.0
+cxr,38,45618.png,12,"Centre, sigma 0.25 (protocol)",0.0
+cxr,38,45618.png,12,"Centre, sigma 0.5",0.0
+cxr,38,45618.png,12,Horizontal band,0.0
+cxr,38,45618.png,12,Vertical band,0.0
+cxr,38,45618.png,12,"Training prior, pooled",0.0
+cxr,38,45618.png,12,"Training prior, class",0.0
+cxr,38,45618.png,12,"Random rectangle, area matched",0.0
+cxr,38,45618.png,12,Image intensity,0.0
+cxr,38,45618.png,12,Inverted intensity,0.0
+cxr,38,45618.png,12,Sobel edge,0.0
+cxr,39,70496.png,0,"Centre, sigma 0.125",0.05608658914416771
+cxr,39,70496.png,0,"Centre, sigma 0.25 (protocol)",0.05608658914416771
+cxr,39,70496.png,0,"Centre, sigma 0.5",0.05608658914416771
+cxr,39,70496.png,0,Horizontal band,0.07209852323765292
+cxr,39,70496.png,0,Vertical band,0.008747296698952328
+cxr,39,70496.png,0,"Training prior, pooled",0.12479475122101187
+cxr,39,70496.png,0,"Training prior, class",0.16083537142671353
+cxr,39,70496.png,0,"Random rectangle, area matched",0.002482596593567815
+cxr,39,70496.png,0,Image intensity,0.0
+cxr,39,70496.png,0,Inverted intensity,0.0
+cxr,39,70496.png,0,Sobel edge,0.002024105447452556
+cxr,40,42351.png,1,"Centre, sigma 0.125",0.0
+cxr,40,42351.png,1,"Centre, sigma 0.25 (protocol)",0.0
+cxr,40,42351.png,1,"Centre, sigma 0.5",0.0
+cxr,40,42351.png,1,Horizontal band,0.0
+cxr,40,42351.png,1,Vertical band,0.00042625745950554135
+cxr,40,42351.png,1,"Training prior, pooled",0.0
+cxr,40,42351.png,1,"Training prior, class",0.09321771698420452
+cxr,40,42351.png,1,"Random rectangle, area matched",0.00010578652279699566
+cxr,40,42351.png,1,Image intensity,0.0
+cxr,40,42351.png,1,Inverted intensity,0.0
+cxr,40,42351.png,1,Sobel edge,0.0
+cxr,41,70895.png,2,"Centre, sigma 0.125",0.009492887249027806
+cxr,41,70895.png,2,"Centre, sigma 0.25 (protocol)",0.009492887249027806
+cxr,41,70895.png,2,"Centre, sigma 0.5",0.009492887249027806
+cxr,41,70895.png,2,Horizontal band,0.0
+cxr,41,70895.png,2,Vertical band,0.05639648910260606
+cxr,41,70895.png,2,"Training prior, pooled",0.0018315388104720245
+cxr,41,70895.png,2,"Training prior, class",0.12334238414593107
+cxr,41,70895.png,2,"Random rectangle, area matched",0.19016293319632424
+cxr,41,70895.png,2,Image intensity,0.16894279571739532
+cxr,41,70895.png,2,Inverted intensity,0.0
+cxr,41,70895.png,2,Sobel edge,4.0199954574051333e-07
+cxr,42,70917.png,3,"Centre, sigma 0.125",0.04987534805834087
+cxr,42,70917.png,3,"Centre, sigma 0.25 (protocol)",0.04987534805834087
+cxr,42,70917.png,3,"Centre, sigma 0.5",0.04987534805834087
+cxr,42,70917.png,3,Horizontal band,0.06526605616245786
+cxr,42,70917.png,3,Vertical band,0.005942352753547824
+cxr,42,70917.png,3,"Training prior, pooled",0.24117986959654955
+cxr,42,70917.png,3,"Training prior, class",0.22362084331668863
+cxr,42,70917.png,3,"Random rectangle, area matched",0.07999004893402228
+cxr,42,70917.png,3,Image intensity,0.0007164696379685307
+cxr,42,70917.png,3,Inverted intensity,0.013569319486833247
+cxr,42,70917.png,3,Sobel edge,0.031495645121063044
+cxr,43,70280.png,4,"Centre, sigma 0.125",0.33525816333141445
+cxr,43,70280.png,4,"Centre, sigma 0.25 (protocol)",0.33525816333141445
+cxr,43,70280.png,4,"Centre, sigma 0.5",0.33525816333141445
+cxr,43,70280.png,4,Horizontal band,0.1840937412742762
+cxr,43,70280.png,4,Vertical band,0.058217612954396696
+cxr,43,70280.png,4,"Training prior, pooled",0.6458363146974603
+cxr,43,70280.png,4,"Training prior, class",0.6640984312808254
+cxr,43,70280.png,4,"Random rectangle, area matched",0.08176236349108879
+cxr,43,70280.png,4,Image intensity,0.014022713453510732
+cxr,43,70280.png,4,Inverted intensity,0.0009441604211410009
+cxr,43,70280.png,4,Sobel edge,0.02693920705656805
+cxr,44,60755.png,5,"Centre, sigma 0.125",0.0
+cxr,44,60755.png,5,"Centre, sigma 0.25 (protocol)",0.0
+cxr,44,60755.png,5,"Centre, sigma 0.5",0.0
+cxr,44,60755.png,5,Horizontal band,0.0
+cxr,44,60755.png,5,Vertical band,0.0
+cxr,44,60755.png,5,"Training prior, pooled",0.0
+cxr,44,60755.png,5,"Training prior, class",0.0
+cxr,44,60755.png,5,"Random rectangle, area matched",0.0
+cxr,44,60755.png,5,Image intensity,0.0
+cxr,44,60755.png,5,Inverted intensity,0.0
+cxr,44,60755.png,5,Sobel edge,0.0
+cxr,45,47241.png,6,"Centre, sigma 0.125",0.3773171370697202
+cxr,45,47241.png,6,"Centre, sigma 0.25 (protocol)",0.3770018647528991
+cxr,45,47241.png,6,"Centre, sigma 0.5",0.3770018647528991
+cxr,45,47241.png,6,Horizontal band,0.2127836860809835
+cxr,45,47241.png,6,Vertical band,0.06806161966803373
+cxr,45,47241.png,6,"Training prior, pooled",0.6947149831256325
+cxr,45,47241.png,6,"Training prior, class",0.5585856471321742
+cxr,45,47241.png,6,"Random rectangle, area matched",0.23752566287920898
+cxr,45,47241.png,6,Image intensity,0.0006208230204034988
+cxr,45,47241.png,6,Inverted intensity,0.061241361192744904
+cxr,45,47241.png,6,Sobel edge,0.018442516876579464
+cxr,46,62083.png,7,"Centre, sigma 0.125",0.0
+cxr,46,62083.png,7,"Centre, sigma 0.25 (protocol)",0.0
+cxr,46,62083.png,7,"Centre, sigma 0.5",0.0
+cxr,46,62083.png,7,Horizontal band,0.0
+cxr,46,62083.png,7,Vertical band,0.0
+cxr,46,62083.png,7,"Training prior, pooled",0.0
+cxr,46,62083.png,7,"Training prior, class",0.0
+cxr,46,62083.png,7,"Random rectangle, area matched",0.0
+cxr,46,62083.png,7,Image intensity,0.0
+cxr,46,62083.png,7,Inverted intensity,0.0
+cxr,46,62083.png,7,Sobel edge,0.0
+cxr,47,62061.png,8,"Centre, sigma 0.125",0.0
+cxr,47,62061.png,8,"Centre, sigma 0.25 (protocol)",0.0
+cxr,47,62061.png,8,"Centre, sigma 0.5",0.0
+cxr,47,62061.png,8,Horizontal band,0.0
+cxr,47,62061.png,8,Vertical band,0.0
+cxr,47,62061.png,8,"Training prior, pooled",0.0
+cxr,47,62061.png,8,"Training prior, class",0.01175576642715818
+cxr,47,62061.png,8,"Random rectangle, area matched",7.429645803008248e-05
+cxr,47,62061.png,8,Image intensity,0.0
+cxr,47,62061.png,8,Inverted intensity,0.0
+cxr,47,62061.png,8,Sobel edge,7.429645803008248e-05
+cxr,48,69450.png,9,"Centre, sigma 0.125",0.01737655693950178
+cxr,48,69450.png,9,"Centre, sigma 0.25 (protocol)",0.01737655693950178
+cxr,48,69450.png,9,"Centre, sigma 0.5",0.01737655693950178
+cxr,48,69450.png,9,Horizontal band,0.07119157833577335
+cxr,48,69450.png,9,Vertical band,0.0001020421178841567
+cxr,48,69450.png,9,"Training prior, pooled",0.0016685568286991775
+cxr,48,69450.png,9,"Training prior, class",0.00015972705840260165
+cxr,48,69450.png,9,"Random rectangle, area matched",0.0
+cxr,48,69450.png,9,Image intensity,0.0
+cxr,48,69450.png,9,Inverted intensity,0.0
+cxr,48,69450.png,9,Sobel edge,0.0
+cxr,49,59433.png,10,"Centre, sigma 0.125",0.0
+cxr,49,59433.png,10,"Centre, sigma 0.25 (protocol)",0.0
+cxr,49,59433.png,10,"Centre, sigma 0.5",0.0
+cxr,49,59433.png,10,Horizontal band,0.0
+cxr,49,59433.png,10,Vertical band,0.0
+cxr,49,59433.png,10,"Training prior, pooled",0.0
+cxr,49,59433.png,10,"Training prior, class",0.00021039343572480537
+cxr,49,59433.png,10,"Random rectangle, area matched",0.0
+cxr,49,59433.png,10,Image intensity,0.0
+cxr,49,59433.png,10,Inverted intensity,0.0
+cxr,49,59433.png,10,Sobel edge,0.0
+cxr,50,46938.png,11,"Centre, sigma 0.125",0.0
+cxr,50,46938.png,11,"Centre, sigma 0.25 (protocol)",0.0
+cxr,50,46938.png,11,"Centre, sigma 0.5",0.0
+cxr,50,46938.png,11,Horizontal band,0.01944684581059069
+cxr,50,46938.png,11,Vertical band,0.0
+cxr,50,46938.png,11,"Training prior, pooled",0.008732914734667212
+cxr,50,46938.png,11,"Training prior, class",0.018026970931302903
+cxr,50,46938.png,11,"Random rectangle, area matched",0.00037910287478500656
+cxr,50,46938.png,11,Image intensity,0.0
+cxr,50,46938.png,11,Inverted intensity,1.3418235162512628e-05
+cxr,50,46938.png,11,Sobel edge,7.03379794865877e-05
+cxr,51,45689.png,12,"Centre, sigma 0.125",0.0
+cxr,51,45689.png,12,"Centre, sigma 0.25 (protocol)",0.0
+cxr,51,45689.png,12,"Centre, sigma 0.5",0.0
+cxr,51,45689.png,12,Horizontal band,0.0
+cxr,51,45689.png,12,Vertical band,0.0
+cxr,51,45689.png,12,"Training prior, pooled",0.0
+cxr,51,45689.png,12,"Training prior, class",0.0
+cxr,51,45689.png,12,"Random rectangle, area matched",0.0
+cxr,51,45689.png,12,Image intensity,0.0
+cxr,51,45689.png,12,Inverted intensity,0.0
+cxr,51,45689.png,12,Sobel edge,0.0
+cxr,52,45206.png,0,"Centre, sigma 0.125",0.0
+cxr,52,45206.png,0,"Centre, sigma 0.25 (protocol)",0.0
+cxr,52,45206.png,0,"Centre, sigma 0.5",0.0
+cxr,52,45206.png,0,Horizontal band,0.0
+cxr,52,45206.png,0,Vertical band,0.0
+cxr,52,45206.png,0,"Training prior, pooled",0.03393241764062004
+cxr,52,45206.png,0,"Training prior, class",0.0
+cxr,52,45206.png,0,"Random rectangle, area matched",0.0
+cxr,52,45206.png,0,Image intensity,0.0
+cxr,52,45206.png,0,Inverted intensity,0.0
+cxr,52,45206.png,0,Sobel edge,0.0
+cxr,53,69989.png,1,"Centre, sigma 0.125",0.0
+cxr,53,69989.png,1,"Centre, sigma 0.25 (protocol)",0.0
+cxr,53,69989.png,1,"Centre, sigma 0.5",0.0
+cxr,53,69989.png,1,Horizontal band,0.0
+cxr,53,69989.png,1,Vertical band,0.0
+cxr,53,69989.png,1,"Training prior, pooled",0.0
+cxr,53,69989.png,1,"Training prior, class",0.0
+cxr,53,69989.png,1,"Random rectangle, area matched",0.0
+cxr,53,69989.png,1,Image intensity,0.0
+cxr,53,69989.png,1,Inverted intensity,0.0
+cxr,53,69989.png,1,Sobel edge,0.0
+cxr,54,36346.png,2,"Centre, sigma 0.125",0.24844223612422164
+cxr,54,36346.png,2,"Centre, sigma 0.25 (protocol)",0.24844223612422164
+cxr,54,36346.png,2,"Centre, sigma 0.5",0.24844223612422164
+cxr,54,36346.png,2,Horizontal band,0.14103555236434273
+cxr,54,36346.png,2,Vertical band,0.11761787601361558
+cxr,54,36346.png,2,"Training prior, pooled",0.13472651429387347
+cxr,54,36346.png,2,"Training prior, class",0.6355704753297199
+cxr,54,36346.png,2,"Random rectangle, area matched",0.04729925439214575
+cxr,54,36346.png,2,Image intensity,0.0
+cxr,54,36346.png,2,Inverted intensity,0.0
+cxr,54,36346.png,2,Sobel edge,0.0003753225428102275
+cxr,55,60847.png,3,"Centre, sigma 0.125",0.0
+cxr,55,60847.png,3,"Centre, sigma 0.25 (protocol)",0.0
+cxr,55,60847.png,3,"Centre, sigma 0.5",0.0
+cxr,55,60847.png,3,Horizontal band,0.0
+cxr,55,60847.png,3,Vertical band,0.0
+cxr,55,60847.png,3,"Training prior, pooled",0.08969824695852094
+cxr,55,60847.png,3,"Training prior, class",0.012278031456113649
+cxr,55,60847.png,3,"Random rectangle, area matched",0.0
+cxr,55,60847.png,3,Image intensity,0.0
+cxr,55,60847.png,3,Inverted intensity,0.0
+cxr,55,60847.png,3,Sobel edge,7.759065498151402e-07
+cxr,56,39796.png,4,"Centre, sigma 0.125",0.09666630845627826
+cxr,56,39796.png,4,"Centre, sigma 0.25 (protocol)",0.09666630845627826
+cxr,56,39796.png,4,"Centre, sigma 0.5",0.09666630845627826
+cxr,56,39796.png,4,Horizontal band,0.13975192260422756
+cxr,56,39796.png,4,Vertical band,0.0055812815636268895
+cxr,56,39796.png,4,"Training prior, pooled",0.2344229374243323
+cxr,56,39796.png,4,"Training prior, class",0.4050822156866344
+cxr,56,39796.png,4,"Random rectangle, area matched",0.10077716579405055
+cxr,56,39796.png,4,Image intensity,0.0
+cxr,56,39796.png,4,Inverted intensity,0.0
+cxr,56,39796.png,4,Sobel edge,0.0159610171065612
+cxr,57,70935.png,5,"Centre, sigma 0.125",0.020422939206902614
+cxr,57,70935.png,5,"Centre, sigma 0.25 (protocol)",0.020422939206902614
+cxr,57,70935.png,5,"Centre, sigma 0.5",0.020422939206902614
+cxr,57,70935.png,5,Horizontal band,0.05235805135618195
+cxr,57,70935.png,5,Vertical band,0.0002185240604917602
+cxr,57,70935.png,5,"Training prior, pooled",0.1990694845849355
+cxr,57,70935.png,5,"Training prior, class",0.2097594856316999
+cxr,57,70935.png,5,"Random rectangle, area matched",0.002086357818894979
+cxr,57,70935.png,5,Image intensity,0.005604217347238219
+cxr,57,70935.png,5,Inverted intensity,0.0
+cxr,57,70935.png,5,Sobel edge,0.0011245554052634113
+cxr,58,46978.png,6,"Centre, sigma 0.125",0.026972952200897404
+cxr,58,46978.png,6,"Centre, sigma 0.25 (protocol)",0.026972952200897404
+cxr,58,46978.png,6,"Centre, sigma 0.5",0.026972952200897404
+cxr,58,46978.png,6,Horizontal band,0.051277158852421435
+cxr,58,46978.png,6,Vertical band,0.0005802934357796567
+cxr,58,46978.png,6,"Training prior, pooled",0.1917421400720884
+cxr,58,46978.png,6,"Training prior, class",0.36970870716364856
+cxr,58,46978.png,6,"Random rectangle, area matched",0.09873825238213162
+cxr,58,46978.png,6,Image intensity,0.0
+cxr,58,46978.png,6,Inverted intensity,3.428684712314324e-08
+cxr,58,46978.png,6,Sobel edge,0.003388814525777089
+cxr,59,44865.png,7,"Centre, sigma 0.125",0.0
+cxr,59,44865.png,7,"Centre, sigma 0.25 (protocol)",0.0
+cxr,59,44865.png,7,"Centre, sigma 0.5",0.0
+cxr,59,44865.png,7,Horizontal band,0.0
+cxr,59,44865.png,7,Vertical band,0.0
+cxr,59,44865.png,7,"Training prior, pooled",0.0
+cxr,59,44865.png,7,"Training prior, class",0.0020333101385361977
+cxr,59,44865.png,7,"Random rectangle, area matched",0.0
+cxr,59,44865.png,7,Image intensity,0.0
+cxr,59,44865.png,7,Inverted intensity,0.0
+cxr,59,44865.png,7,Sobel edge,0.0
+cxr,60,45606.png,8,"Centre, sigma 0.125",0.0
+cxr,60,45606.png,8,"Centre, sigma 0.25 (protocol)",0.0
+cxr,60,45606.png,8,"Centre, sigma 0.5",0.0
+cxr,60,45606.png,8,Horizontal band,0.0
+cxr,60,45606.png,8,Vertical band,0.0
+cxr,60,45606.png,8,"Training prior, pooled",0.0
+cxr,60,45606.png,8,"Training prior, class",0.0
+cxr,60,45606.png,8,"Random rectangle, area matched",0.1631871392350434
+cxr,60,45606.png,8,Image intensity,0.0
+cxr,60,45606.png,8,Inverted intensity,0.0
+cxr,60,45606.png,8,Sobel edge,0.0
+cxr,61,56752.png,9,"Centre, sigma 0.125",0.0
+cxr,61,56752.png,9,"Centre, sigma 0.25 (protocol)",0.0
+cxr,61,56752.png,9,"Centre, sigma 0.5",0.0
+cxr,61,56752.png,9,Horizontal band,0.0
+cxr,61,56752.png,9,Vertical band,0.0
+cxr,61,56752.png,9,"Training prior, pooled",0.0
+cxr,61,56752.png,9,"Training prior, class",0.0
+cxr,61,56752.png,9,"Random rectangle, area matched",0.0
+cxr,61,56752.png,9,Image intensity,0.0
+cxr,61,56752.png,9,Inverted intensity,0.0
+cxr,61,56752.png,9,Sobel edge,0.0
+cxr,62,47233.png,10,"Centre, sigma 0.125",0.0
+cxr,62,47233.png,10,"Centre, sigma 0.25 (protocol)",0.0
+cxr,62,47233.png,10,"Centre, sigma 0.5",0.0
+cxr,62,47233.png,10,Horizontal band,0.0
+cxr,62,47233.png,10,Vertical band,0.0
+cxr,62,47233.png,10,"Training prior, pooled",0.0
+cxr,62,47233.png,10,"Training prior, class",0.0
+cxr,62,47233.png,10,"Random rectangle, area matched",0.0
+cxr,62,47233.png,10,Image intensity,0.0
+cxr,62,47233.png,10,Inverted intensity,0.0
+cxr,62,47233.png,10,Sobel edge,0.0
+cxr,63,61716.png,11,"Centre, sigma 0.125",0.0
+cxr,63,61716.png,11,"Centre, sigma 0.25 (protocol)",0.0
+cxr,63,61716.png,11,"Centre, sigma 0.5",0.0
+cxr,63,61716.png,11,Horizontal band,0.0
+cxr,63,61716.png,11,Vertical band,0.0
+cxr,63,61716.png,11,"Training prior, pooled",0.0
+cxr,63,61716.png,11,"Training prior, class",0.0
+cxr,63,61716.png,11,"Random rectangle, area matched",0.0
+cxr,63,61716.png,11,Image intensity,0.0
+cxr,63,61716.png,11,Inverted intensity,0.0
+cxr,63,61716.png,11,Sobel edge,0.0
+cxr,64,41165.png,12,"Centre, sigma 0.125",0.0
+cxr,64,41165.png,12,"Centre, sigma 0.25 (protocol)",0.0
+cxr,64,41165.png,12,"Centre, sigma 0.5",0.0
+cxr,64,41165.png,12,Horizontal band,0.0
+cxr,64,41165.png,12,Vertical band,0.0
+cxr,64,41165.png,12,"Training prior, pooled",0.0
+cxr,64,41165.png,12,"Training prior, class",0.0
+cxr,64,41165.png,12,"Random rectangle, area matched",0.0
+cxr,64,41165.png,12,Image intensity,0.0
+cxr,64,41165.png,12,Inverted intensity,0.0
+cxr,64,41165.png,12,Sobel edge,0.0
+cxr,65,45210.png,0,"Centre, sigma 0.125",0.0006011526232114467
+cxr,65,45210.png,0,"Centre, sigma 0.25 (protocol)",0.0006011526232114467
+cxr,65,45210.png,0,"Centre, sigma 0.5",0.0006011526232114467
+cxr,65,45210.png,0,Horizontal band,0.0096786013400335
+cxr,65,45210.png,0,Vertical band,0.0015373995983935743
+cxr,65,45210.png,0,"Training prior, pooled",0.0021199051654560127
+cxr,65,45210.png,0,"Training prior, class",0.07424242424242423
+cxr,65,45210.png,0,"Random rectangle, area matched",0.0
+cxr,65,45210.png,0,Image intensity,0.0
+cxr,65,45210.png,0,Inverted intensity,0.0
+cxr,65,45210.png,0,Sobel edge,0.0
+cxr,66,60752.png,1,"Centre, sigma 0.125",0.0
+cxr,66,60752.png,1,"Centre, sigma 0.25 (protocol)",0.0
+cxr,66,60752.png,1,"Centre, sigma 0.5",0.0
+cxr,66,60752.png,1,Horizontal band,0.0
+cxr,66,60752.png,1,Vertical band,0.0
+cxr,66,60752.png,1,"Training prior, pooled",0.0
+cxr,66,60752.png,1,"Training prior, class",0.0
+cxr,66,60752.png,1,"Random rectangle, area matched",0.0
+cxr,66,60752.png,1,Image intensity,0.0
+cxr,66,60752.png,1,Inverted intensity,0.0
+cxr,66,60752.png,1,Sobel edge,0.0
+cxr,67,57530.png,2,"Centre, sigma 0.125",0.12468665000075352
+cxr,67,57530.png,2,"Centre, sigma 0.25 (protocol)",0.12468665000075352
+cxr,67,57530.png,2,"Centre, sigma 0.5",0.12468665000075352
+cxr,67,57530.png,2,Horizontal band,0.04165206935695395
+cxr,67,57530.png,2,Vertical band,0.11417049682643905
+cxr,67,57530.png,2,"Training prior, pooled",0.07133493893110399
+cxr,67,57530.png,2,"Training prior, class",0.7645080798902842
+cxr,67,57530.png,2,"Random rectangle, area matched",0.17868553649117247
+cxr,67,57530.png,2,Image intensity,0.0
+cxr,67,57530.png,2,Inverted intensity,0.0
+cxr,67,57530.png,2,Sobel edge,1.2155235648961549e-05
+cxr,68,70314.png,3,"Centre, sigma 0.125",0.2849466359692665
+cxr,68,70314.png,3,"Centre, sigma 0.25 (protocol)",0.2846928987538373
+cxr,68,70314.png,3,"Centre, sigma 0.5",0.2846928987538373
+cxr,68,70314.png,3,Horizontal band,0.14878999444088634
+cxr,68,70314.png,3,Vertical band,0.04443881883543613
+cxr,68,70314.png,3,"Training prior, pooled",0.6706222102185838
+cxr,68,70314.png,3,"Training prior, class",0.6540725430058851
+cxr,68,70314.png,3,"Random rectangle, area matched",0.0699773528787375
+cxr,68,70314.png,3,Image intensity,0.0068436431941095
+cxr,68,70314.png,3,Inverted intensity,0.08896930927480513
+cxr,68,70314.png,3,Sobel edge,0.0366066013625605
+cxr,69,69085.png,4,"Centre, sigma 0.125",0.019516502611994876
+cxr,69,69085.png,4,"Centre, sigma 0.25 (protocol)",0.019516502611994876
+cxr,69,69085.png,4,"Centre, sigma 0.5",0.019516502611994876
+cxr,69,69085.png,4,Horizontal band,0.04800930928434877
+cxr,69,69085.png,4,Vertical band,7.182664509877655e-05
+cxr,69,69085.png,4,"Training prior, pooled",0.16118268855312085
+cxr,69,69085.png,4,"Training prior, class",0.13099395349378118
+cxr,69,69085.png,4,"Random rectangle, area matched",0.0
+cxr,69,69085.png,4,Image intensity,0.0002993383234918296
+cxr,69,69085.png,4,Inverted intensity,0.0012335316229334695
+cxr,69,69085.png,4,Sobel edge,0.0018662200553234362
+cxr,70,59573.png,5,"Centre, sigma 0.125",0.0
+cxr,70,59573.png,5,"Centre, sigma 0.25 (protocol)",0.0
+cxr,70,59573.png,5,"Centre, sigma 0.5",0.0
+cxr,70,59573.png,5,Horizontal band,0.0
+cxr,70,59573.png,5,Vertical band,0.0
+cxr,70,59573.png,5,"Training prior, pooled",0.0
+cxr,70,59573.png,5,"Training prior, class",0.04067499993521576
+cxr,70,59573.png,5,"Random rectangle, area matched",0.0
+cxr,70,59573.png,5,Image intensity,0.0
+cxr,70,59573.png,5,Inverted intensity,0.0
+cxr,70,59573.png,5,Sobel edge,0.0
+cxr,71,36365.png,6,"Centre, sigma 0.125",0.0010686588639352579
+cxr,71,36365.png,6,"Centre, sigma 0.25 (protocol)",0.0010686588639352579
+cxr,71,36365.png,6,"Centre, sigma 0.5",0.0010686588639352579
+cxr,71,36365.png,6,Horizontal band,0.0006592921760083314
+cxr,71,36365.png,6,Vertical band,0.0008438601065118125
+cxr,71,36365.png,6,"Training prior, pooled",0.00040988718021197886
+cxr,71,36365.png,6,"Training prior, class",0.1319533212917697
+cxr,71,36365.png,6,"Random rectangle, area matched",0.016113838861894665
+cxr,71,36365.png,6,Image intensity,0.0
+cxr,71,36365.png,6,Inverted intensity,0.0
+cxr,71,36365.png,6,Sobel edge,0.0026049422417538633
+cxr,72,40078.png,7,"Centre, sigma 0.125",0.0
+cxr,72,40078.png,7,"Centre, sigma 0.25 (protocol)",0.0
+cxr,72,40078.png,7,"Centre, sigma 0.5",0.0
+cxr,72,40078.png,7,Horizontal band,0.0
+cxr,72,40078.png,7,Vertical band,0.0
+cxr,72,40078.png,7,"Training prior, pooled",0.0
+cxr,72,40078.png,7,"Training prior, class",0.0
+cxr,72,40078.png,7,"Random rectangle, area matched",0.0
+cxr,72,40078.png,7,Image intensity,0.0
+cxr,72,40078.png,7,Inverted intensity,0.0
+cxr,72,40078.png,7,Sobel edge,0.0
+cxr,73,45817.png,8,"Centre, sigma 0.125",0.0
+cxr,73,45817.png,8,"Centre, sigma 0.25 (protocol)",0.0
+cxr,73,45817.png,8,"Centre, sigma 0.5",0.0
+cxr,73,45817.png,8,Horizontal band,0.0
+cxr,73,45817.png,8,Vertical band,0.0
+cxr,73,45817.png,8,"Training prior, pooled",0.0
+cxr,73,45817.png,8,"Training prior, class",0.0
+cxr,73,45817.png,8,"Random rectangle, area matched",0.0
+cxr,73,45817.png,8,Image intensity,0.0
+cxr,73,45817.png,8,Inverted intensity,0.0
+cxr,73,45817.png,8,Sobel edge,0.0
+cxr,74,46934.png,9,"Centre, sigma 0.125",0.0
+cxr,74,46934.png,9,"Centre, sigma 0.25 (protocol)",0.0
+cxr,74,46934.png,9,"Centre, sigma 0.5",0.0
+cxr,74,46934.png,9,Horizontal band,0.0026137147420771775
+cxr,74,46934.png,9,Vertical band,0.0
+cxr,74,46934.png,9,"Training prior, pooled",0.0057652798387609885
+cxr,74,46934.png,9,"Training prior, class",0.010854407718689934
+cxr,74,46934.png,9,"Random rectangle, area matched",0.0
+cxr,74,46934.png,9,Image intensity,0.0
+cxr,74,46934.png,9,Inverted intensity,0.0
+cxr,74,46934.png,9,Sobel edge,0.0
+cxr,75,47225.png,10,"Centre, sigma 0.125",0.0
+cxr,75,47225.png,10,"Centre, sigma 0.25 (protocol)",0.0
+cxr,75,47225.png,10,"Centre, sigma 0.5",0.0
+cxr,75,47225.png,10,Horizontal band,0.0
+cxr,75,47225.png,10,Vertical band,0.0
+cxr,75,47225.png,10,"Training prior, pooled",0.0
+cxr,75,47225.png,10,"Training prior, class",0.0
+cxr,75,47225.png,10,"Random rectangle, area matched",0.0
+cxr,75,47225.png,10,Image intensity,0.0
+cxr,75,47225.png,10,Inverted intensity,0.0
+cxr,75,47225.png,10,Sobel edge,0.0
+cxr,76,46939.png,11,"Centre, sigma 0.125",0.00014169305595031188
+cxr,76,46939.png,11,"Centre, sigma 0.25 (protocol)",0.00014169305595031188
+cxr,76,46939.png,11,"Centre, sigma 0.5",0.00014169305595031188
+cxr,76,46939.png,11,Horizontal band,0.022801043802905888
+cxr,76,46939.png,11,Vertical band,0.0
+cxr,76,46939.png,11,"Training prior, pooled",0.022343393993911997
+cxr,76,46939.png,11,"Training prior, class",0.029756898610627826
+cxr,76,46939.png,11,"Random rectangle, area matched",0.0011030890323074864
+cxr,76,46939.png,11,Image intensity,0.0
+cxr,76,46939.png,11,Inverted intensity,0.0
+cxr,76,46939.png,11,Sobel edge,0.00011077306828206886
+cxr,77,62061.png,12,"Centre, sigma 0.125",0.0
+cxr,77,62061.png,12,"Centre, sigma 0.25 (protocol)",0.0
+cxr,77,62061.png,12,"Centre, sigma 0.5",0.0
+cxr,77,62061.png,12,Horizontal band,0.0
+cxr,77,62061.png,12,Vertical band,0.0
+cxr,77,62061.png,12,"Training prior, pooled",0.0
+cxr,77,62061.png,12,"Training prior, class",0.0006466062123419002
+cxr,77,62061.png,12,"Random rectangle, area matched",8.808554868488276e-06
+cxr,77,62061.png,12,Image intensity,0.0
+cxr,77,62061.png,12,Inverted intensity,0.0
+cxr,77,62061.png,12,Sobel edge,7.961149590000797e-05
+cxr,78,45816.png,0,"Centre, sigma 0.125",0.0
+cxr,78,45816.png,0,"Centre, sigma 0.25 (protocol)",0.0
+cxr,78,45816.png,0,"Centre, sigma 0.5",0.0
+cxr,78,45816.png,0,Horizontal band,0.0
+cxr,78,45816.png,0,Vertical band,0.0
+cxr,78,45816.png,0,"Training prior, pooled",0.0
+cxr,78,45816.png,0,"Training prior, class",0.0
+cxr,78,45816.png,0,"Random rectangle, area matched",0.0
+cxr,78,45816.png,0,Image intensity,0.0
+cxr,78,45816.png,0,Inverted intensity,0.0
+cxr,78,45816.png,0,Sobel edge,0.0
+cxr,79,70026.png,1,"Centre, sigma 0.125",0.0
+cxr,79,70026.png,1,"Centre, sigma 0.25 (protocol)",0.0
+cxr,79,70026.png,1,"Centre, sigma 0.5",0.0
+cxr,79,70026.png,1,Horizontal band,0.0
+cxr,79,70026.png,1,Vertical band,0.0
+cxr,79,70026.png,1,"Training prior, pooled",0.0
+cxr,79,70026.png,1,"Training prior, class",0.0
+cxr,79,70026.png,1,"Random rectangle, area matched",0.0
+cxr,79,70026.png,1,Image intensity,0.0
+cxr,79,70026.png,1,Inverted intensity,0.0
+cxr,79,70026.png,1,Sobel edge,0.0
+cxr,80,39946.png,2,"Centre, sigma 0.125",0.13568240819104377
+cxr,80,39946.png,2,"Centre, sigma 0.25 (protocol)",0.13568240819104377
+cxr,80,39946.png,2,"Centre, sigma 0.5",0.13568240819104377
+cxr,80,39946.png,2,Horizontal band,0.05147548084031335
+cxr,80,39946.png,2,Vertical band,0.13089253652793717
+cxr,80,39946.png,2,"Training prior, pooled",0.06752346200270416
+cxr,80,39946.png,2,"Training prior, class",0.7738907853943017
+cxr,80,39946.png,2,"Random rectangle, area matched",0.0470704925160609
+cxr,80,39946.png,2,Image intensity,0.05559937772722022
+cxr,80,39946.png,2,Inverted intensity,0.0
+cxr,80,39946.png,2,Sobel edge,0.0002231641421652246
+cxr,81,45975.png,3,"Centre, sigma 0.125",0.0
+cxr,81,45975.png,3,"Centre, sigma 0.25 (protocol)",0.0
+cxr,81,45975.png,3,"Centre, sigma 0.5",0.0
+cxr,81,45975.png,3,Horizontal band,0.0
+cxr,81,45975.png,3,Vertical band,0.0
+cxr,81,45975.png,3,"Training prior, pooled",0.07932295581996181
+cxr,81,45975.png,3,"Training prior, class",0.04422519941462758
+cxr,81,45975.png,3,"Random rectangle, area matched",0.0
+cxr,81,45975.png,3,Image intensity,0.0
+cxr,81,45975.png,3,Inverted intensity,0.0
+cxr,81,45975.png,3,Sobel edge,0.00013949513474448844
+cxr,82,70335.png,4,"Centre, sigma 0.125",0.2783604150485505
+cxr,82,70335.png,4,"Centre, sigma 0.25 (protocol)",0.2783604150485505
+cxr,82,70335.png,4,"Centre, sigma 0.5",0.2783604150485505
+cxr,82,70335.png,4,Horizontal band,0.13307041654865412
+cxr,82,70335.png,4,Vertical band,0.053428012636276355
+cxr,82,70335.png,4,"Training prior, pooled",0.44252251947148474
+cxr,82,70335.png,4,"Training prior, class",0.3869320888160204
+cxr,82,70335.png,4,"Random rectangle, area matched",0.11339323827314435
+cxr,82,70335.png,4,Image intensity,0.04571268616008974
+cxr,82,70335.png,4,Inverted intensity,0.0053425366273921245
+cxr,82,70335.png,4,Sobel edge,0.040454724673923366
+cxr,83,61927.png,5,"Centre, sigma 0.125",0.0016218437703845489
+cxr,83,61927.png,5,"Centre, sigma 0.25 (protocol)",0.0016218437703845489
+cxr,83,61927.png,5,"Centre, sigma 0.5",0.0016218437703845489
+cxr,83,61927.png,5,Horizontal band,4.0535666160920904e-05
+cxr,83,61927.png,5,Vertical band,0.0020415171414854055
+cxr,83,61927.png,5,"Training prior, pooled",0.06430386563038173
+cxr,83,61927.png,5,"Training prior, class",0.10050612268073106
+cxr,83,61927.png,5,"Random rectangle, area matched",0.0002180622090545992
+cxr,83,61927.png,5,Image intensity,0.0
+cxr,83,61927.png,5,Inverted intensity,0.0
+cxr,83,61927.png,5,Sobel edge,0.0
+cxr,84,41752.png,6,"Centre, sigma 0.125",0.34843200378380623
+cxr,84,41752.png,6,"Centre, sigma 0.25 (protocol)",0.34843200378380623
+cxr,84,41752.png,6,"Centre, sigma 0.5",0.34843200378380623
+cxr,84,41752.png,6,Horizontal band,0.20176084419661608
+cxr,84,41752.png,6,Vertical band,0.13809960311140082
+cxr,84,41752.png,6,"Training prior, pooled",0.5434782947814853
+cxr,84,41752.png,6,"Training prior, class",0.5832070937541094
+cxr,84,41752.png,6,"Random rectangle, area matched",0.13276044678405866
+cxr,84,41752.png,6,Image intensity,0.0005200343717850552
+cxr,84,41752.png,6,Inverted intensity,0.3896244593835573
+cxr,84,41752.png,6,Sobel edge,0.16819733079826923
+cxr,85,68868.png,7,"Centre, sigma 0.125",0.0
+cxr,85,68868.png,7,"Centre, sigma 0.25 (protocol)",0.0
+cxr,85,68868.png,7,"Centre, sigma 0.5",0.0
+cxr,85,68868.png,7,Horizontal band,0.0
+cxr,85,68868.png,7,Vertical band,0.0
+cxr,85,68868.png,7,"Training prior, pooled",0.0
+cxr,85,68868.png,7,"Training prior, class",0.0
+cxr,85,68868.png,7,"Random rectangle, area matched",0.0
+cxr,85,68868.png,7,Image intensity,0.0
+cxr,85,68868.png,7,Inverted intensity,0.0
+cxr,85,68868.png,7,Sobel edge,0.0
+cxr,86,56806.png,8,"Centre, sigma 0.125",0.0
+cxr,86,56806.png,8,"Centre, sigma 0.25 (protocol)",0.0
+cxr,86,56806.png,8,"Centre, sigma 0.5",0.0
+cxr,86,56806.png,8,Horizontal band,0.0
+cxr,86,56806.png,8,Vertical band,0.0
+cxr,86,56806.png,8,"Training prior, pooled",0.0
+cxr,86,56806.png,8,"Training prior, class",0.0
+cxr,86,56806.png,8,"Random rectangle, area matched",0.0
+cxr,86,56806.png,8,Image intensity,0.0
+cxr,86,56806.png,8,Inverted intensity,0.0
+cxr,86,56806.png,8,Sobel edge,0.0
+cxr,87,56779.png,9,"Centre, sigma 0.125",0.0
+cxr,87,56779.png,9,"Centre, sigma 0.25 (protocol)",0.0
+cxr,87,56779.png,9,"Centre, sigma 0.5",0.0
+cxr,87,56779.png,9,Horizontal band,0.0
+cxr,87,56779.png,9,Vertical band,0.0
+cxr,87,56779.png,9,"Training prior, pooled",0.0010679675654294944
+cxr,87,56779.png,9,"Training prior, class",0.0
+cxr,87,56779.png,9,"Random rectangle, area matched",0.0
+cxr,87,56779.png,9,Image intensity,0.0
+cxr,87,56779.png,9,Inverted intensity,0.0
+cxr,87,56779.png,9,Sobel edge,0.0
+cxr,88,57569.png,10,"Centre, sigma 0.125",0.0
+cxr,88,57569.png,10,"Centre, sigma 0.25 (protocol)",0.0
+cxr,88,57569.png,10,"Centre, sigma 0.5",0.0
+cxr,88,57569.png,10,Horizontal band,0.0
+cxr,88,57569.png,10,Vertical band,0.0
+cxr,88,57569.png,10,"Training prior, pooled",0.0
+cxr,88,57569.png,10,"Training prior, class",0.0
+cxr,88,57569.png,10,"Random rectangle, area matched",0.0
+cxr,88,57569.png,10,Image intensity,0.0
+cxr,88,57569.png,10,Inverted intensity,0.0
+cxr,88,57569.png,10,Sobel edge,0.0
+cxr,89,60255.png,11,"Centre, sigma 0.125",0.0
+cxr,89,60255.png,11,"Centre, sigma 0.25 (protocol)",0.0
+cxr,89,60255.png,11,"Centre, sigma 0.5",0.0
+cxr,89,60255.png,11,Horizontal band,0.0
+cxr,89,60255.png,11,Vertical band,0.0
+cxr,89,60255.png,11,"Training prior, pooled",0.0
+cxr,89,60255.png,11,"Training prior, class",0.0
+cxr,89,60255.png,11,"Random rectangle, area matched",3.4854985831448257e-06
+cxr,89,60255.png,11,Image intensity,0.0
+cxr,89,60255.png,11,Inverted intensity,0.0
+cxr,89,60255.png,11,Sobel edge,0.0
+cxr,90,48950.png,12,"Centre, sigma 0.125",0.0
+cxr,90,48950.png,12,"Centre, sigma 0.25 (protocol)",0.0
+cxr,90,48950.png,12,"Centre, sigma 0.5",0.0
+cxr,90,48950.png,12,Horizontal band,0.0
+cxr,90,48950.png,12,Vertical band,0.0
+cxr,90,48950.png,12,"Training prior, pooled",0.0
+cxr,90,48950.png,12,"Training prior, class",0.04963628141352801
+cxr,90,48950.png,12,"Random rectangle, area matched",9.001990440108424e-05
+cxr,90,48950.png,12,Image intensity,0.0
+cxr,90,48950.png,12,Inverted intensity,0.0
+cxr,90,48950.png,12,Sobel edge,0.00011121886983833224
+cxr,91,61685.png,0,"Centre, sigma 0.125",0.005007232968881413
+cxr,91,61685.png,0,"Centre, sigma 0.25 (protocol)",0.005007232968881413
+cxr,91,61685.png,0,"Centre, sigma 0.5",0.005007232968881413
+cxr,91,61685.png,0,Horizontal band,0.04281481481481482
+cxr,91,61685.png,0,Vertical band,0.0
+cxr,91,61685.png,0,"Training prior, pooled",4.630225080385852e-05
+cxr,91,61685.png,0,"Training prior, class",0.017636555360281195
+cxr,91,61685.png,0,"Random rectangle, area matched",0.0
+cxr,91,61685.png,0,Image intensity,0.0
+cxr,91,61685.png,0,Inverted intensity,0.0
+cxr,91,61685.png,0,Sobel edge,0.0
+cxr,92,68862.png,1,"Centre, sigma 0.125",0.0
+cxr,92,68862.png,1,"Centre, sigma 0.25 (protocol)",0.0
+cxr,92,68862.png,1,"Centre, sigma 0.5",0.0
+cxr,92,68862.png,1,Horizontal band,0.0
+cxr,92,68862.png,1,Vertical band,0.0
+cxr,92,68862.png,1,"Training prior, pooled",0.0
+cxr,92,68862.png,1,"Training prior, class",0.059869677564318616
+cxr,92,68862.png,1,"Random rectangle, area matched",3.797228023542813e-05
+cxr,92,68862.png,1,Image intensity,0.0
+cxr,92,68862.png,1,Inverted intensity,0.0
+cxr,92,68862.png,1,Sobel edge,0.0
+cxr,93,41492.png,2,"Centre, sigma 0.125",0.027988081932831897
+cxr,93,41492.png,2,"Centre, sigma 0.25 (protocol)",0.027988081932831897
+cxr,93,41492.png,2,"Centre, sigma 0.5",0.027988081932831897
+cxr,93,41492.png,2,Horizontal band,0.0011088689408462057
+cxr,93,41492.png,2,Vertical band,0.07380339040019356
+cxr,93,41492.png,2,"Training prior, pooled",0.07873496734573082
+cxr,93,41492.png,2,"Training prior, class",0.5512619789068012
+cxr,93,41492.png,2,"Random rectangle, area matched",0.02850805849820459
+cxr,93,41492.png,2,Image intensity,0.0021590260892394575
+cxr,93,41492.png,2,Inverted intensity,0.0
+cxr,93,41492.png,2,Sobel edge,1.3405830949958128e-05
+cxr,94,68900.png,3,"Centre, sigma 0.125",0.024813367411386685
+cxr,94,68900.png,3,"Centre, sigma 0.25 (protocol)",0.024813367411386685
+cxr,94,68900.png,3,"Centre, sigma 0.5",0.024813367411386685
+cxr,94,68900.png,3,Horizontal band,0.06594732914813338
+cxr,94,68900.png,3,Vertical band,0.0009247987421127943
+cxr,94,68900.png,3,"Training prior, pooled",0.10462307591106433
+cxr,94,68900.png,3,"Training prior, class",0.14074711928632078
+cxr,94,68900.png,3,"Random rectangle, area matched",0.0018502202072510894
+cxr,94,68900.png,3,Image intensity,1.50922387323861e-06
+cxr,94,68900.png,3,Inverted intensity,3.065502728781013e-05
+cxr,94,68900.png,3,Sobel edge,0.0005245089034758453
+cxr,95,70935.png,4,"Centre, sigma 0.125",0.30098591827581367
+cxr,95,70935.png,4,"Centre, sigma 0.25 (protocol)",0.30098591827581367
+cxr,95,70935.png,4,"Centre, sigma 0.5",0.30098591827581367
+cxr,95,70935.png,4,Horizontal band,0.14298914997938758
+cxr,95,70935.png,4,Vertical band,0.042692439859871284
+cxr,95,70935.png,4,"Training prior, pooled",0.5465748408540363
+cxr,95,70935.png,4,"Training prior, class",0.47293611625271603
+cxr,95,70935.png,4,"Random rectangle, area matched",0.13751518832475526
+cxr,95,70935.png,4,Image intensity,0.013383127090739936
+cxr,95,70935.png,4,Inverted intensity,1.055903632631732e-05
+cxr,95,70935.png,4,Sobel edge,0.021877630238285976
+cxr,96,55970.png,5,"Centre, sigma 0.125",0.0
+cxr,96,55970.png,5,"Centre, sigma 0.25 (protocol)",0.0
+cxr,96,55970.png,5,"Centre, sigma 0.5",0.0
+cxr,96,55970.png,5,Horizontal band,0.0
+cxr,96,55970.png,5,Vertical band,0.0
+cxr,96,55970.png,5,"Training prior, pooled",0.014979471695372174
+cxr,96,55970.png,5,"Training prior, class",0.06351620004811806
+cxr,96,55970.png,5,"Random rectangle, area matched",0.0
+cxr,96,55970.png,5,Image intensity,0.006462861941422701
+cxr,96,55970.png,5,Inverted intensity,0.0
+cxr,96,55970.png,5,Sobel edge,0.0001760601049636112
+cxr,97,44864.png,6,"Centre, sigma 0.125",0.17109353535393504
+cxr,97,44864.png,6,"Centre, sigma 0.25 (protocol)",0.17109353535393504
+cxr,97,44864.png,6,"Centre, sigma 0.5",0.17109353535393504
+cxr,97,44864.png,6,Horizontal band,0.11124199826771136
+cxr,97,44864.png,6,Vertical band,0.01352486220036735
+cxr,97,44864.png,6,"Training prior, pooled",0.35197831253016854
+cxr,97,44864.png,6,"Training prior, class",0.26456160697770587
+cxr,97,44864.png,6,"Random rectangle, area matched",0.18292341268030032
+cxr,97,44864.png,6,Image intensity,5.039550184149278e-05
+cxr,97,44864.png,6,Inverted intensity,0.0017527459489164914
+cxr,97,44864.png,6,Sobel edge,0.006440068092746308
+cxr,98,69568.png,7,"Centre, sigma 0.125",0.0
+cxr,98,69568.png,7,"Centre, sigma 0.25 (protocol)",0.0
+cxr,98,69568.png,7,"Centre, sigma 0.5",0.0
+cxr,98,69568.png,7,Horizontal band,0.0
+cxr,98,69568.png,7,Vertical band,0.0
+cxr,98,69568.png,7,"Training prior, pooled",0.0
+cxr,98,69568.png,7,"Training prior, class",0.0
+cxr,98,69568.png,7,"Random rectangle, area matched",0.0
+cxr,98,69568.png,7,Image intensity,0.0
+cxr,98,69568.png,7,Inverted intensity,0.0
+cxr,98,69568.png,7,Sobel edge,0.0
+cxr,99,45816.png,8,"Centre, sigma 0.125",0.0
+cxr,99,45816.png,8,"Centre, sigma 0.25 (protocol)",0.0
+cxr,99,45816.png,8,"Centre, sigma 0.5",0.0
+cxr,99,45816.png,8,Horizontal band,0.0
+cxr,99,45816.png,8,Vertical band,0.0
+cxr,99,45816.png,8,"Training prior, pooled",0.0
+cxr,99,45816.png,8,"Training prior, class",0.0
+cxr,99,45816.png,8,"Random rectangle, area matched",0.0
+cxr,99,45816.png,8,Image intensity,0.0
+cxr,99,45816.png,8,Inverted intensity,0.0
+cxr,99,45816.png,8,Sobel edge,0.0
+cxr,100,69085.png,9,"Centre, sigma 0.125",0.05138702187461811
+cxr,100,69085.png,9,"Centre, sigma 0.25 (protocol)",0.05138702187461811
+cxr,100,69085.png,9,"Centre, sigma 0.5",0.05138702187461811
+cxr,100,69085.png,9,Horizontal band,0.09325755618703177
+cxr,100,69085.png,9,Vertical band,0.006264376254098762
+cxr,100,69085.png,9,"Training prior, pooled",0.0
+cxr,100,69085.png,9,"Training prior, class",0.00028686173264486515
+cxr,100,69085.png,9,"Random rectangle, area matched",0.0
+cxr,100,69085.png,9,Image intensity,0.0
+cxr,100,69085.png,9,Inverted intensity,0.0
+cxr,100,69085.png,9,Sobel edge,0.0
+cxr,101,70372.png,10,"Centre, sigma 0.125",0.0
+cxr,101,70372.png,10,"Centre, sigma 0.25 (protocol)",0.0
+cxr,101,70372.png,10,"Centre, sigma 0.5",0.0
+cxr,101,70372.png,10,Horizontal band,0.0
+cxr,101,70372.png,10,Vertical band,0.0
+cxr,101,70372.png,10,"Training prior, pooled",0.0
+cxr,101,70372.png,10,"Training prior, class",0.0
+cxr,101,70372.png,10,"Random rectangle, area matched",0.0
+cxr,101,70372.png,10,Image intensity,0.0
+cxr,101,70372.png,10,Inverted intensity,0.0
+cxr,101,70372.png,10,Sobel edge,0.0
+cxr,102,56698.png,11,"Centre, sigma 0.125",0.0
+cxr,102,56698.png,11,"Centre, sigma 0.25 (protocol)",0.0
+cxr,102,56698.png,11,"Centre, sigma 0.5",0.0
+cxr,102,56698.png,11,Horizontal band,0.0
+cxr,102,56698.png,11,Vertical band,0.0
+cxr,102,56698.png,11,"Training prior, pooled",0.0
+cxr,102,56698.png,11,"Training prior, class",0.0
+cxr,102,56698.png,11,"Random rectangle, area matched",0.0
+cxr,102,56698.png,11,Image intensity,0.0
+cxr,102,56698.png,11,Inverted intensity,0.0
+cxr,102,56698.png,11,Sobel edge,0.0
+cxr,103,69442.png,12,"Centre, sigma 0.125",0.0
+cxr,103,69442.png,12,"Centre, sigma 0.25 (protocol)",0.0
+cxr,103,69442.png,12,"Centre, sigma 0.5",0.0
+cxr,103,69442.png,12,Horizontal band,0.0
+cxr,103,69442.png,12,Vertical band,0.0
+cxr,103,69442.png,12,"Training prior, pooled",0.0
+cxr,103,69442.png,12,"Training prior, class",0.0
+cxr,103,69442.png,12,"Random rectangle, area matched",0.0
+cxr,103,69442.png,12,Image intensity,0.0
+cxr,103,69442.png,12,Inverted intensity,0.0
+cxr,103,69442.png,12,Sobel edge,0.0
+cxr,104,45687.png,0,"Centre, sigma 0.125",0.0
+cxr,104,45687.png,0,"Centre, sigma 0.25 (protocol)",0.0
+cxr,104,45687.png,0,"Centre, sigma 0.5",0.0
+cxr,104,45687.png,0,Horizontal band,0.0
+cxr,104,45687.png,0,Vertical band,0.0
+cxr,104,45687.png,0,"Training prior, pooled",0.0
+cxr,104,45687.png,0,"Training prior, class",0.0
+cxr,104,45687.png,0,"Random rectangle, area matched",0.019828641370869034
+cxr,104,45687.png,0,Image intensity,0.0
+cxr,104,45687.png,0,Inverted intensity,0.0
+cxr,104,45687.png,0,Sobel edge,0.0
+cxr,105,39734.png,1,"Centre, sigma 0.125",0.0
+cxr,105,39734.png,1,"Centre, sigma 0.25 (protocol)",0.0
+cxr,105,39734.png,1,"Centre, sigma 0.5",0.0
+cxr,105,39734.png,1,Horizontal band,0.0
+cxr,105,39734.png,1,Vertical band,0.0
+cxr,105,39734.png,1,"Training prior, pooled",0.0
+cxr,105,39734.png,1,"Training prior, class",0.0
+cxr,105,39734.png,1,"Random rectangle, area matched",0.0
+cxr,105,39734.png,1,Image intensity,0.0
+cxr,105,39734.png,1,Inverted intensity,0.0
+cxr,105,39734.png,1,Sobel edge,0.0
+cxr,106,67569.png,2,"Centre, sigma 0.125",0.08400914355285191
+cxr,106,67569.png,2,"Centre, sigma 0.25 (protocol)",0.08400914355285191
+cxr,106,67569.png,2,"Centre, sigma 0.5",0.08400914355285191
+cxr,106,67569.png,2,Horizontal band,0.01990818361998205
+cxr,106,67569.png,2,Vertical band,0.10488017730819899
+cxr,106,67569.png,2,"Training prior, pooled",0.0538179641477906
+cxr,106,67569.png,2,"Training prior, class",0.6580910258112728
+cxr,106,67569.png,2,"Random rectangle, area matched",8.98943117776927e-06
+cxr,106,67569.png,2,Image intensity,0.0
+cxr,106,67569.png,2,Inverted intensity,0.0
+cxr,106,67569.png,2,Sobel edge,6.269800473478036e-05
+cxr,107,40392.png,3,"Centre, sigma 0.125",0.0
+cxr,107,40392.png,3,"Centre, sigma 0.25 (protocol)",0.0
+cxr,107,40392.png,3,"Centre, sigma 0.5",0.0
+cxr,107,40392.png,3,Horizontal band,0.0049491519080898504
+cxr,107,40392.png,3,Vertical band,0.0
+cxr,107,40392.png,3,"Training prior, pooled",0.0
+cxr,107,40392.png,3,"Training prior, class",0.0
+cxr,107,40392.png,3,"Random rectangle, area matched",0.00014363946494299308
+cxr,107,40392.png,3,Image intensity,0.0
+cxr,107,40392.png,3,Inverted intensity,0.0
+cxr,107,40392.png,3,Sobel edge,0.0
+cxr,108,61997.png,4,"Centre, sigma 0.125",0.07748423873444328
+cxr,108,61997.png,4,"Centre, sigma 0.25 (protocol)",0.07748423873444328
+cxr,108,61997.png,4,"Centre, sigma 0.5",0.07748423873444328
+cxr,108,61997.png,4,Horizontal band,0.1682694106304407
+cxr,108,61997.png,4,Vertical band,0.0032908357051444257
+cxr,108,61997.png,4,"Training prior, pooled",0.26913401370136086
+cxr,108,61997.png,4,"Training prior, class",0.372561474114608
+cxr,108,61997.png,4,"Random rectangle, area matched",0.06815272077498295
+cxr,108,61997.png,4,Image intensity,3.918574688287874e-05
+cxr,108,61997.png,4,Inverted intensity,0.13386632298749196
+cxr,108,61997.png,4,Sobel edge,0.016374818251075066
+cxr,109,59623.png,5,"Centre, sigma 0.125",0.0
+cxr,109,59623.png,5,"Centre, sigma 0.25 (protocol)",0.0
+cxr,109,59623.png,5,"Centre, sigma 0.5",0.0
+cxr,109,59623.png,5,Horizontal band,0.0
+cxr,109,59623.png,5,Vertical band,0.0
+cxr,109,59623.png,5,"Training prior, pooled",0.0002986659587177275
+cxr,109,59623.png,5,"Training prior, class",0.017005396612850318
+cxr,109,59623.png,5,"Random rectangle, area matched",0.0
+cxr,109,59623.png,5,Image intensity,0.0
+cxr,109,59623.png,5,Inverted intensity,0.0
+cxr,109,59623.png,5,Sobel edge,5.1482489775577536e-05
+cxr,110,59623.png,6,"Centre, sigma 0.125",0.08810929511080715
+cxr,110,59623.png,6,"Centre, sigma 0.25 (protocol)",0.08810929511080715
+cxr,110,59623.png,6,"Centre, sigma 0.5",0.08810929511080715
+cxr,110,59623.png,6,Horizontal band,0.14590001259639743
+cxr,110,59623.png,6,Vertical band,0.02990300645994344
+cxr,110,59623.png,6,"Training prior, pooled",0.054961398638897874
+cxr,110,59623.png,6,"Training prior, class",0.055507619261087944
+cxr,110,59623.png,6,"Random rectangle, area matched",0.08129683098390117
+cxr,110,59623.png,6,Image intensity,0.0
+cxr,110,59623.png,6,Inverted intensity,0.0580049604675609
+cxr,110,59623.png,6,Sobel edge,0.009707199784490788
+cxr,111,44848.png,7,"Centre, sigma 0.125",0.0
+cxr,111,44848.png,7,"Centre, sigma 0.25 (protocol)",0.0
+cxr,111,44848.png,7,"Centre, sigma 0.5",0.0
+cxr,111,44848.png,7,Horizontal band,0.0
+cxr,111,44848.png,7,Vertical band,0.0
+cxr,111,44848.png,7,"Training prior, pooled",0.0
+cxr,111,44848.png,7,"Training prior, class",0.0
+cxr,111,44848.png,7,"Random rectangle, area matched",0.0
+cxr,111,44848.png,7,Image intensity,0.0
+cxr,111,44848.png,7,Inverted intensity,0.0
+cxr,111,44848.png,7,Sobel edge,0.0
+cxr,112,70019.png,8,"Centre, sigma 0.125",0.0
+cxr,112,70019.png,8,"Centre, sigma 0.25 (protocol)",0.0
+cxr,112,70019.png,8,"Centre, sigma 0.5",0.0
+cxr,112,70019.png,8,Horizontal band,0.0
+cxr,112,70019.png,8,Vertical band,0.0
+cxr,112,70019.png,8,"Training prior, pooled",0.0
+cxr,112,70019.png,8,"Training prior, class",0.0
+cxr,112,70019.png,8,"Random rectangle, area matched",0.0
+cxr,112,70019.png,8,Image intensity,0.0
+cxr,112,70019.png,8,Inverted intensity,0.0
+cxr,112,70019.png,8,Sobel edge,0.0
+cxr,113,57555.png,9,"Centre, sigma 0.125",0.0
+cxr,113,57555.png,9,"Centre, sigma 0.25 (protocol)",0.0
+cxr,113,57555.png,9,"Centre, sigma 0.5",0.0
+cxr,113,57555.png,9,Horizontal band,0.0
+cxr,113,57555.png,9,Vertical band,0.0
+cxr,113,57555.png,9,"Training prior, pooled",0.0
+cxr,113,57555.png,9,"Training prior, class",0.0
+cxr,113,57555.png,9,"Random rectangle, area matched",0.0
+cxr,113,57555.png,9,Image intensity,0.0
+cxr,113,57555.png,9,Inverted intensity,0.0
+cxr,113,57555.png,9,Sobel edge,0.0
+cxr,114,56752.png,10,"Centre, sigma 0.125",0.0
+cxr,114,56752.png,10,"Centre, sigma 0.25 (protocol)",0.0
+cxr,114,56752.png,10,"Centre, sigma 0.5",0.0
+cxr,114,56752.png,10,Horizontal band,0.0
+cxr,114,56752.png,10,Vertical band,0.0
+cxr,114,56752.png,10,"Training prior, pooled",0.0
+cxr,114,56752.png,10,"Training prior, class",0.0
+cxr,114,56752.png,10,"Random rectangle, area matched",0.0
+cxr,114,56752.png,10,Image intensity,0.0
+cxr,114,56752.png,10,Inverted intensity,0.0
+cxr,114,56752.png,10,Sobel edge,0.0
+cxr,115,45857.png,11,"Centre, sigma 0.125",0.0
+cxr,115,45857.png,11,"Centre, sigma 0.25 (protocol)",0.0
+cxr,115,45857.png,11,"Centre, sigma 0.5",0.0
+cxr,115,45857.png,11,Horizontal band,0.0
+cxr,115,45857.png,11,Vertical band,0.0
+cxr,115,45857.png,11,"Training prior, pooled",0.0
+cxr,115,45857.png,11,"Training prior, class",0.0
+cxr,115,45857.png,11,"Random rectangle, area matched",0.0
+cxr,115,45857.png,11,Image intensity,0.0
+cxr,115,45857.png,11,Inverted intensity,0.0
+cxr,115,45857.png,11,Sobel edge,0.0
+cxr,116,45646.png,12,"Centre, sigma 0.125",0.0
+cxr,116,45646.png,12,"Centre, sigma 0.25 (protocol)",0.0
+cxr,116,45646.png,12,"Centre, sigma 0.5",0.0
+cxr,116,45646.png,12,Horizontal band,0.0
+cxr,116,45646.png,12,Vertical band,0.0
+cxr,116,45646.png,12,"Training prior, pooled",0.0
+cxr,116,45646.png,12,"Training prior, class",0.005976571838393497
+cxr,116,45646.png,12,"Random rectangle, area matched",0.0
+cxr,116,45646.png,12,Image intensity,0.0
+cxr,116,45646.png,12,Inverted intensity,0.0
+cxr,116,45646.png,12,Sobel edge,0.0
+cxr,117,70413.png,0,"Centre, sigma 0.125",0.0
+cxr,117,70413.png,0,"Centre, sigma 0.25 (protocol)",0.0
+cxr,117,70413.png,0,"Centre, sigma 0.5",0.0
+cxr,117,70413.png,0,Horizontal band,0.0
+cxr,117,70413.png,0,Vertical band,0.0
+cxr,117,70413.png,0,"Training prior, pooled",0.0
+cxr,117,70413.png,0,"Training prior, class",0.001422475106685633
+cxr,117,70413.png,0,"Random rectangle, area matched",0.0
+cxr,117,70413.png,0,Image intensity,0.0
+cxr,117,70413.png,0,Inverted intensity,0.0
+cxr,117,70413.png,0,Sobel edge,0.0
+cxr,118,41900.png,1,"Centre, sigma 0.125",0.0
+cxr,118,41900.png,1,"Centre, sigma 0.25 (protocol)",0.0
+cxr,118,41900.png,1,"Centre, sigma 0.5",0.0
+cxr,118,41900.png,1,Horizontal band,0.0
+cxr,118,41900.png,1,Vertical band,0.0
+cxr,118,41900.png,1,"Training prior, pooled",0.0
+cxr,118,41900.png,1,"Training prior, class",0.0
+cxr,118,41900.png,1,"Random rectangle, area matched",0.0
+cxr,118,41900.png,1,Image intensity,0.0
+cxr,118,41900.png,1,Inverted intensity,0.0
+cxr,118,41900.png,1,Sobel edge,0.0
+cxr,119,69979.png,2,"Centre, sigma 0.125",0.25957598793623904
+cxr,119,69979.png,2,"Centre, sigma 0.25 (protocol)",0.25957598793623904
+cxr,119,69979.png,2,"Centre, sigma 0.5",0.25957598793623904
+cxr,119,69979.png,2,Horizontal band,0.1346209294602567
+cxr,119,69979.png,2,Vertical band,0.09611547250911513
+cxr,119,69979.png,2,"Training prior, pooled",0.10510262067200483
+cxr,119,69979.png,2,"Training prior, class",0.46580645161290324
+cxr,119,69979.png,2,"Random rectangle, area matched",1.0884065803247836e-05
+cxr,119,69979.png,2,Image intensity,0.0
+cxr,119,69979.png,2,Inverted intensity,0.0
+cxr,119,69979.png,2,Sobel edge,0.0002933992794773158
+cxr,120,39994.png,3,"Centre, sigma 0.125",0.0
+cxr,120,39994.png,3,"Centre, sigma 0.25 (protocol)",0.0
+cxr,120,39994.png,3,"Centre, sigma 0.5",0.0
+cxr,120,39994.png,3,Horizontal band,0.0
+cxr,120,39994.png,3,Vertical band,0.0
+cxr,120,39994.png,3,"Training prior, pooled",0.0
+cxr,120,39994.png,3,"Training prior, class",0.0
+cxr,120,39994.png,3,"Random rectangle, area matched",0.0006515851544966024
+cxr,120,39994.png,3,Image intensity,0.0
+cxr,120,39994.png,3,Inverted intensity,0.0
+cxr,120,39994.png,3,Sobel edge,0.0
+cxr,121,70016.png,4,"Centre, sigma 0.125",0.016007717999065203
+cxr,121,70016.png,4,"Centre, sigma 0.25 (protocol)",0.016007717999065203
+cxr,121,70016.png,4,"Centre, sigma 0.5",0.016007717999065203
+cxr,121,70016.png,4,Horizontal band,0.060943754100642185
+cxr,121,70016.png,4,Vertical band,0.0
+cxr,121,70016.png,4,"Training prior, pooled",0.15710149925437433
+cxr,121,70016.png,4,"Training prior, class",0.16919191592340393
+cxr,121,70016.png,4,"Random rectangle, area matched",0.2640937465105944
+cxr,121,70016.png,4,Image intensity,0.0
+cxr,121,70016.png,4,Inverted intensity,0.002580457747423706
+cxr,121,70016.png,4,Sobel edge,0.010591808769874976
+cxr,122,68970.png,5,"Centre, sigma 0.125",0.0
+cxr,122,68970.png,5,"Centre, sigma 0.25 (protocol)",0.0
+cxr,122,68970.png,5,"Centre, sigma 0.5",0.0
+cxr,122,68970.png,5,Horizontal band,0.0
+cxr,122,68970.png,5,Vertical band,0.0
+cxr,122,68970.png,5,"Training prior, pooled",0.0
+cxr,122,68970.png,5,"Training prior, class",0.0
+cxr,122,68970.png,5,"Random rectangle, area matched",0.0
+cxr,122,68970.png,5,Image intensity,0.0
+cxr,122,68970.png,5,Inverted intensity,0.0
+cxr,122,68970.png,5,Sobel edge,0.0
+cxr,123,55885.png,6,"Centre, sigma 0.125",0.38689161163749825
+cxr,123,55885.png,6,"Centre, sigma 0.25 (protocol)",0.38659348636705626
+cxr,123,55885.png,6,"Centre, sigma 0.5",0.38659348636705626
+cxr,123,55885.png,6,Horizontal band,0.15619376226082848
+cxr,123,55885.png,6,Vertical band,0.10544625035642999
+cxr,123,55885.png,6,"Training prior, pooled",0.5920292827381627
+cxr,123,55885.png,6,"Training prior, class",0.5495018019927919
+cxr,123,55885.png,6,"Random rectangle, area matched",0.21835488809649706
+cxr,123,55885.png,6,Image intensity,0.004631237356051078
+cxr,123,55885.png,6,Inverted intensity,0.05001018024686118
+cxr,123,55885.png,6,Sobel edge,0.04395578705780858
+cxr,124,45969.png,7,"Centre, sigma 0.125",0.0
+cxr,124,45969.png,7,"Centre, sigma 0.25 (protocol)",0.0
+cxr,124,45969.png,7,"Centre, sigma 0.5",0.0
+cxr,124,45969.png,7,Horizontal band,0.0
+cxr,124,45969.png,7,Vertical band,0.0
+cxr,124,45969.png,7,"Training prior, pooled",0.0
+cxr,124,45969.png,7,"Training prior, class",0.0
+cxr,124,45969.png,7,"Random rectangle, area matched",0.0
+cxr,124,45969.png,7,Image intensity,0.0
+cxr,124,45969.png,7,Inverted intensity,0.0
+cxr,124,45969.png,7,Sobel edge,0.0
+cxr,125,69544.png,8,"Centre, sigma 0.125",0.0
+cxr,125,69544.png,8,"Centre, sigma 0.25 (protocol)",0.0
+cxr,125,69544.png,8,"Centre, sigma 0.5",0.0
+cxr,125,69544.png,8,Horizontal band,0.0
+cxr,125,69544.png,8,Vertical band,0.0
+cxr,125,69544.png,8,"Training prior, pooled",0.0
+cxr,125,69544.png,8,"Training prior, class",0.0
+cxr,125,69544.png,8,"Random rectangle, area matched",5.5278854179910565e-06
+cxr,125,69544.png,8,Image intensity,0.0
+cxr,125,69544.png,8,Inverted intensity,0.0
+cxr,125,69544.png,8,Sobel edge,0.0
+cxr,126,41069.png,9,"Centre, sigma 0.125",0.0
+cxr,126,41069.png,9,"Centre, sigma 0.25 (protocol)",0.0
+cxr,126,41069.png,9,"Centre, sigma 0.5",0.0
+cxr,126,41069.png,9,Horizontal band,0.0006435394670688788
+cxr,126,41069.png,9,Vertical band,0.0
+cxr,126,41069.png,9,"Training prior, pooled",0.0
+cxr,126,41069.png,9,"Training prior, class",0.13287356321839078
+cxr,126,41069.png,9,"Random rectangle, area matched",0.003333333333333333
+cxr,126,41069.png,9,Image intensity,0.0
+cxr,126,41069.png,9,Inverted intensity,0.0
+cxr,126,41069.png,9,Sobel edge,0.0
+cxr,127,69508.png,10,"Centre, sigma 0.125",0.0
+cxr,127,69508.png,10,"Centre, sigma 0.25 (protocol)",0.0
+cxr,127,69508.png,10,"Centre, sigma 0.5",0.0
+cxr,127,69508.png,10,Horizontal band,0.0
+cxr,127,69508.png,10,Vertical band,0.0
+cxr,127,69508.png,10,"Training prior, pooled",0.0
+cxr,127,69508.png,10,"Training prior, class",0.0
+cxr,127,69508.png,10,"Random rectangle, area matched",0.0
+cxr,127,69508.png,10,Image intensity,0.0
+cxr,127,69508.png,10,Inverted intensity,0.0
+cxr,127,69508.png,10,Sobel edge,0.0
+cxr,128,56758.png,11,"Centre, sigma 0.125",0.0
+cxr,128,56758.png,11,"Centre, sigma 0.25 (protocol)",0.0
+cxr,128,56758.png,11,"Centre, sigma 0.5",0.0
+cxr,128,56758.png,11,Horizontal band,0.0
+cxr,128,56758.png,11,Vertical band,0.0
+cxr,128,56758.png,11,"Training prior, pooled",0.0
+cxr,128,56758.png,11,"Training prior, class",0.0
+cxr,128,56758.png,11,"Random rectangle, area matched",0.0
+cxr,128,56758.png,11,Image intensity,0.0
+cxr,128,56758.png,11,Inverted intensity,0.0
+cxr,128,56758.png,11,Sobel edge,0.0
+cxr,129,40083.png,12,"Centre, sigma 0.125",0.0
+cxr,129,40083.png,12,"Centre, sigma 0.25 (protocol)",0.0
+cxr,129,40083.png,12,"Centre, sigma 0.5",0.0
+cxr,129,40083.png,12,Horizontal band,0.0
+cxr,129,40083.png,12,Vertical band,0.0
+cxr,129,40083.png,12,"Training prior, pooled",0.0
+cxr,129,40083.png,12,"Training prior, class",0.0
+cxr,129,40083.png,12,"Random rectangle, area matched",0.0
+cxr,129,40083.png,12,Image intensity,0.0
+cxr,129,40083.png,12,Inverted intensity,0.0
+cxr,129,40083.png,12,Sobel edge,0.0
+cxr,130,40775.png,0,"Centre, sigma 0.125",0.0
+cxr,130,40775.png,0,"Centre, sigma 0.25 (protocol)",0.0
+cxr,130,40775.png,0,"Centre, sigma 0.5",0.0
+cxr,130,40775.png,0,Horizontal band,0.009861325115562404
+cxr,130,40775.png,0,Vertical band,0.0
+cxr,130,40775.png,0,"Training prior, pooled",0.0
+cxr,130,40775.png,0,"Training prior, class",0.026542928004154462
+cxr,130,40775.png,0,"Random rectangle, area matched",0.0
+cxr,130,40775.png,0,Image intensity,0.0
+cxr,130,40775.png,0,Inverted intensity,0.0
+cxr,130,40775.png,0,Sobel edge,0.0
+cxr,131,47287.png,1,"Centre, sigma 0.125",0.0
+cxr,131,47287.png,1,"Centre, sigma 0.25 (protocol)",0.0
+cxr,131,47287.png,1,"Centre, sigma 0.5",0.0
+cxr,131,47287.png,1,Horizontal band,0.0
+cxr,131,47287.png,1,Vertical band,0.0
+cxr,131,47287.png,1,"Training prior, pooled",0.0
+cxr,131,47287.png,1,"Training prior, class",0.0002735978112175102
+cxr,131,47287.png,1,"Random rectangle, area matched",0.0
+cxr,131,47287.png,1,Image intensity,0.0
+cxr,131,47287.png,1,Inverted intensity,0.0
+cxr,131,47287.png,1,Sobel edge,0.0
+cxr,132,60937.png,2,"Centre, sigma 0.125",0.23140427654223855
+cxr,132,60937.png,2,"Centre, sigma 0.25 (protocol)",0.23140427654223855
+cxr,132,60937.png,2,"Centre, sigma 0.5",0.231915255772408
+cxr,132,60937.png,2,Horizontal band,0.13268930876782603
+cxr,132,60937.png,2,Vertical band,0.09578391308681351
+cxr,132,60937.png,2,"Training prior, pooled",0.05420586703811109
+cxr,132,60937.png,2,"Training prior, class",0.4071938839453565
+cxr,132,60937.png,2,"Random rectangle, area matched",0.0004587972141731483
+cxr,132,60937.png,2,Image intensity,0.0
+cxr,132,60937.png,2,Inverted intensity,0.0
+cxr,132,60937.png,2,Sobel edge,0.0003667028717022119
+cxr,133,46958.png,3,"Centre, sigma 0.125",3.36014730885802e-06
+cxr,133,46958.png,3,"Centre, sigma 0.25 (protocol)",3.36014730885802e-06
+cxr,133,46958.png,3,"Centre, sigma 0.5",3.36014730885802e-06
+cxr,133,46958.png,3,Horizontal band,0.009729418537708692
+cxr,133,46958.png,3,Vertical band,0.0
+cxr,133,46958.png,3,"Training prior, pooled",0.024277964476114477
+cxr,133,46958.png,3,"Training prior, class",0.10990646438777846
+cxr,133,46958.png,3,"Random rectangle, area matched",0.004181083691929393
+cxr,133,46958.png,3,Image intensity,0.0
+cxr,133,46958.png,3,Inverted intensity,0.0
+cxr,133,46958.png,3,Sobel edge,1.3458044546127448e-05
+cxr,134,61979.png,4,"Centre, sigma 0.125",0.016880179041858213
+cxr,134,61979.png,4,"Centre, sigma 0.25 (protocol)",0.016880179041858213
+cxr,134,61979.png,4,"Centre, sigma 0.5",0.016880179041858213
+cxr,134,61979.png,4,Horizontal band,0.13023922627985388
+cxr,134,61979.png,4,Vertical band,0.0011314315092713018
+cxr,134,61979.png,4,"Training prior, pooled",0.14003071930297636
+cxr,134,61979.png,4,"Training prior, class",0.17047270800205017
+cxr,134,61979.png,4,"Random rectangle, area matched",0.01964890441217134
+cxr,134,61979.png,4,Image intensity,0.0
+cxr,134,61979.png,4,Inverted intensity,0.010996164647597185
+cxr,134,61979.png,4,Sobel edge,0.0016187414092300645
+cxr,135,59576.png,5,"Centre, sigma 0.125",0.0
+cxr,135,59576.png,5,"Centre, sigma 0.25 (protocol)",0.0
+cxr,135,59576.png,5,"Centre, sigma 0.5",0.0
+cxr,135,59576.png,5,Horizontal band,0.0
+cxr,135,59576.png,5,Vertical band,0.0
+cxr,135,59576.png,5,"Training prior, pooled",0.0
+cxr,135,59576.png,5,"Training prior, class",0.0
+cxr,135,59576.png,5,"Random rectangle, area matched",0.0
+cxr,135,59576.png,5,Image intensity,0.0
+cxr,135,59576.png,5,Inverted intensity,0.0
+cxr,135,59576.png,5,Sobel edge,0.0
+cxr,136,57510.png,6,"Centre, sigma 0.125",0.49812300915451546
+cxr,136,57510.png,6,"Centre, sigma 0.25 (protocol)",0.49812300915451546
+cxr,136,57510.png,6,"Centre, sigma 0.5",0.49812300915451546
+cxr,136,57510.png,6,Horizontal band,0.2517208424567219
+cxr,136,57510.png,6,Vertical band,0.3003468316460442
+cxr,136,57510.png,6,"Training prior, pooled",0.6083046184678262
+cxr,136,57510.png,6,"Training prior, class",0.59434366738104
+cxr,136,57510.png,6,"Random rectangle, area matched",0.21823855039303247
+cxr,136,57510.png,6,Image intensity,0.023226121824189185
+cxr,136,57510.png,6,Inverted intensity,0.3075968669246187
+cxr,136,57510.png,6,Sobel edge,0.13465776470277363
+cxr,137,41760.png,7,"Centre, sigma 0.125",0.0
+cxr,137,41760.png,7,"Centre, sigma 0.25 (protocol)",0.0
+cxr,137,41760.png,7,"Centre, sigma 0.5",0.0
+cxr,137,41760.png,7,Horizontal band,0.0
+cxr,137,41760.png,7,Vertical band,0.0
+cxr,137,41760.png,7,"Training prior, pooled",0.0
+cxr,137,41760.png,7,"Training prior, class",0.0
+cxr,137,41760.png,7,"Random rectangle, area matched",0.0
+cxr,137,41760.png,7,Image intensity,0.0
+cxr,137,41760.png,7,Inverted intensity,0.0
+cxr,137,41760.png,7,Sobel edge,0.0
+cxr,138,40421.png,8,"Centre, sigma 0.125",0.0
+cxr,138,40421.png,8,"Centre, sigma 0.25 (protocol)",0.0
+cxr,138,40421.png,8,"Centre, sigma 0.5",0.0
+cxr,138,40421.png,8,Horizontal band,0.0
+cxr,138,40421.png,8,Vertical band,0.0
+cxr,138,40421.png,8,"Training prior, pooled",0.0
+cxr,138,40421.png,8,"Training prior, class",3.86428626632661e-05
+cxr,138,40421.png,8,"Random rectangle, area matched",0.0
+cxr,138,40421.png,8,Image intensity,0.0
+cxr,138,40421.png,8,Inverted intensity,0.0
+cxr,138,40421.png,8,Sobel edge,0.0
+cxr,139,62109.png,9,"Centre, sigma 0.125",0.0
+cxr,139,62109.png,9,"Centre, sigma 0.25 (protocol)",0.0
+cxr,139,62109.png,9,"Centre, sigma 0.5",0.0
+cxr,139,62109.png,9,Horizontal band,0.0
+cxr,139,62109.png,9,Vertical band,0.0
+cxr,139,62109.png,9,"Training prior, pooled",0.0
+cxr,139,62109.png,9,"Training prior, class",0.0030858840909764344
+cxr,139,62109.png,9,"Random rectangle, area matched",0.0
+cxr,139,62109.png,9,Image intensity,0.0
+cxr,139,62109.png,9,Inverted intensity,0.0
+cxr,139,62109.png,9,Sobel edge,0.0
+cxr,140,60770.png,10,"Centre, sigma 0.125",0.0
+cxr,140,60770.png,10,"Centre, sigma 0.25 (protocol)",0.0
+cxr,140,60770.png,10,"Centre, sigma 0.5",0.0
+cxr,140,60770.png,10,Horizontal band,0.0
+cxr,140,60770.png,10,Vertical band,0.0
+cxr,140,60770.png,10,"Training prior, pooled",0.0004999609405515194
+cxr,140,60770.png,10,"Training prior, class",0.0
+cxr,140,60770.png,10,"Random rectangle, area matched",0.0
+cxr,140,60770.png,10,Image intensity,0.0
+cxr,140,60770.png,10,Inverted intensity,0.0
+cxr,140,60770.png,10,Sobel edge,0.0
+cxr,141,39968.png,11,"Centre, sigma 0.125",0.0
+cxr,141,39968.png,11,"Centre, sigma 0.25 (protocol)",0.0
+cxr,141,39968.png,11,"Centre, sigma 0.5",0.0
+cxr,141,39968.png,11,Horizontal band,0.0
+cxr,141,39968.png,11,Vertical band,0.0
+cxr,141,39968.png,11,"Training prior, pooled",0.0
+cxr,141,39968.png,11,"Training prior, class",0.0
+cxr,141,39968.png,11,"Random rectangle, area matched",0.03618555591432569
+cxr,141,39968.png,11,Image intensity,0.0
+cxr,141,39968.png,11,Inverted intensity,0.0
+cxr,141,39968.png,11,Sobel edge,0.0
+cxr,142,45616.png,12,"Centre, sigma 0.125",0.0
+cxr,142,45616.png,12,"Centre, sigma 0.25 (protocol)",0.0
+cxr,142,45616.png,12,"Centre, sigma 0.5",0.0
+cxr,142,45616.png,12,Horizontal band,0.0
+cxr,142,45616.png,12,Vertical band,0.0
+cxr,142,45616.png,12,"Training prior, pooled",0.0
+cxr,142,45616.png,12,"Training prior, class",0.0
+cxr,142,45616.png,12,"Random rectangle, area matched",0.0
+cxr,142,45616.png,12,Image intensity,0.0
+cxr,142,45616.png,12,Inverted intensity,0.0
+cxr,142,45616.png,12,Sobel edge,0.0
+cxr,143,59623.png,0,"Centre, sigma 0.125",0.0
+cxr,143,59623.png,0,"Centre, sigma 0.25 (protocol)",0.0
+cxr,143,59623.png,0,"Centre, sigma 0.5",0.0
+cxr,143,59623.png,0,Horizontal band,0.0
+cxr,143,59623.png,0,Vertical band,0.0
+cxr,143,59623.png,0,"Training prior, pooled",0.004934313850535217
+cxr,143,59623.png,0,"Training prior, class",0.008923574464788869
+cxr,143,59623.png,0,"Random rectangle, area matched",0.0
+cxr,143,59623.png,0,Image intensity,0.0
+cxr,143,59623.png,0,Inverted intensity,0.0
+cxr,143,59623.png,0,Sobel edge,9.063266129214986e-07
+cxr,144,55889.png,1,"Centre, sigma 0.125",0.0
+cxr,144,55889.png,1,"Centre, sigma 0.25 (protocol)",0.0
+cxr,144,55889.png,1,"Centre, sigma 0.5",0.0
+cxr,144,55889.png,1,Horizontal band,0.0
+cxr,144,55889.png,1,Vertical band,0.0
+cxr,144,55889.png,1,"Training prior, pooled",0.0
+cxr,144,55889.png,1,"Training prior, class",0.0
+cxr,144,55889.png,1,"Random rectangle, area matched",0.0
+cxr,144,55889.png,1,Image intensity,0.0
+cxr,144,55889.png,1,Inverted intensity,0.0
+cxr,144,55889.png,1,Sobel edge,0.0
+cxr,145,70026.png,2,"Centre, sigma 0.125",0.01098127048443957
+cxr,145,70026.png,2,"Centre, sigma 0.25 (protocol)",0.01098127048443957
+cxr,145,70026.png,2,"Centre, sigma 0.5",0.01098127048443957
+cxr,145,70026.png,2,Horizontal band,0.0
+cxr,145,70026.png,2,Vertical band,0.05838647056591732
+cxr,145,70026.png,2,"Training prior, pooled",0.010927169055446587
+cxr,145,70026.png,2,"Training prior, class",0.17038713379152742
+cxr,145,70026.png,2,"Random rectangle, area matched",0.007015062108275186
+cxr,145,70026.png,2,Image intensity,0.02138764603640712
+cxr,145,70026.png,2,Inverted intensity,0.0
+cxr,145,70026.png,2,Sobel edge,2.546262882877681e-05
+cxr,146,45976.png,3,"Centre, sigma 0.125",3.739973656560556e-05
+cxr,146,45976.png,3,"Centre, sigma 0.25 (protocol)",3.739973656560556e-05
+cxr,146,45976.png,3,"Centre, sigma 0.5",3.739973656560556e-05
+cxr,146,45976.png,3,Horizontal band,0.0002122224867654883
+cxr,146,45976.png,3,Vertical band,0.0
+cxr,146,45976.png,3,"Training prior, pooled",0.09533576865725096
+cxr,146,45976.png,3,"Training prior, class",0.059105788869925305
+cxr,146,45976.png,3,"Random rectangle, area matched",0.007696569826920429
+cxr,146,45976.png,3,Image intensity,0.0
+cxr,146,45976.png,3,Inverted intensity,0.0
+cxr,146,45976.png,3,Sobel edge,0.0003116646841493469
+cxr,147,67509.png,4,"Centre, sigma 0.125",0.19029094809166644
+cxr,147,67509.png,4,"Centre, sigma 0.25 (protocol)",0.19029094809166644
+cxr,147,67509.png,4,"Centre, sigma 0.5",0.19029094809166644
+cxr,147,67509.png,4,Horizontal band,0.29706246715466084
+cxr,147,67509.png,4,Vertical band,0.024877524916998312
+cxr,147,67509.png,4,"Training prior, pooled",0.31904901632432453
+cxr,147,67509.png,4,"Training prior, class",0.36682898860357366
+cxr,147,67509.png,4,"Random rectangle, area matched",0.14343065420945544
+cxr,147,67509.png,4,Image intensity,0.00030868130429488003
+cxr,147,67509.png,4,Inverted intensity,0.05293631294348631
+cxr,147,67509.png,4,Sobel edge,0.03275383980753934
+cxr,148,40887.png,5,"Centre, sigma 0.125",0.0
+cxr,148,40887.png,5,"Centre, sigma 0.25 (protocol)",0.0
+cxr,148,40887.png,5,"Centre, sigma 0.5",0.0
+cxr,148,40887.png,5,Horizontal band,0.0
+cxr,148,40887.png,5,Vertical band,0.0
+cxr,148,40887.png,5,"Training prior, pooled",0.0
+cxr,148,40887.png,5,"Training prior, class",0.0
+cxr,148,40887.png,5,"Random rectangle, area matched",0.0
+cxr,148,40887.png,5,Image intensity,0.0
+cxr,148,40887.png,5,Inverted intensity,0.0
+cxr,148,40887.png,5,Sobel edge,0.0
+cxr,149,41518.png,6,"Centre, sigma 0.125",0.3607903713613098
+cxr,149,41518.png,6,"Centre, sigma 0.25 (protocol)",0.3607903713613098
+cxr,149,41518.png,6,"Centre, sigma 0.5",0.3607903713613098
+cxr,149,41518.png,6,Horizontal band,0.1740666558451158
+cxr,149,41518.png,6,Vertical band,0.11855991641923934
+cxr,149,41518.png,6,"Training prior, pooled",0.5844305621511494
+cxr,149,41518.png,6,"Training prior, class",0.4773628767923167
+cxr,149,41518.png,6,"Random rectangle, area matched",0.06340292478188059
+cxr,149,41518.png,6,Image intensity,0.005349225694536007
+cxr,149,41518.png,6,Inverted intensity,0.17888958102650668
+cxr,149,41518.png,6,Sobel edge,0.08519363235111543
+isic,0,ISIC_0015972,0,"Centre, sigma 0.125",0.19729163227429852
+isic,0,ISIC_0015972,0,"Centre, sigma 0.25 (protocol)",0.19729163227429852
+isic,0,ISIC_0015972,0,"Centre, sigma 0.5",0.19729163227429852
+isic,0,ISIC_0015972,0,Horizontal band,0.08098100717332841
+isic,0,ISIC_0015972,0,Vertical band,0.21726956673690284
+isic,0,ISIC_0015972,0,"Training prior, pooled",0.21529204519257616
+isic,0,ISIC_0015972,0,"Training prior, class",0.22166327373339623
+isic,0,ISIC_0015972,0,"Random rectangle, area matched",0.017994543981131823
+isic,0,ISIC_0015972,0,Image intensity,0.0
+isic,0,ISIC_0015972,0,Inverted intensity,0.5697023598947188
+isic,0,ISIC_0015972,0,Sobel edge,0.007684387441596573
+isic,1,ISIC_0014506,1,"Centre, sigma 0.125",0.5729930828234714
+isic,1,ISIC_0014506,1,"Centre, sigma 0.25 (protocol)",0.5731136981530712
+isic,1,ISIC_0014506,1,"Centre, sigma 0.5",0.5731136981530712
+isic,1,ISIC_0014506,1,Horizontal band,0.24657848513100827
+isic,1,ISIC_0014506,1,Vertical band,0.7883384133808301
+isic,1,ISIC_0014506,1,"Training prior, pooled",0.6655242879013412
+isic,1,ISIC_0014506,1,"Training prior, class",0.6829833487246257
+isic,1,ISIC_0014506,1,"Random rectangle, area matched",0.3351536068119399
+isic,1,ISIC_0014506,1,Image intensity,0.041710197504962604
+isic,1,ISIC_0014506,1,Inverted intensity,0.43811742613663895
+isic,1,ISIC_0014506,1,Sobel edge,0.2507518275655973
+isic,2,ISIC_0012848,2,"Centre, sigma 0.125",0.36138363179149047
+isic,2,ISIC_0012848,2,"Centre, sigma 0.25 (protocol)",0.36138363179149047
+isic,2,ISIC_0012848,2,"Centre, sigma 0.5",0.36138363179149047
+isic,2,ISIC_0012848,2,Horizontal band,0.15393519895196167
+isic,2,ISIC_0012848,2,Vertical band,0.3854046831383683
+isic,2,ISIC_0012848,2,"Training prior, pooled",0.38122967526336066
+isic,2,ISIC_0012848,2,"Training prior, class",0.41175572957814666
+isic,2,ISIC_0012848,2,"Random rectangle, area matched",0.06475113012965282
+isic,2,ISIC_0012848,2,Image intensity,0.011665478639569694
+isic,2,ISIC_0012848,2,Inverted intensity,0.23458243994423067
+isic,2,ISIC_0012848,2,Sobel edge,0.08627985115558288
+isic,3,ISIC_0014814,0,"Centre, sigma 0.125",0.574699834262016
+isic,3,ISIC_0014814,0,"Centre, sigma 0.25 (protocol)",0.574699834262016
+isic,3,ISIC_0014814,0,"Centre, sigma 0.5",0.574699834262016
+isic,3,ISIC_0014814,0,Horizontal band,0.27677553749267253
+isic,3,ISIC_0014814,0,Vertical band,0.19970661441365892
+isic,3,ISIC_0014814,0,"Training prior, pooled",0.5635122304278645
+isic,3,ISIC_0014814,0,"Training prior, class",0.5776288285401814
+isic,3,ISIC_0014814,0,"Random rectangle, area matched",0.017404663763627683
+isic,3,ISIC_0014814,0,Image intensity,0.0
+isic,3,ISIC_0014814,0,Inverted intensity,0.926118601541777
+isic,3,ISIC_0014814,0,Sobel edge,0.1785621381376025
+isic,4,ISIC_0013588,1,"Centre, sigma 0.125",0.6980085606125123
+isic,4,ISIC_0013588,1,"Centre, sigma 0.25 (protocol)",0.6980085606125123
+isic,4,ISIC_0013588,1,"Centre, sigma 0.5",0.6980085606125123
+isic,4,ISIC_0013588,1,Horizontal band,0.18606523755335275
+isic,4,ISIC_0013588,1,Vertical band,0.30880664534606034
+isic,4,ISIC_0013588,1,"Training prior, pooled",0.7457875307118627
+isic,4,ISIC_0013588,1,"Training prior, class",0.7498404477213284
+isic,4,ISIC_0013588,1,"Random rectangle, area matched",0.08069683966202458
+isic,4,ISIC_0013588,1,Image intensity,0.0
+isic,4,ISIC_0013588,1,Inverted intensity,0.06935232491281934
+isic,4,ISIC_0013588,1,Sobel edge,0.020918295531366142
+isic,5,ISIC_0012372,2,"Centre, sigma 0.125",0.48738347394936804
+isic,5,ISIC_0012372,2,"Centre, sigma 0.25 (protocol)",0.48738347394936804
+isic,5,ISIC_0012372,2,"Centre, sigma 0.5",0.48738347394936804
+isic,5,ISIC_0012372,2,Horizontal band,0.14967577159726025
+isic,5,ISIC_0012372,2,Vertical band,0.30863161515232773
+isic,5,ISIC_0012372,2,"Training prior, pooled",0.5064083336579539
+isic,5,ISIC_0012372,2,"Training prior, class",0.5507487967542196
+isic,5,ISIC_0012372,2,"Random rectangle, area matched",0.0027549743502388083
+isic,5,ISIC_0012372,2,Image intensity,0.0
+isic,5,ISIC_0012372,2,Inverted intensity,0.0021204334456187495
+isic,5,ISIC_0012372,2,Sobel edge,0.0
+isic,6,ISIC_0016036,0,"Centre, sigma 0.125",0.5351223847654027
+isic,6,ISIC_0016036,0,"Centre, sigma 0.25 (protocol)",0.5347244130555416
+isic,6,ISIC_0016036,0,"Centre, sigma 0.5",0.5347244130555416
+isic,6,ISIC_0016036,0,Horizontal band,0.20429239980820418
+isic,6,ISIC_0016036,0,Vertical band,0.3246224457286013
+isic,6,ISIC_0016036,0,"Training prior, pooled",0.6005612935743777
+isic,6,ISIC_0016036,0,"Training prior, class",0.5968636284872639
+isic,6,ISIC_0016036,0,"Random rectangle, area matched",0.09031705084405946
+isic,6,ISIC_0016036,0,Image intensity,0.019589953575916183
+isic,6,ISIC_0016036,0,Inverted intensity,0.058803955796772236
+isic,6,ISIC_0016036,0,Sobel edge,0.025574484073279627
+isic,7,ISIC_0014727,1,"Centre, sigma 0.125",0.5363586813747996
+isic,7,ISIC_0014727,1,"Centre, sigma 0.25 (protocol)",0.5363586813747996
+isic,7,ISIC_0014727,1,"Centre, sigma 0.5",0.5363586813747996
+isic,7,ISIC_0014727,1,Horizontal band,0.3342185528375524
+isic,7,ISIC_0014727,1,Vertical band,0.3836603067138535
+isic,7,ISIC_0014727,1,"Training prior, pooled",0.5497529509812284
+isic,7,ISIC_0014727,1,"Training prior, class",0.5292220527949967
+isic,7,ISIC_0014727,1,"Random rectangle, area matched",0.18560862090619756
+isic,7,ISIC_0014727,1,Image intensity,0.03165356079553509
+isic,7,ISIC_0014727,1,Inverted intensity,0.3290263853839643
+isic,7,ISIC_0014727,1,Sobel edge,0.16414402504681846
+isic,8,ISIC_0012388,2,"Centre, sigma 0.125",0.5214778875182144
+isic,8,ISIC_0012388,2,"Centre, sigma 0.25 (protocol)",0.5214778875182144
+isic,8,ISIC_0012388,2,"Centre, sigma 0.5",0.5214778875182144
+isic,8,ISIC_0012388,2,Horizontal band,0.18827314562541997
+isic,8,ISIC_0012388,2,Vertical band,0.6258290567058412
+isic,8,ISIC_0012388,2,"Training prior, pooled",0.6180724103699421
+isic,8,ISIC_0012388,2,"Training prior, class",0.6754210384505613
+isic,8,ISIC_0012388,2,"Random rectangle, area matched",0.14796095865465633
+isic,8,ISIC_0012388,2,Image intensity,0.1411690776494455
+isic,8,ISIC_0012388,2,Inverted intensity,0.04525455688246386
+isic,8,ISIC_0012388,2,Sobel edge,0.032435447506216415
+isic,9,ISIC_0015949,0,"Centre, sigma 0.125",0.2760394168466523
+isic,9,ISIC_0015949,0,"Centre, sigma 0.25 (protocol)",0.2760394168466523
+isic,9,ISIC_0015949,0,"Centre, sigma 0.5",0.2760394168466523
+isic,9,ISIC_0015949,0,Horizontal band,0.12871548857454407
+isic,9,ISIC_0015949,0,Vertical band,0.2034980228287968
+isic,9,ISIC_0015949,0,"Training prior, pooled",0.24433127918573852
+isic,9,ISIC_0015949,0,"Training prior, class",0.24433127918573852
+isic,9,ISIC_0015949,0,"Random rectangle, area matched",0.00023578899714223734
+isic,9,ISIC_0015949,0,Image intensity,0.0
+isic,9,ISIC_0015949,0,Inverted intensity,0.7683016372606692
+isic,9,ISIC_0015949,0,Sobel edge,0.0
+isic,10,ISIC_0014541,1,"Centre, sigma 0.125",0.15726786084863673
+isic,10,ISIC_0014541,1,"Centre, sigma 0.25 (protocol)",0.15726786084863673
+isic,10,ISIC_0014541,1,"Centre, sigma 0.5",0.15726786084863673
+isic,10,ISIC_0014541,1,Horizontal band,0.1310549453528698
+isic,10,ISIC_0014541,1,Vertical band,0.059439836619319716
+isic,10,ISIC_0014541,1,"Training prior, pooled",0.13368983957219252
+isic,10,ISIC_0014541,1,"Training prior, class",0.14587131499288614
+isic,10,ISIC_0014541,1,"Random rectangle, area matched",0.08561426168372205
+isic,10,ISIC_0014541,1,Image intensity,5.8000555577005286e-05
+isic,10,ISIC_0014541,1,Inverted intensity,0.31498657325686186
+isic,10,ISIC_0014541,1,Sobel edge,0.10588045120975464
+isic,11,ISIC_0013035,2,"Centre, sigma 0.125",0.21831330394037188
+isic,11,ISIC_0013035,2,"Centre, sigma 0.25 (protocol)",0.21831330394037188
+isic,11,ISIC_0013035,2,"Centre, sigma 0.5",0.21831330394037188
+isic,11,ISIC_0013035,2,Horizontal band,0.08219726353217446
+isic,11,ISIC_0013035,2,Vertical band,0.3052599592021297
+isic,11,ISIC_0013035,2,"Training prior, pooled",0.26582119951633604
+isic,11,ISIC_0013035,2,"Training prior, class",0.2706103801663232
+isic,11,ISIC_0013035,2,"Random rectangle, area matched",0.0
+isic,11,ISIC_0013035,2,Image intensity,0.0
+isic,11,ISIC_0013035,2,Inverted intensity,0.04700660193460591
+isic,11,ISIC_0013035,2,Sobel edge,0.000669021024760934
+isic,12,ISIC_0016005,0,"Centre, sigma 0.125",0.6251993620414674
+isic,12,ISIC_0016005,0,"Centre, sigma 0.25 (protocol)",0.6251993620414674
+isic,12,ISIC_0016005,0,"Centre, sigma 0.5",0.6251993620414674
+isic,12,ISIC_0016005,0,Horizontal band,0.2067565759461598
+isic,12,ISIC_0016005,0,Vertical band,0.2916644130687714
+isic,12,ISIC_0016005,0,"Training prior, pooled",0.6079343542030109
+isic,12,ISIC_0016005,0,"Training prior, class",0.5898620781902493
+isic,12,ISIC_0016005,0,"Random rectangle, area matched",0.03547808770597285
+isic,12,ISIC_0016005,0,Image intensity,0.0
+isic,12,ISIC_0016005,0,Inverted intensity,0.06900354172428831
+isic,12,ISIC_0016005,0,Sobel edge,4.919759869595615e-05
+isic,13,ISIC_0013242,1,"Centre, sigma 0.125",0.43131535133030763
+isic,13,ISIC_0013242,1,"Centre, sigma 0.25 (protocol)",0.43131535133030763
+isic,13,ISIC_0013242,1,"Centre, sigma 0.5",0.43131535133030763
+isic,13,ISIC_0013242,1,Horizontal band,0.11727795678943165
+isic,13,ISIC_0013242,1,Vertical band,0.3095738443087103
+isic,13,ISIC_0013242,1,"Training prior, pooled",0.4746955269605833
+isic,13,ISIC_0013242,1,"Training prior, class",0.4289168307968058
+isic,13,ISIC_0013242,1,"Random rectangle, area matched",0.008964807681390165
+isic,13,ISIC_0013242,1,Image intensity,2.0252536984676725e-07
+isic,13,ISIC_0013242,1,Inverted intensity,0.09109331823499792
+isic,13,ISIC_0013242,1,Sobel edge,0.008783484977963272
+isic,14,ISIC_0014648,2,"Centre, sigma 0.125",0.3838846890757412
+isic,14,ISIC_0014648,2,"Centre, sigma 0.25 (protocol)",0.3838846890757412
+isic,14,ISIC_0014648,2,"Centre, sigma 0.5",0.3838846890757412
+isic,14,ISIC_0014648,2,Horizontal band,0.10330764133581034
+isic,14,ISIC_0014648,2,Vertical band,0.3575035373432674
+isic,14,ISIC_0014648,2,"Training prior, pooled",0.4147149234119953
+isic,14,ISIC_0014648,2,"Training prior, class",0.4475725405957964
+isic,14,ISIC_0014648,2,"Random rectangle, area matched",0.2438278245046269
+isic,14,ISIC_0014648,2,Image intensity,0.0
+isic,14,ISIC_0014648,2,Inverted intensity,0.3672587850935852
+isic,14,ISIC_0014648,2,Sobel edge,0.08988599966507142
+isic,15,ISIC_0016064,0,"Centre, sigma 0.125",0.38781511142926733
+isic,15,ISIC_0016064,0,"Centre, sigma 0.25 (protocol)",0.38781511142926733
+isic,15,ISIC_0016064,0,"Centre, sigma 0.5",0.38781511142926733
+isic,15,ISIC_0016064,0,Horizontal band,0.15048064136175388
+isic,15,ISIC_0016064,0,Vertical band,0.29884927372193926
+isic,15,ISIC_0016064,0,"Training prior, pooled",0.39284200976066913
+isic,15,ISIC_0016064,0,"Training prior, class",0.3903225806451614
+isic,15,ISIC_0016064,0,"Random rectangle, area matched",0.0007217557814111063
+isic,15,ISIC_0016064,0,Image intensity,0.0
+isic,15,ISIC_0016064,0,Inverted intensity,0.10700097898816316
+isic,15,ISIC_0016064,0,Sobel edge,0.0007928551302968948
+isic,16,ISIC_0015156,1,"Centre, sigma 0.125",0.20077024604544622
+isic,16,ISIC_0015156,1,"Centre, sigma 0.25 (protocol)",0.20077024604544622
+isic,16,ISIC_0015156,1,"Centre, sigma 0.5",0.20077024604544622
+isic,16,ISIC_0015156,1,Horizontal band,0.10465155107966655
+isic,16,ISIC_0015156,1,Vertical band,0.1227070454288266
+isic,16,ISIC_0015156,1,"Training prior, pooled",0.20130116076517343
+isic,16,ISIC_0015156,1,"Training prior, class",0.19992273132874003
+isic,16,ISIC_0015156,1,"Random rectangle, area matched",0.17375177404206413
+isic,16,ISIC_0015156,1,Image intensity,0.0
+isic,16,ISIC_0015156,1,Inverted intensity,0.6184698561118681
+isic,16,ISIC_0015156,1,Sobel edge,0.14923742614858967
+isic,17,ISIC_0012266,2,"Centre, sigma 0.125",0.3614523701285567
+isic,17,ISIC_0012266,2,"Centre, sigma 0.25 (protocol)",0.3614523701285567
+isic,17,ISIC_0012266,2,"Centre, sigma 0.5",0.3614523701285567
+isic,17,ISIC_0012266,2,Horizontal band,0.12273704009570681
+isic,17,ISIC_0012266,2,Vertical band,0.26055720181873127
+isic,17,ISIC_0012266,2,"Training prior, pooled",0.3897760463106834
+isic,17,ISIC_0012266,2,"Training prior, class",0.3725364449511974
+isic,17,ISIC_0012266,2,"Random rectangle, area matched",0.04443415924864531
+isic,17,ISIC_0012266,2,Image intensity,3.5985423024841097e-07
+isic,17,ISIC_0012266,2,Inverted intensity,0.2358017772978785
+isic,17,ISIC_0012266,2,Sobel edge,0.012363418936017693
+isic,18,ISIC_0016025,0,"Centre, sigma 0.125",0.5941323084480469
+isic,18,ISIC_0016025,0,"Centre, sigma 0.25 (protocol)",0.5941323084480469
+isic,18,ISIC_0016025,0,"Centre, sigma 0.5",0.5941323084480469
+isic,18,ISIC_0016025,0,Horizontal band,0.15761991688592664
+isic,18,ISIC_0016025,0,Vertical band,0.3388958583695301
+isic,18,ISIC_0016025,0,"Training prior, pooled",0.6904796381458814
+isic,18,ISIC_0016025,0,"Training prior, class",0.6861233451406957
+isic,18,ISIC_0016025,0,"Random rectangle, area matched",0.12664272860884476
+isic,18,ISIC_0016025,0,Image intensity,0.0029950937962665717
+isic,18,ISIC_0016025,0,Inverted intensity,0.28954019520286395
+isic,18,ISIC_0016025,0,Sobel edge,0.06163573158356102
+isic,19,ISIC_0015167,1,"Centre, sigma 0.125",0.5459094206313446
+isic,19,ISIC_0015167,1,"Centre, sigma 0.25 (protocol)",0.5459094206313446
+isic,19,ISIC_0015167,1,"Centre, sigma 0.5",0.5459094206313446
+isic,19,ISIC_0015167,1,Horizontal band,0.6971935662519264
+isic,19,ISIC_0015167,1,Vertical band,0.3640077526283697
+isic,19,ISIC_0015167,1,"Training prior, pooled",0.4966197569754494
+isic,19,ISIC_0015167,1,"Training prior, class",0.4959511316826065
+isic,19,ISIC_0015167,1,"Random rectangle, area matched",0.4006605616588682
+isic,19,ISIC_0015167,1,Image intensity,0.13747429279223158
+isic,19,ISIC_0015167,1,Inverted intensity,0.9072403991056434
+isic,19,ISIC_0015167,1,Sobel edge,0.3980367385502022
+isic,20,ISIC_0013271,2,"Centre, sigma 0.125",0.5028464533090652
+isic,20,ISIC_0013271,2,"Centre, sigma 0.25 (protocol)",0.5028464533090652
+isic,20,ISIC_0013271,2,"Centre, sigma 0.5",0.5028464533090652
+isic,20,ISIC_0013271,2,Horizontal band,0.17218339621085615
+isic,20,ISIC_0013271,2,Vertical band,0.2608128361103764
+isic,20,ISIC_0013271,2,"Training prior, pooled",0.4582674974963836
+isic,20,ISIC_0013271,2,"Training prior, class",0.48232099506969994
+isic,20,ISIC_0013271,2,"Random rectangle, area matched",0.026778356526471276
+isic,20,ISIC_0013271,2,Image intensity,0.0
+isic,20,ISIC_0013271,2,Inverted intensity,0.097551629209711
+isic,20,ISIC_0013271,2,Sobel edge,0.0032444124008651765
+isic,21,ISIC_0016002,0,"Centre, sigma 0.125",0.6841010265615916
+isic,21,ISIC_0016002,0,"Centre, sigma 0.25 (protocol)",0.6841010265615916
+isic,21,ISIC_0016002,0,"Centre, sigma 0.5",0.6841010265615916
+isic,21,ISIC_0016002,0,Horizontal band,0.17008574251745132
+isic,21,ISIC_0016002,0,Vertical band,0.33790450376807857
+isic,21,ISIC_0016002,0,"Training prior, pooled",0.6864730769884289
+isic,21,ISIC_0016002,0,"Training prior, class",0.6653651151920429
+isic,21,ISIC_0016002,0,"Random rectangle, area matched",0.01649691869585531
+isic,21,ISIC_0016002,0,Image intensity,0.0
+isic,21,ISIC_0016002,0,Inverted intensity,0.8334731222932286
+isic,21,ISIC_0016002,0,Sobel edge,0.019455989898458464
+isic,22,ISIC_0015046,1,"Centre, sigma 0.125",0.5589681183287006
+isic,22,ISIC_0015046,1,"Centre, sigma 0.25 (protocol)",0.5589681183287006
+isic,22,ISIC_0015046,1,"Centre, sigma 0.5",0.5589681183287006
+isic,22,ISIC_0015046,1,Horizontal band,0.2245129858656981
+isic,22,ISIC_0015046,1,Vertical band,0.3564036912162928
+isic,22,ISIC_0015046,1,"Training prior, pooled",0.5897122583445864
+isic,22,ISIC_0015046,1,"Training prior, class",0.5950327012308982
+isic,22,ISIC_0015046,1,"Random rectangle, area matched",0.17157531764374773
+isic,22,ISIC_0015046,1,Image intensity,0.0
+isic,22,ISIC_0015046,1,Inverted intensity,0.9475409774954614
+isic,22,ISIC_0015046,1,Sobel edge,0.1780367296763609
+isic,23,ISIC_0012215,2,"Centre, sigma 0.125",0.6571146651181723
+isic,23,ISIC_0012215,2,"Centre, sigma 0.25 (protocol)",0.6571146651181723
+isic,23,ISIC_0012215,2,"Centre, sigma 0.5",0.6571146651181723
+isic,23,ISIC_0012215,2,Horizontal band,0.4048892935380912
+isic,23,ISIC_0012215,2,Vertical band,0.8404668306682066
+isic,23,ISIC_0012215,2,"Training prior, pooled",0.7395796353111307
+isic,23,ISIC_0012215,2,"Training prior, class",0.7681374116407607
+isic,23,ISIC_0012215,2,"Random rectangle, area matched",0.3368471555124086
+isic,23,ISIC_0012215,2,Image intensity,0.2820739797045306
+isic,23,ISIC_0012215,2,Inverted intensity,0.4369276168187826
+isic,23,ISIC_0012215,2,Sobel edge,0.31442805541892577
+isic,24,ISIC_0015226,0,"Centre, sigma 0.125",0.11814335228205536
+isic,24,ISIC_0015226,0,"Centre, sigma 0.25 (protocol)",0.11814335228205536
+isic,24,ISIC_0015226,0,"Centre, sigma 0.5",0.11814335228205536
+isic,24,ISIC_0015226,0,Horizontal band,0.07214486425180748
+isic,24,ISIC_0015226,0,Vertical band,0.11500862564692352
+isic,24,ISIC_0015226,0,"Training prior, pooled",0.1101022641328305
+isic,24,ISIC_0015226,0,"Training prior, class",0.10769893675249508
+isic,24,ISIC_0015226,0,"Random rectangle, area matched",0.0
+isic,24,ISIC_0015226,0,Image intensity,0.0
+isic,24,ISIC_0015226,0,Inverted intensity,0.7474120082815735
+isic,24,ISIC_0015226,0,Sobel edge,0.03641601691555438
+isic,25,ISIC_0015041,1,"Centre, sigma 0.125",0.5048079514357022
+isic,25,ISIC_0015041,1,"Centre, sigma 0.25 (protocol)",0.5048079514357022
+isic,25,ISIC_0015041,1,"Centre, sigma 0.5",0.5048079514357022
+isic,25,ISIC_0015041,1,Horizontal band,0.22537134642176734
+isic,25,ISIC_0015041,1,Vertical band,0.186914013601712
+isic,25,ISIC_0015041,1,"Training prior, pooled",0.5015186122281324
+isic,25,ISIC_0015041,1,"Training prior, class",0.48425356376149087
+isic,25,ISIC_0015041,1,"Random rectangle, area matched",0.16893523016938508
+isic,25,ISIC_0015041,1,Image intensity,0.0
+isic,25,ISIC_0015041,1,Inverted intensity,0.9197529257969753
+isic,25,ISIC_0015041,1,Sobel edge,0.15998044166100395
+isic,26,ISIC_0013319,2,"Centre, sigma 0.125",0.394570032939172
+isic,26,ISIC_0013319,2,"Centre, sigma 0.25 (protocol)",0.394570032939172
+isic,26,ISIC_0013319,2,"Centre, sigma 0.5",0.394570032939172
+isic,26,ISIC_0013319,2,Horizontal band,0.11344041367484729
+isic,26,ISIC_0013319,2,Vertical band,0.41338830430040974
+isic,26,ISIC_0013319,2,"Training prior, pooled",0.43360280404459295
+isic,26,ISIC_0013319,2,"Training prior, class",0.4637615053646316
+isic,26,ISIC_0013319,2,"Random rectangle, area matched",0.0870381676564726
+isic,26,ISIC_0013319,2,Image intensity,0.0
+isic,26,ISIC_0013319,2,Inverted intensity,0.4522717735603866
+isic,26,ISIC_0013319,2,Sobel edge,0.06795305043500247
+isic,27,ISIC_0014853,0,"Centre, sigma 0.125",0.5319512496501081
+isic,27,ISIC_0014853,0,"Centre, sigma 0.25 (protocol)",0.5319512496501081
+isic,27,ISIC_0014853,0,"Centre, sigma 0.5",0.5319512496501081
+isic,27,ISIC_0014853,0,Horizontal band,0.2028802922394176
+isic,27,ISIC_0014853,0,Vertical band,0.21020496490527457
+isic,27,ISIC_0014853,0,"Training prior, pooled",0.509546859152452
+isic,27,ISIC_0014853,0,"Training prior, class",0.5305719642749139
+isic,27,ISIC_0014853,0,"Random rectangle, area matched",0.017753770858875806
+isic,27,ISIC_0014853,0,Image intensity,0.0
+isic,27,ISIC_0014853,0,Inverted intensity,0.9233507285026092
+isic,27,ISIC_0014853,0,Sobel edge,0.1438557205564974
+isic,28,ISIC_0013917,1,"Centre, sigma 0.125",0.18152188625747726
+isic,28,ISIC_0013917,1,"Centre, sigma 0.25 (protocol)",0.18152188625747726
+isic,28,ISIC_0013917,1,"Centre, sigma 0.5",0.18152188625747726
+isic,28,ISIC_0013917,1,Horizontal band,0.06502543533864118
+isic,28,ISIC_0013917,1,Vertical band,0.27063310527410217
+isic,28,ISIC_0013917,1,"Training prior, pooled",0.2404156607953586
+isic,28,ISIC_0013917,1,"Training prior, class",0.24372593781079355
+isic,28,ISIC_0013917,1,"Random rectangle, area matched",0.016265452179570594
+isic,28,ISIC_0013917,1,Image intensity,0.0
+isic,28,ISIC_0013917,1,Inverted intensity,0.6755562490248089
+isic,28,ISIC_0013917,1,Sobel edge,0.017332113251402517
+isic,29,ISIC_0013764,2,"Centre, sigma 0.125",0.4610402944537171
+isic,29,ISIC_0013764,2,"Centre, sigma 0.25 (protocol)",0.4610402944537171
+isic,29,ISIC_0013764,2,"Centre, sigma 0.5",0.4610402944537171
+isic,29,ISIC_0013764,2,Horizontal band,0.1298358643963798
+isic,29,ISIC_0013764,2,Vertical band,0.32309523100202026
+isic,29,ISIC_0013764,2,"Training prior, pooled",0.4772393910882729
+isic,29,ISIC_0013764,2,"Training prior, class",0.48373890458701163
+isic,29,ISIC_0013764,2,"Random rectangle, area matched",0.011255139744956438
+isic,29,ISIC_0013764,2,Image intensity,0.0
+isic,29,ISIC_0013764,2,Inverted intensity,0.45357780070622944
+isic,29,ISIC_0013764,2,Sobel edge,0.1134727657994318
+isic,30,ISIC_0012216,0,"Centre, sigma 0.125",0.5989070454335715
+isic,30,ISIC_0012216,0,"Centre, sigma 0.25 (protocol)",0.5983026936075985
+isic,30,ISIC_0012216,0,"Centre, sigma 0.5",0.5983026936075985
+isic,30,ISIC_0012216,0,Horizontal band,0.1426101011408517
+isic,30,ISIC_0012216,0,Vertical band,0.3931873353374008
+isic,30,ISIC_0012216,0,"Training prior, pooled",0.714632478013079
+isic,30,ISIC_0012216,0,"Training prior, class",0.6942861231652874
+isic,30,ISIC_0012216,0,"Random rectangle, area matched",0.038121963515586825
+isic,30,ISIC_0012216,0,Image intensity,2.3618492894328215e-06
+isic,30,ISIC_0012216,0,Inverted intensity,0.030043981682417044
+isic,30,ISIC_0012216,0,Sobel edge,0.007012501420013626
+isic,31,ISIC_0015206,1,"Centre, sigma 0.125",0.292266139549455
+isic,31,ISIC_0015206,1,"Centre, sigma 0.25 (protocol)",0.292266139549455
+isic,31,ISIC_0015206,1,"Centre, sigma 0.5",0.292266139549455
+isic,31,ISIC_0015206,1,Horizontal band,0.09380265541335445
+isic,31,ISIC_0015206,1,Vertical band,0.3229876621988737
+isic,31,ISIC_0015206,1,"Training prior, pooled",0.33008954678362573
+isic,31,ISIC_0015206,1,"Training prior, class",0.3195908932194903
+isic,31,ISIC_0015206,1,"Random rectangle, area matched",0.04210618753871832
+isic,31,ISIC_0015206,1,Image intensity,0.0
+isic,31,ISIC_0015206,1,Inverted intensity,0.6459322809958402
+isic,31,ISIC_0015206,1,Sobel edge,0.12585353957636564
+isic,32,ISIC_0014626,2,"Centre, sigma 0.125",0.5696266767079834
+isic,32,ISIC_0014626,2,"Centre, sigma 0.25 (protocol)",0.5696266767079834
+isic,32,ISIC_0014626,2,"Centre, sigma 0.5",0.5696266767079834
+isic,32,ISIC_0014626,2,Horizontal band,0.33027671469755554
+isic,32,ISIC_0014626,2,Vertical band,0.5016132991013761
+isic,32,ISIC_0014626,2,"Training prior, pooled",0.5822419831073746
+isic,32,ISIC_0014626,2,"Training prior, class",0.5519000102510847
+isic,32,ISIC_0014626,2,"Random rectangle, area matched",0.17908032327230744
+isic,32,ISIC_0014626,2,Image intensity,0.16451106092942652
+isic,32,ISIC_0014626,2,Inverted intensity,0.2212973060032571
+isic,32,ISIC_0014626,2,Sobel edge,0.16223187289264734
+isic,33,ISIC_0015368,0,"Centre, sigma 0.125",0.7687097237265759
+isic,33,ISIC_0015368,0,"Centre, sigma 0.25 (protocol)",0.7687097237265759
+isic,33,ISIC_0015368,0,"Centre, sigma 0.5",0.7687097237265759
+isic,33,ISIC_0015368,0,Horizontal band,0.4671694051368198
+isic,33,ISIC_0015368,0,Vertical band,0.6347150963256903
+isic,33,ISIC_0015368,0,"Training prior, pooled",0.8076135373316783
+isic,33,ISIC_0015368,0,"Training prior, class",0.8167019576163843
+isic,33,ISIC_0015368,0,"Random rectangle, area matched",0.32501392244663935
+isic,33,ISIC_0015368,0,Image intensity,0.08421848703463214
+isic,33,ISIC_0015368,0,Inverted intensity,0.9650443595800489
+isic,33,ISIC_0015368,0,Sobel edge,0.38993477865619686
+isic,34,ISIC_0015132,1,"Centre, sigma 0.125",0.6263755923778797
+isic,34,ISIC_0015132,1,"Centre, sigma 0.25 (protocol)",0.6263755923778797
+isic,34,ISIC_0015132,1,"Centre, sigma 0.5",0.6263755923778797
+isic,34,ISIC_0015132,1,Horizontal band,0.3226733805159215
+isic,34,ISIC_0015132,1,Vertical band,0.5664004248202776
+isic,34,ISIC_0015132,1,"Training prior, pooled",0.6939381681661215
+isic,34,ISIC_0015132,1,"Training prior, class",0.6846859126075497
+isic,34,ISIC_0015132,1,"Random rectangle, area matched",0.31220800996511616
+isic,34,ISIC_0015132,1,Image intensity,0.012475648783457718
+isic,34,ISIC_0015132,1,Inverted intensity,0.6097022217011601
+isic,34,ISIC_0015132,1,Sobel edge,0.23319884729253312
+isic,35,ISIC_0014653,2,"Centre, sigma 0.125",0.4201979016587647
+isic,35,ISIC_0014653,2,"Centre, sigma 0.25 (protocol)",0.4201979016587647
+isic,35,ISIC_0014653,2,"Centre, sigma 0.5",0.4201979016587647
+isic,35,ISIC_0014653,2,Horizontal band,0.15986689524970957
+isic,35,ISIC_0014653,2,Vertical band,0.5106489848392807
+isic,35,ISIC_0014653,2,"Training prior, pooled",0.4564784310018938
+isic,35,ISIC_0014653,2,"Training prior, class",0.49546766367539563
+isic,35,ISIC_0014653,2,"Random rectangle, area matched",0.19278843958164643
+isic,35,ISIC_0014653,2,Image intensity,0.015665311986848028
+isic,35,ISIC_0014653,2,Inverted intensity,0.40483549064329205
+isic,35,ISIC_0014653,2,Sobel edge,0.2987179562342723
+isic,36,ISIC_0014863,0,"Centre, sigma 0.125",0.5616025105720914
+isic,36,ISIC_0014863,0,"Centre, sigma 0.25 (protocol)",0.5616025105720914
+isic,36,ISIC_0014863,0,"Centre, sigma 0.5",0.5616025105720914
+isic,36,ISIC_0014863,0,Horizontal band,0.15133697149585543
+isic,36,ISIC_0014863,0,Vertical band,0.3343840619390228
+isic,36,ISIC_0014863,0,"Training prior, pooled",0.6384165699964424
+isic,36,ISIC_0014863,0,"Training prior, class",0.6318022451819726
+isic,36,ISIC_0014863,0,"Random rectangle, area matched",0.4686714480327871
+isic,36,ISIC_0014863,0,Image intensity,1.18281439798917e-05
+isic,36,ISIC_0014863,0,Inverted intensity,0.46204923707573
+isic,36,ISIC_0014863,0,Sobel edge,0.051406427734989504
+isic,37,ISIC_0015185,1,"Centre, sigma 0.125",0.42460018851868503
+isic,37,ISIC_0015185,1,"Centre, sigma 0.25 (protocol)",0.42460018851868503
+isic,37,ISIC_0015185,1,"Centre, sigma 0.5",0.42460018851868503
+isic,37,ISIC_0015185,1,Horizontal band,0.17438212005259482
+isic,37,ISIC_0015185,1,Vertical band,0.7043013933921424
+isic,37,ISIC_0015185,1,"Training prior, pooled",0.48683017893933866
+isic,37,ISIC_0015185,1,"Training prior, class",0.500200326597577
+isic,37,ISIC_0015185,1,"Random rectangle, area matched",0.19250290682338325
+isic,37,ISIC_0015185,1,Image intensity,0.002264361380824802
+isic,37,ISIC_0015185,1,Inverted intensity,0.8060419474682203
+isic,37,ISIC_0015185,1,Sobel edge,0.20900480629233656
+isic,38,ISIC_0014590,2,"Centre, sigma 0.125",0.13182444998714493
+isic,38,ISIC_0014590,2,"Centre, sigma 0.25 (protocol)",0.13182444998714493
+isic,38,ISIC_0014590,2,"Centre, sigma 0.5",0.13182444998714493
+isic,38,ISIC_0014590,2,Horizontal band,0.04163195968317376
+isic,38,ISIC_0014590,2,Vertical band,0.14975196677950678
+isic,38,ISIC_0014590,2,"Training prior, pooled",0.1794807927455905
+isic,38,ISIC_0014590,2,"Training prior, class",0.15565841303650302
+isic,38,ISIC_0014590,2,"Random rectangle, area matched",0.0015359676862161517
+isic,38,ISIC_0014590,2,Image intensity,0.0
+isic,38,ISIC_0014590,2,Inverted intensity,0.022071658245291687
+isic,38,ISIC_0014590,2,Sobel edge,0.022830157205390885
+isic,39,ISIC_0016072,0,"Centre, sigma 0.125",0.11592103754398037
+isic,39,ISIC_0016072,0,"Centre, sigma 0.25 (protocol)",0.11592103754398037
+isic,39,ISIC_0016072,0,"Centre, sigma 0.5",0.11592103754398037
+isic,39,ISIC_0016072,0,Horizontal band,0.034464538910746065
+isic,39,ISIC_0016072,0,Vertical band,0.20273647920706744
+isic,39,ISIC_0016072,0,"Training prior, pooled",0.14501748411783014
+isic,39,ISIC_0016072,0,"Training prior, class",0.13869293389373377
+isic,39,ISIC_0016072,0,"Random rectangle, area matched",0.0
+isic,39,ISIC_0016072,0,Image intensity,2.1429336762027214e-05
+isic,39,ISIC_0016072,0,Inverted intensity,0.2578562069351268
+isic,39,ISIC_0016072,0,Sobel edge,0.033906918157392545
+isic,40,ISIC_0014288,1,"Centre, sigma 0.125",0.30849857960917937
+isic,40,ISIC_0014288,1,"Centre, sigma 0.25 (protocol)",0.30849857960917937
+isic,40,ISIC_0014288,1,"Centre, sigma 0.5",0.30849857960917937
+isic,40,ISIC_0014288,1,Horizontal band,0.11449674721062233
+isic,40,ISIC_0014288,1,Vertical band,0.3098466025681539
+isic,40,ISIC_0014288,1,"Training prior, pooled",0.3515432870591614
+isic,40,ISIC_0014288,1,"Training prior, class",0.35649641339785965
+isic,40,ISIC_0014288,1,"Random rectangle, area matched",0.08108085281291436
+isic,40,ISIC_0014288,1,Image intensity,0.00017798628701101441
+isic,40,ISIC_0014288,1,Inverted intensity,0.13389937509942784
+isic,40,ISIC_0014288,1,Sobel edge,0.02482006313354129
+isic,41,ISIC_0014251,2,"Centre, sigma 0.125",0.1839363852424424
+isic,41,ISIC_0014251,2,"Centre, sigma 0.25 (protocol)",0.1839363852424424
+isic,41,ISIC_0014251,2,"Centre, sigma 0.5",0.1839363852424424
+isic,41,ISIC_0014251,2,Horizontal band,0.0646440032846876
+isic,41,ISIC_0014251,2,Vertical band,0.2585086893672065
+isic,41,ISIC_0014251,2,"Training prior, pooled",0.2169877758344807
+isic,41,ISIC_0014251,2,"Training prior, class",0.22739461731485894
+isic,41,ISIC_0014251,2,"Random rectangle, area matched",0.0077591343578927345
+isic,41,ISIC_0014251,2,Image intensity,0.00015627840681221717
+isic,41,ISIC_0014251,2,Inverted intensity,0.03328804781616907
+isic,41,ISIC_0014251,2,Sobel edge,0.008368621156248939
+isic,42,ISIC_0015237,0,"Centre, sigma 0.125",0.5706475900228982
+isic,42,ISIC_0015237,0,"Centre, sigma 0.25 (protocol)",0.5706475900228982
+isic,42,ISIC_0015237,0,"Centre, sigma 0.5",0.5706475900228982
+isic,42,ISIC_0015237,0,Horizontal band,0.26177778033405874
+isic,42,ISIC_0015237,0,Vertical band,0.6577610522183692
+isic,42,ISIC_0015237,0,"Training prior, pooled",0.6313965890779133
+isic,42,ISIC_0015237,0,"Training prior, class",0.6231062038737144
+isic,42,ISIC_0015237,0,"Random rectangle, area matched",0.2662621036976041
+isic,42,ISIC_0015237,0,Image intensity,0.04132098377721313
+isic,42,ISIC_0015237,0,Inverted intensity,0.4107715885137003
+isic,42,ISIC_0015237,0,Sobel edge,0.25633087264550647
+isic,43,ISIC_0014790,1,"Centre, sigma 0.125",0.8126460248437771
+isic,43,ISIC_0014790,1,"Centre, sigma 0.25 (protocol)",0.8126460248437771
+isic,43,ISIC_0014790,1,"Centre, sigma 0.5",0.8126460248437771
+isic,43,ISIC_0014790,1,Horizontal band,0.748875504345842
+isic,43,ISIC_0014790,1,Vertical band,0.8171043139510291
+isic,43,ISIC_0014790,1,"Training prior, pooled",0.7953751989741779
+isic,43,ISIC_0014790,1,"Training prior, class",0.803162080013238
+isic,43,ISIC_0014790,1,"Random rectangle, area matched",0.7278574220556586
+isic,43,ISIC_0014790,1,Image intensity,0.6861030351020309
+isic,43,ISIC_0014790,1,Inverted intensity,0.8923202762978067
+isic,43,ISIC_0014790,1,Sobel edge,0.6928288004754287
+isic,44,ISIC_0012537,2,"Centre, sigma 0.125",0.055100182149362485
+isic,44,ISIC_0012537,2,"Centre, sigma 0.25 (protocol)",0.055100182149362485
+isic,44,ISIC_0012537,2,"Centre, sigma 0.5",0.055100182149362485
+isic,44,ISIC_0012537,2,Horizontal band,0.08827479841492916
+isic,44,ISIC_0012537,2,Vertical band,0.006652495669973233
+isic,44,ISIC_0012537,2,"Training prior, pooled",0.04547355127187705
+isic,44,ISIC_0012537,2,"Training prior, class",0.03660012099213552
+isic,44,ISIC_0012537,2,"Random rectangle, area matched",0.000748323754789272
+isic,44,ISIC_0012537,2,Image intensity,0.0
+isic,44,ISIC_0012537,2,Inverted intensity,0.17041892784122567
+isic,44,ISIC_0012537,2,Sobel edge,0.0
+isic,45,ISIC_0012722,0,"Centre, sigma 0.125",0.6312734721748037
+isic,45,ISIC_0012722,0,"Centre, sigma 0.25 (protocol)",0.6312734721748037
+isic,45,ISIC_0012722,0,"Centre, sigma 0.5",0.6312734721748037
+isic,45,ISIC_0012722,0,Horizontal band,0.16095612024256611
+isic,45,ISIC_0012722,0,Vertical band,0.38786464853381886
+isic,45,ISIC_0012722,0,"Training prior, pooled",0.7618361836183618
+isic,45,ISIC_0012722,0,"Training prior, class",0.8224959705272854
+isic,45,ISIC_0012722,0,"Random rectangle, area matched",0.0018185492018589612
+isic,45,ISIC_0012722,0,Image intensity,0.0
+isic,45,ISIC_0012722,0,Inverted intensity,0.5685337401664694
+isic,45,ISIC_0012722,0,Sobel edge,0.012754492607437688
+isic,46,ISIC_0013733,1,"Centre, sigma 0.125",0.5478513953090224
+isic,46,ISIC_0013733,1,"Centre, sigma 0.25 (protocol)",0.5478513953090224
+isic,46,ISIC_0013733,1,"Centre, sigma 0.5",0.5478513953090224
+isic,46,ISIC_0013733,1,Horizontal band,0.13425857117955212
+isic,46,ISIC_0013733,1,Vertical band,0.3117577645615029
+isic,46,ISIC_0013733,1,"Training prior, pooled",0.6150809404084514
+isic,46,ISIC_0013733,1,"Training prior, class",0.6167581373335197
+isic,46,ISIC_0013733,1,"Random rectangle, area matched",0.007487627957426616
+isic,46,ISIC_0013733,1,Image intensity,0.0
+isic,46,ISIC_0013733,1,Inverted intensity,0.26261457869786176
+isic,46,ISIC_0013733,1,Sobel edge,1.7410633704428553e-05
+isic,47,ISIC_0012786,2,"Centre, sigma 0.125",0.2947216233923724
+isic,47,ISIC_0012786,2,"Centre, sigma 0.25 (protocol)",0.2947216233923724
+isic,47,ISIC_0012786,2,"Centre, sigma 0.5",0.2947216233923724
+isic,47,ISIC_0012786,2,Horizontal band,0.1500261280694976
+isic,47,ISIC_0012786,2,Vertical band,0.16256897058175804
+isic,47,ISIC_0012786,2,"Training prior, pooled",0.3133685811615888
+isic,47,ISIC_0012786,2,"Training prior, class",0.2982840755378679
+isic,47,ISIC_0012786,2,"Random rectangle, area matched",0.0403218934435077
+isic,47,ISIC_0012786,2,Image intensity,0.0007974590740414724
+isic,47,ISIC_0012786,2,Inverted intensity,0.04711069316462712
+isic,47,ISIC_0012786,2,Sobel edge,0.008719118847632249
+isic,48,ISIC_0015232,0,"Centre, sigma 0.125",0.5498283270740071
+isic,48,ISIC_0015232,0,"Centre, sigma 0.25 (protocol)",0.5498283270740071
+isic,48,ISIC_0015232,0,"Centre, sigma 0.5",0.5498283270740071
+isic,48,ISIC_0015232,0,Horizontal band,0.2318523377630981
+isic,48,ISIC_0015232,0,Vertical band,0.380804355454573
+isic,48,ISIC_0015232,0,"Training prior, pooled",0.5896778410039413
+isic,48,ISIC_0015232,0,"Training prior, class",0.6019959752368311
+isic,48,ISIC_0015232,0,"Random rectangle, area matched",0.2672274874874876
+isic,48,ISIC_0015232,0,Image intensity,0.01662314644562179
+isic,48,ISIC_0015232,0,Inverted intensity,0.30062975374301903
+isic,48,ISIC_0015232,0,Sobel edge,0.178438236271595
+isic,49,ISIC_0014928,1,"Centre, sigma 0.125",0.21032964769869553
+isic,49,ISIC_0014928,1,"Centre, sigma 0.25 (protocol)",0.21032964769869553
+isic,49,ISIC_0014928,1,"Centre, sigma 0.5",0.21032964769869553
+isic,49,ISIC_0014928,1,Horizontal band,0.10872279063149065
+isic,49,ISIC_0014928,1,Vertical band,0.11115848629406337
+isic,49,ISIC_0014928,1,"Training prior, pooled",0.18403267670089674
+isic,49,ISIC_0014928,1,"Training prior, class",0.20542829034309357
+isic,49,ISIC_0014928,1,"Random rectangle, area matched",0.03807477951571294
+isic,49,ISIC_0014928,1,Image intensity,0.0
+isic,49,ISIC_0014928,1,Inverted intensity,0.8977500906518393
+isic,49,ISIC_0014928,1,Sobel edge,0.17844074259854928
+isic,50,ISIC_0014503,2,"Centre, sigma 0.125",0.35426501673224076
+isic,50,ISIC_0014503,2,"Centre, sigma 0.25 (protocol)",0.35426501673224076
+isic,50,ISIC_0014503,2,"Centre, sigma 0.5",0.35426501673224076
+isic,50,ISIC_0014503,2,Horizontal band,0.13892057174751862
+isic,50,ISIC_0014503,2,Vertical band,0.2207408751155601
+isic,50,ISIC_0014503,2,"Training prior, pooled",0.39045695553395277
+isic,50,ISIC_0014503,2,"Training prior, class",0.3628031389132874
+isic,50,ISIC_0014503,2,"Random rectangle, area matched",0.12553967606334995
+isic,50,ISIC_0014503,2,Image intensity,5.0142508745820484e-05
+isic,50,ISIC_0014503,2,Inverted intensity,5.862723164557258e-05
+isic,50,ISIC_0014503,2,Sobel edge,0.00020158190998933336
+isic,51,ISIC_0016013,0,"Centre, sigma 0.125",0.2714353086285393
+isic,51,ISIC_0016013,0,"Centre, sigma 0.25 (protocol)",0.2714353086285393
+isic,51,ISIC_0016013,0,"Centre, sigma 0.5",0.2714353086285393
+isic,51,ISIC_0016013,0,Horizontal band,0.08472465127771536
+isic,51,ISIC_0016013,0,Vertical band,0.35836420018950815
+isic,51,ISIC_0016013,0,"Training prior, pooled",0.3514070006863418
+isic,51,ISIC_0016013,0,"Training prior, class",0.3607053862373011
+isic,51,ISIC_0016013,0,"Random rectangle, area matched",0.0
+isic,51,ISIC_0016013,0,Image intensity,0.0
+isic,51,ISIC_0016013,0,Inverted intensity,0.06245757245031523
+isic,51,ISIC_0016013,0,Sobel edge,0.00038289903577974345
+isic,52,ISIC_0015133,1,"Centre, sigma 0.125",0.2731503630341889
+isic,52,ISIC_0015133,1,"Centre, sigma 0.25 (protocol)",0.2731503630341889
+isic,52,ISIC_0015133,1,"Centre, sigma 0.5",0.2731503630341889
+isic,52,ISIC_0015133,1,Horizontal band,0.17513599118131284
+isic,52,ISIC_0015133,1,Vertical band,0.15837830674880993
+isic,52,ISIC_0015133,1,"Training prior, pooled",0.2431031898880744
+isic,52,ISIC_0015133,1,"Training prior, class",0.2588349840605374
+isic,52,ISIC_0015133,1,"Random rectangle, area matched",0.053720949585468816
+isic,52,ISIC_0015133,1,Image intensity,0.0007554389678314958
+isic,52,ISIC_0015133,1,Inverted intensity,0.09560775075650321
+isic,52,ISIC_0015133,1,Sobel edge,0.07914475887824284
+isic,53,ISIC_0014644,2,"Centre, sigma 0.125",0.29745285220116563
+isic,53,ISIC_0014644,2,"Centre, sigma 0.25 (protocol)",0.29745285220116563
+isic,53,ISIC_0014644,2,"Centre, sigma 0.5",0.29745285220116563
+isic,53,ISIC_0014644,2,Horizontal band,0.1700210890355899
+isic,53,ISIC_0014644,2,Vertical band,0.0967697241877225
+isic,53,ISIC_0014644,2,"Training prior, pooled",0.2625331311301157
+isic,53,ISIC_0014644,2,"Training prior, class",0.24685942056721655
+isic,53,ISIC_0014644,2,"Random rectangle, area matched",0.05165911210614073
+isic,53,ISIC_0014644,2,Image intensity,0.0
+isic,53,ISIC_0014644,2,Inverted intensity,0.16641044147581074
+isic,53,ISIC_0014644,2,Sobel edge,0.029539674288101676
+isic,54,ISIC_0013600,0,"Centre, sigma 0.125",0.3012945204570991
+isic,54,ISIC_0013600,0,"Centre, sigma 0.25 (protocol)",0.3012945204570991
+isic,54,ISIC_0013600,0,"Centre, sigma 0.5",0.3012945204570991
+isic,54,ISIC_0013600,0,Horizontal band,0.143517296157092
+isic,54,ISIC_0013600,0,Vertical band,0.16805225081284486
+isic,54,ISIC_0013600,0,"Training prior, pooled",0.30963990819135057
+isic,54,ISIC_0013600,0,"Training prior, class",0.29864631480782633
+isic,54,ISIC_0013600,0,"Random rectangle, area matched",0.18400579508071718
+isic,54,ISIC_0013600,0,Image intensity,3.963208484177902e-05
+isic,54,ISIC_0013600,0,Inverted intensity,0.06257459715231808
+isic,54,ISIC_0013600,0,Sobel edge,0.019410361414780024
+isic,55,ISIC_0013457,1,"Centre, sigma 0.125",0.5835782282529636
+isic,55,ISIC_0013457,1,"Centre, sigma 0.25 (protocol)",0.5835782282529636
+isic,55,ISIC_0013457,1,"Centre, sigma 0.5",0.5835782282529636
+isic,55,ISIC_0013457,1,Horizontal band,0.1765848367181206
+isic,55,ISIC_0013457,1,Vertical band,0.538612591255908
+isic,55,ISIC_0013457,1,"Training prior, pooled",0.6944318165116087
+isic,55,ISIC_0013457,1,"Training prior, class",0.6971063987450808
+isic,55,ISIC_0013457,1,"Random rectangle, area matched",0.27599276545041884
+isic,55,ISIC_0013457,1,Image intensity,5.131799730222315e-09
+isic,55,ISIC_0013457,1,Inverted intensity,0.7521773816154818
+isic,55,ISIC_0013457,1,Sobel edge,0.2325263735197345
+isic,56,ISIC_0013170,2,"Centre, sigma 0.125",0.6011149978604426
+isic,56,ISIC_0013170,2,"Centre, sigma 0.25 (protocol)",0.6011149978604426
+isic,56,ISIC_0013170,2,"Centre, sigma 0.5",0.6011149978604426
+isic,56,ISIC_0013170,2,Horizontal band,0.24138628603652704
+isic,56,ISIC_0013170,2,Vertical band,0.602732498676392
+isic,56,ISIC_0013170,2,"Training prior, pooled",0.6969353193219269
+isic,56,ISIC_0013170,2,"Training prior, class",0.7209519006143105
+isic,56,ISIC_0013170,2,"Random rectangle, area matched",0.11263258217345161
+isic,56,ISIC_0013170,2,Image intensity,0.06507941029388212
+isic,56,ISIC_0013170,2,Inverted intensity,0.1357890253059896
+isic,56,ISIC_0013170,2,Sobel edge,0.0625337920238339
+isic,57,ISIC_0016053,0,"Centre, sigma 0.125",0.005847953216374269
+isic,57,ISIC_0016053,0,"Centre, sigma 0.25 (protocol)",0.005847953216374269
+isic,57,ISIC_0016053,0,"Centre, sigma 0.5",0.005847953216374269
+isic,57,ISIC_0016053,0,Horizontal band,0.051793390761672393
+isic,57,ISIC_0016053,0,Vertical band,0.0
+isic,57,ISIC_0016053,0,"Training prior, pooled",0.0007201912828047128
+isic,57,ISIC_0016053,0,"Training prior, class",0.0007201912828047128
+isic,57,ISIC_0016053,0,"Random rectangle, area matched",2.8372818839551708e-05
+isic,57,ISIC_0016053,0,Image intensity,0.0
+isic,57,ISIC_0016053,0,Inverted intensity,0.0
+isic,57,ISIC_0016053,0,Sobel edge,0.0021096430396379297
+isic,58,ISIC_0013842,1,"Centre, sigma 0.125",0.28598850514733837
+isic,58,ISIC_0013842,1,"Centre, sigma 0.25 (protocol)",0.28598850514733837
+isic,58,ISIC_0013842,1,"Centre, sigma 0.5",0.28598850514733837
+isic,58,ISIC_0013842,1,Horizontal band,0.11909985439397203
+isic,58,ISIC_0013842,1,Vertical band,0.2223214278637604
+isic,58,ISIC_0013842,1,"Training prior, pooled",0.29886802663820444
+isic,58,ISIC_0013842,1,"Training prior, class",0.3112543094160741
+isic,58,ISIC_0013842,1,"Random rectangle, area matched",0.010229103324664758
+isic,58,ISIC_0013842,1,Image intensity,0.0
+isic,58,ISIC_0013842,1,Inverted intensity,0.1977232436990347
+isic,58,ISIC_0013842,1,Sobel edge,1.1383363214661772e-06
+isic,59,ISIC_0012330,2,"Centre, sigma 0.125",0.34492271214262915
+isic,59,ISIC_0012330,2,"Centre, sigma 0.25 (protocol)",0.34492271214262915
+isic,59,ISIC_0012330,2,"Centre, sigma 0.5",0.34492271214262915
+isic,59,ISIC_0012330,2,Horizontal band,0.1839906585915294
+isic,59,ISIC_0012330,2,Vertical band,0.15826173826173826
+isic,59,ISIC_0012330,2,"Training prior, pooled",0.2832665266908443
+isic,59,ISIC_0012330,2,"Training prior, class",0.291826647248334
+isic,59,ISIC_0012330,2,"Random rectangle, area matched",0.016522837709172778
+isic,59,ISIC_0012330,2,Image intensity,0.0
+isic,59,ISIC_0012330,2,Inverted intensity,0.00020789825690305228
+isic,59,ISIC_0012330,2,Sobel edge,0.0012536759015632254
+isic,60,ISIC_0015241,0,"Centre, sigma 0.125",0.5548581311426883
+isic,60,ISIC_0015241,0,"Centre, sigma 0.25 (protocol)",0.5548581311426883
+isic,60,ISIC_0015241,0,"Centre, sigma 0.5",0.5548581311426883
+isic,60,ISIC_0015241,0,Horizontal band,0.24723768032866636
+isic,60,ISIC_0015241,0,Vertical band,0.20308244824671087
+isic,60,ISIC_0015241,0,"Training prior, pooled",0.5517750865985928
+isic,60,ISIC_0015241,0,"Training prior, class",0.5692942879288894
+isic,60,ISIC_0015241,0,"Random rectangle, area matched",0.2556552057164721
+isic,60,ISIC_0015241,0,Image intensity,0.0
+isic,60,ISIC_0015241,0,Inverted intensity,0.718481265676002
+isic,60,ISIC_0015241,0,Sobel edge,0.037214749617761486
+isic,61,ISIC_0014059,1,"Centre, sigma 0.125",0.06904507138048063
+isic,61,ISIC_0014059,1,"Centre, sigma 0.25 (protocol)",0.06904507138048063
+isic,61,ISIC_0014059,1,"Centre, sigma 0.5",0.06904507138048063
+isic,61,ISIC_0014059,1,Horizontal band,0.012506793813923613
+isic,61,ISIC_0014059,1,Vertical band,0.13645362828582006
+isic,61,ISIC_0014059,1,"Training prior, pooled",0.09736130867709815
+isic,61,ISIC_0014059,1,"Training prior, class",0.1074828653826791
+isic,61,ISIC_0014059,1,"Random rectangle, area matched",0.011378181460148672
+isic,61,ISIC_0014059,1,Image intensity,0.0
+isic,61,ISIC_0014059,1,Inverted intensity,0.3748492774084922
+isic,61,ISIC_0014059,1,Sobel edge,0.0008744595177324803
+isic,62,ISIC_0014588,2,"Centre, sigma 0.125",0.04444637594127548
+isic,62,ISIC_0014588,2,"Centre, sigma 0.25 (protocol)",0.04444637594127548
+isic,62,ISIC_0014588,2,"Centre, sigma 0.5",0.04444637594127548
+isic,62,ISIC_0014588,2,Horizontal band,0.08535615968404582
+isic,62,ISIC_0014588,2,Vertical band,0.006939580159010983
+isic,62,ISIC_0014588,2,"Training prior, pooled",0.03268428910704201
+isic,62,ISIC_0014588,2,"Training prior, class",0.047049954370511446
+isic,62,ISIC_0014588,2,"Random rectangle, area matched",0.0
+isic,62,ISIC_0014588,2,Image intensity,0.0
+isic,62,ISIC_0014588,2,Inverted intensity,0.0
+isic,62,ISIC_0014588,2,Sobel edge,0.0
+isic,63,ISIC_0016023,0,"Centre, sigma 0.125",0.49172084919116776
+isic,63,ISIC_0016023,0,"Centre, sigma 0.25 (protocol)",0.49172084919116776
+isic,63,ISIC_0016023,0,"Centre, sigma 0.5",0.49172084919116776
+isic,63,ISIC_0016023,0,Horizontal band,0.18150552591311175
+isic,63,ISIC_0016023,0,Vertical band,0.27721546961325966
+isic,63,ISIC_0016023,0,"Training prior, pooled",0.48126746295284706
+isic,63,ISIC_0016023,0,"Training prior, class",0.4761051364904983
+isic,63,ISIC_0016023,0,"Random rectangle, area matched",0.03293919606762122
+isic,63,ISIC_0016023,0,Image intensity,0.0
+isic,63,ISIC_0016023,0,Inverted intensity,0.029147318639257652
+isic,63,ISIC_0016023,0,Sobel edge,1.1239547221084393e-05
+isic,64,ISIC_0013908,1,"Centre, sigma 0.125",0.5806289344845771
+isic,64,ISIC_0013908,1,"Centre, sigma 0.25 (protocol)",0.5806289344845771
+isic,64,ISIC_0013908,1,"Centre, sigma 0.5",0.5806289344845771
+isic,64,ISIC_0013908,1,Horizontal band,0.1938487430529952
+isic,64,ISIC_0013908,1,Vertical band,0.2813262800810212
+isic,64,ISIC_0013908,1,"Training prior, pooled",0.5737866118514771
+isic,64,ISIC_0013908,1,"Training prior, class",0.5832114341890987
+isic,64,ISIC_0013908,1,"Random rectangle, area matched",0.05388367047673626
+isic,64,ISIC_0013908,1,Image intensity,1.354958019353616e-05
+isic,64,ISIC_0013908,1,Inverted intensity,0.1677237009701641
+isic,64,ISIC_0013908,1,Sobel edge,0.03683120193948337
+isic,65,ISIC_0012548,2,"Centre, sigma 0.125",0.6503388087368697
+isic,65,ISIC_0012548,2,"Centre, sigma 0.25 (protocol)",0.6503388087368697
+isic,65,ISIC_0012548,2,"Centre, sigma 0.5",0.6503388087368697
+isic,65,ISIC_0012548,2,Horizontal band,0.17688252709279353
+isic,65,ISIC_0012548,2,Vertical band,0.4270462251756572
+isic,65,ISIC_0012548,2,"Training prior, pooled",0.7909341539055406
+isic,65,ISIC_0012548,2,"Training prior, class",0.7957059582219156
+isic,65,ISIC_0012548,2,"Random rectangle, area matched",0.11514827078996599
+isic,65,ISIC_0012548,2,Image intensity,0.000805342347507908
+isic,65,ISIC_0012548,2,Inverted intensity,0.15675322277643355
+isic,65,ISIC_0012548,2,Sobel edge,0.021600081506774598
+isic,66,ISIC_0015937,0,"Centre, sigma 0.125",0.26450448883768446
+isic,66,ISIC_0015937,0,"Centre, sigma 0.25 (protocol)",0.26450448883768446
+isic,66,ISIC_0015937,0,"Centre, sigma 0.5",0.26450448883768446
+isic,66,ISIC_0015937,0,Horizontal band,0.10564022487267864
+isic,66,ISIC_0015937,0,Vertical band,0.2576832321804428
+isic,66,ISIC_0015937,0,"Training prior, pooled",0.27852218093872816
+isic,66,ISIC_0015937,0,"Training prior, class",0.2686568790940501
+isic,66,ISIC_0015937,0,"Random rectangle, area matched",0.000492148690423094
+isic,66,ISIC_0015937,0,Image intensity,0.0
+isic,66,ISIC_0015937,0,Inverted intensity,0.6567347156334951
+isic,66,ISIC_0015937,0,Sobel edge,2.109656573225758e-05
+isic,67,ISIC_0012369,1,"Centre, sigma 0.125",0.3137782189830764
+isic,67,ISIC_0012369,1,"Centre, sigma 0.25 (protocol)",0.3137782189830764
+isic,67,ISIC_0012369,1,"Centre, sigma 0.5",0.3137782189830764
+isic,67,ISIC_0012369,1,Horizontal band,0.1177384954899726
+isic,67,ISIC_0012369,1,Vertical band,0.25827003430381174
+isic,67,ISIC_0012369,1,"Training prior, pooled",0.35191389544662594
+isic,67,ISIC_0012369,1,"Training prior, class",0.3661769512315892
+isic,67,ISIC_0012369,1,"Random rectangle, area matched",0.15331819778629519
+isic,67,ISIC_0012369,1,Image intensity,7.516994412070959e-05
+isic,67,ISIC_0012369,1,Inverted intensity,0.16684956662584208
+isic,67,ISIC_0012369,1,Sobel edge,0.007308450536634767
+isic,68,ISIC_0014409,2,"Centre, sigma 0.125",0.3323446835404376
+isic,68,ISIC_0014409,2,"Centre, sigma 0.25 (protocol)",0.3323446835404376
+isic,68,ISIC_0014409,2,"Centre, sigma 0.5",0.3323446835404376
+isic,68,ISIC_0014409,2,Horizontal band,0.1663589435047015
+isic,68,ISIC_0014409,2,Vertical band,0.1901532991229214
+isic,68,ISIC_0014409,2,"Training prior, pooled",0.33037371619684036
+isic,68,ISIC_0014409,2,"Training prior, class",0.30924216121905035
+isic,68,ISIC_0014409,2,"Random rectangle, area matched",0.0
+isic,68,ISIC_0014409,2,Image intensity,0.0
+isic,68,ISIC_0014409,2,Inverted intensity,0.3443489561518959
+isic,68,ISIC_0014409,2,Sobel edge,0.03875401015967154
+isic,69,ISIC_0014948,0,"Centre, sigma 0.125",0.7237346790229534
+isic,69,ISIC_0014948,0,"Centre, sigma 0.25 (protocol)",0.7237346790229534
+isic,69,ISIC_0014948,0,"Centre, sigma 0.5",0.7237346790229534
+isic,69,ISIC_0014948,0,Horizontal band,0.5982842031778082
+isic,69,ISIC_0014948,0,Vertical band,0.6583495441636117
+isic,69,ISIC_0014948,0,"Training prior, pooled",0.7261473111476875
+isic,69,ISIC_0014948,0,"Training prior, class",0.7276585932845634
+isic,69,ISIC_0014948,0,"Random rectangle, area matched",0.4493974172231191
+isic,69,ISIC_0014948,0,Image intensity,0.2938843581283526
+isic,69,ISIC_0014948,0,Inverted intensity,0.8171556719575046
+isic,69,ISIC_0014948,0,Sobel edge,0.4518114211946426
+isic,70,ISIC_0013411,1,"Centre, sigma 0.125",0.3541889166020039
+isic,70,ISIC_0013411,1,"Centre, sigma 0.25 (protocol)",0.3541889166020039
+isic,70,ISIC_0013411,1,"Centre, sigma 0.5",0.3541889166020039
+isic,70,ISIC_0013411,1,Horizontal band,0.2540883814672131
+isic,70,ISIC_0013411,1,Vertical band,0.34624590158891333
+isic,70,ISIC_0013411,1,"Training prior, pooled",0.38386203850092865
+isic,70,ISIC_0013411,1,"Training prior, class",0.3633583888454677
+isic,70,ISIC_0013411,1,"Random rectangle, area matched",0.14015852058504558
+isic,70,ISIC_0013411,1,Image intensity,0.022515234132707944
+isic,70,ISIC_0013411,1,Inverted intensity,0.1315508025901972
+isic,70,ISIC_0013411,1,Sobel edge,0.05216768994183289
+isic,71,ISIC_0012248,2,"Centre, sigma 0.125",0.45930160184194835
+isic,71,ISIC_0012248,2,"Centre, sigma 0.25 (protocol)",0.45930160184194835
+isic,71,ISIC_0012248,2,"Centre, sigma 0.5",0.45930160184194835
+isic,71,ISIC_0012248,2,Horizontal band,0.149601484694259
+isic,71,ISIC_0012248,2,Vertical band,0.7305674612703685
+isic,71,ISIC_0012248,2,"Training prior, pooled",0.5456657925723096
+isic,71,ISIC_0012248,2,"Training prior, class",0.6170978472836598
+isic,71,ISIC_0012248,2,"Random rectangle, area matched",0.10332757394498797
+isic,71,ISIC_0012248,2,Image intensity,0.02447882038049969
+isic,71,ISIC_0012248,2,Inverted intensity,0.17968245708952832
+isic,71,ISIC_0012248,2,Sobel edge,0.03554266080334537
+isic,72,ISIC_0015363,0,"Centre, sigma 0.125",0.6539049438694722
+isic,72,ISIC_0015363,0,"Centre, sigma 0.25 (protocol)",0.6539049438694722
+isic,72,ISIC_0015363,0,"Centre, sigma 0.5",0.6539049438694722
+isic,72,ISIC_0015363,0,Horizontal band,0.3402492583614045
+isic,72,ISIC_0015363,0,Vertical band,0.7511945745510611
+isic,72,ISIC_0015363,0,"Training prior, pooled",0.7221812794085988
+isic,72,ISIC_0015363,0,"Training prior, class",0.7127612375824187
+isic,72,ISIC_0015363,0,"Random rectangle, area matched",0.2738067446167611
+isic,72,ISIC_0015363,0,Image intensity,0.30427841232752545
+isic,72,ISIC_0015363,0,Inverted intensity,0.14827765414831479
+isic,72,ISIC_0015363,0,Sobel edge,0.18044404792002203
+isic,73,ISIC_0014027,1,"Centre, sigma 0.125",0.2876405291895616
+isic,73,ISIC_0014027,1,"Centre, sigma 0.25 (protocol)",0.2876405291895616
+isic,73,ISIC_0014027,1,"Centre, sigma 0.5",0.2876405291895616
+isic,73,ISIC_0014027,1,Horizontal band,0.11450353455177
+isic,73,ISIC_0014027,1,Vertical band,0.1555465239675766
+isic,73,ISIC_0014027,1,"Training prior, pooled",0.30357418932621744
+isic,73,ISIC_0014027,1,"Training prior, class",0.2749527349679858
+isic,73,ISIC_0014027,1,"Random rectangle, area matched",0.05329750731658089
+isic,73,ISIC_0014027,1,Image intensity,0.015012912579042931
+isic,73,ISIC_0014027,1,Inverted intensity,0.007358485209788225
+isic,73,ISIC_0014027,1,Sobel edge,0.0007848928965330631
+isic,74,ISIC_0014386,2,"Centre, sigma 0.125",0.4492825320427937
+isic,74,ISIC_0014386,2,"Centre, sigma 0.25 (protocol)",0.4491033004791175
+isic,74,ISIC_0014386,2,"Centre, sigma 0.5",0.4491033004791175
+isic,74,ISIC_0014386,2,Horizontal band,0.14168499224519782
+isic,74,ISIC_0014386,2,Vertical band,0.4645328056791733
+isic,74,ISIC_0014386,2,"Training prior, pooled",0.5132631811723697
+isic,74,ISIC_0014386,2,"Training prior, class",0.55481263155024
+isic,74,ISIC_0014386,2,"Random rectangle, area matched",0.04222239685862608
+isic,74,ISIC_0014386,2,Image intensity,0.004485468939173994
+isic,74,ISIC_0014386,2,Inverted intensity,0.3282324223485692
+isic,74,ISIC_0014386,2,Sobel edge,0.05855946940559503
+isic,75,ISIC_0013045,0,"Centre, sigma 0.125",0.3729047533126065
+isic,75,ISIC_0013045,0,"Centre, sigma 0.25 (protocol)",0.3729047533126065
+isic,75,ISIC_0013045,0,"Centre, sigma 0.5",0.3729047533126065
+isic,75,ISIC_0013045,0,Horizontal band,0.0929333363234063
+isic,75,ISIC_0013045,0,Vertical band,0.45135571094896143
+isic,75,ISIC_0013045,0,"Training prior, pooled",0.47912812720225506
+isic,75,ISIC_0013045,0,"Training prior, class",0.47770931142410017
+isic,75,ISIC_0013045,0,"Random rectangle, area matched",0.00012303149606299212
+isic,75,ISIC_0013045,0,Image intensity,0.0
+isic,75,ISIC_0013045,0,Inverted intensity,0.12416962298274903
+isic,75,ISIC_0013045,0,Sobel edge,0.011188091154765616
+isic,76,ISIC_0015193,1,"Centre, sigma 0.125",0.7858520590663522
+isic,76,ISIC_0015193,1,"Centre, sigma 0.25 (protocol)",0.7858520590663522
+isic,76,ISIC_0015193,1,"Centre, sigma 0.5",0.7858520590663522
+isic,76,ISIC_0015193,1,Horizontal band,0.3473766076655205
+isic,76,ISIC_0015193,1,Vertical band,0.4084365524873989
+isic,76,ISIC_0015193,1,"Training prior, pooled",0.7814139925727643
+isic,76,ISIC_0015193,1,"Training prior, class",0.7862389805931982
+isic,76,ISIC_0015193,1,"Random rectangle, area matched",0.24411603607783486
+isic,76,ISIC_0015193,1,Image intensity,0.0
+isic,76,ISIC_0015193,1,Inverted intensity,0.8612894149747665
+isic,76,ISIC_0015193,1,Sobel edge,0.05322535855850697
+isic,77,ISIC_0013281,2,"Centre, sigma 0.125",0.31814923228537245
+isic,77,ISIC_0013281,2,"Centre, sigma 0.25 (protocol)",0.3182601225861205
+isic,77,ISIC_0013281,2,"Centre, sigma 0.5",0.3182601225861205
+isic,77,ISIC_0013281,2,Horizontal band,0.182508792433377
+isic,77,ISIC_0013281,2,Vertical band,0.25802214113412053
+isic,77,ISIC_0013281,2,"Training prior, pooled",0.3230546110604034
+isic,77,ISIC_0013281,2,"Training prior, class",0.3103462734587846
+isic,77,ISIC_0013281,2,"Random rectangle, area matched",0.03818283642258332
+isic,77,ISIC_0013281,2,Image intensity,0.027368027904927327
+isic,77,ISIC_0013281,2,Inverted intensity,0.17371728443482543
+isic,77,ISIC_0013281,2,Sobel edge,0.07325438460760088
+isic,78,ISIC_0012803,0,"Centre, sigma 0.125",0.6264015610069683
+isic,78,ISIC_0012803,0,"Centre, sigma 0.25 (protocol)",0.6264015610069683
+isic,78,ISIC_0012803,0,"Centre, sigma 0.5",0.6264015610069683
+isic,78,ISIC_0012803,0,Horizontal band,0.17544471799148537
+isic,78,ISIC_0012803,0,Vertical band,0.253726681645124
+isic,78,ISIC_0012803,0,"Training prior, pooled",0.640618255493675
+isic,78,ISIC_0012803,0,"Training prior, class",0.6354187125773705
+isic,78,ISIC_0012803,0,"Random rectangle, area matched",0.012643342626291387
+isic,78,ISIC_0012803,0,Image intensity,0.0
+isic,78,ISIC_0012803,0,Inverted intensity,0.14384490388186857
+isic,78,ISIC_0012803,0,Sobel edge,0.0011584602714030427
+isic,79,ISIC_0013455,1,"Centre, sigma 0.125",0.5395353358325314
+isic,79,ISIC_0013455,1,"Centre, sigma 0.25 (protocol)",0.5395353358325314
+isic,79,ISIC_0013455,1,"Centre, sigma 0.5",0.5395353358325314
+isic,79,ISIC_0013455,1,Horizontal band,0.15406080314668577
+isic,79,ISIC_0013455,1,Vertical band,0.42116836243184885
+isic,79,ISIC_0013455,1,"Training prior, pooled",0.6440478703142677
+isic,79,ISIC_0013455,1,"Training prior, class",0.6374027278052047
+isic,79,ISIC_0013455,1,"Random rectangle, area matched",0.21463688825949534
+isic,79,ISIC_0013455,1,Image intensity,3.8445020576821445e-05
+isic,79,ISIC_0013455,1,Inverted intensity,0.4410905245831619
+isic,79,ISIC_0013455,1,Sobel edge,0.1569631677956674
+isic,80,ISIC_0012323,2,"Centre, sigma 0.125",0.669305325607064
+isic,80,ISIC_0012323,2,"Centre, sigma 0.25 (protocol)",0.669305325607064
+isic,80,ISIC_0012323,2,"Centre, sigma 0.5",0.669305325607064
+isic,80,ISIC_0012323,2,Horizontal band,0.35987234019978237
+isic,80,ISIC_0012323,2,Vertical band,0.5106790861494053
+isic,80,ISIC_0012323,2,"Training prior, pooled",0.6862207980102516
+isic,80,ISIC_0012323,2,"Training prior, class",0.6880588082392911
+isic,80,ISIC_0012323,2,"Random rectangle, area matched",0.22539880891335332
+isic,80,ISIC_0012323,2,Image intensity,0.06147816890181422
+isic,80,ISIC_0012323,2,Inverted intensity,0.34086037659073104
+isic,80,ISIC_0012323,2,Sobel edge,0.16742526890559614
+isic,81,ISIC_0014992,0,"Centre, sigma 0.125",0.5884913784166426
+isic,81,ISIC_0014992,0,"Centre, sigma 0.25 (protocol)",0.5884913784166426
+isic,81,ISIC_0014992,0,"Centre, sigma 0.5",0.5884913784166426
+isic,81,ISIC_0014992,0,Horizontal band,0.21278014333840556
+isic,81,ISIC_0014992,0,Vertical band,0.3411511412001737
+isic,81,ISIC_0014992,0,"Training prior, pooled",0.5980856534679783
+isic,81,ISIC_0014992,0,"Training prior, class",0.5820203963892836
+isic,81,ISIC_0014992,0,"Random rectangle, area matched",0.10100530238157321
+isic,81,ISIC_0014992,0,Image intensity,0.0
+isic,81,ISIC_0014992,0,Inverted intensity,0.9455407978593601
+isic,81,ISIC_0014992,0,Sobel edge,0.16878030973329575
+isic,82,ISIC_0014434,1,"Centre, sigma 0.125",0.14466118599656996
+isic,82,ISIC_0014434,1,"Centre, sigma 0.25 (protocol)",0.14466118599656996
+isic,82,ISIC_0014434,1,"Centre, sigma 0.5",0.14466118599656996
+isic,82,ISIC_0014434,1,Horizontal band,0.05301226503552391
+isic,82,ISIC_0014434,1,Vertical band,0.2319502630337652
+isic,82,ISIC_0014434,1,"Training prior, pooled",0.16416081975378924
+isic,82,ISIC_0014434,1,"Training prior, class",0.1943106774017515
+isic,82,ISIC_0014434,1,"Random rectangle, area matched",0.0376549859276581
+isic,82,ISIC_0014434,1,Image intensity,0.0
+isic,82,ISIC_0014434,1,Inverted intensity,0.02406385962818179
+isic,82,ISIC_0014434,1,Sobel edge,1.0699391397218544e-07
+isic,83,ISIC_0014575,2,"Centre, sigma 0.125",0.3192153177592543
+isic,83,ISIC_0014575,2,"Centre, sigma 0.25 (protocol)",0.3192153177592543
+isic,83,ISIC_0014575,2,"Centre, sigma 0.5",0.3192153177592543
+isic,83,ISIC_0014575,2,Horizontal band,0.10423520972018076
+isic,83,ISIC_0014575,2,Vertical band,0.37495136705435933
+isic,83,ISIC_0014575,2,"Training prior, pooled",0.3921003693225975
+isic,83,ISIC_0014575,2,"Training prior, class",0.37028728572631625
+isic,83,ISIC_0014575,2,"Random rectangle, area matched",0.003679466185695865
+isic,83,ISIC_0014575,2,Image intensity,0.0
+isic,83,ISIC_0014575,2,Inverted intensity,0.0
+isic,83,ISIC_0014575,2,Sobel edge,0.0
+isic,84,ISIC_0014949,0,"Centre, sigma 0.125",0.6477174500020667
+isic,84,ISIC_0014949,0,"Centre, sigma 0.25 (protocol)",0.6477174500020667
+isic,84,ISIC_0014949,0,"Centre, sigma 0.5",0.6477174500020667
+isic,84,ISIC_0014949,0,Horizontal band,0.22822463025688902
+isic,84,ISIC_0014949,0,Vertical band,0.4387950564777094
+isic,84,ISIC_0014949,0,"Training prior, pooled",0.7377606687107032
+isic,84,ISIC_0014949,0,"Training prior, class",0.734012436430487
+isic,84,ISIC_0014949,0,"Random rectangle, area matched",0.11300366780038637
+isic,84,ISIC_0014949,0,Image intensity,0.0
+isic,84,ISIC_0014949,0,Inverted intensity,0.9326964363989138
+isic,84,ISIC_0014949,0,Sobel edge,0.29276420091968125
+isic,85,ISIC_0013948,1,"Centre, sigma 0.125",0.20182315062838968
+isic,85,ISIC_0013948,1,"Centre, sigma 0.25 (protocol)",0.20182315062838968
+isic,85,ISIC_0013948,1,"Centre, sigma 0.5",0.20182315062838968
+isic,85,ISIC_0013948,1,Horizontal band,0.1605632613716252
+isic,85,ISIC_0013948,1,Vertical band,0.1003457828831484
+isic,85,ISIC_0013948,1,"Training prior, pooled",0.17872603586889302
+isic,85,ISIC_0013948,1,"Training prior, class",0.19106230539972824
+isic,85,ISIC_0013948,1,"Random rectangle, area matched",0.016462552695332623
+isic,85,ISIC_0013948,1,Image intensity,0.0005172138420770415
+isic,85,ISIC_0013948,1,Inverted intensity,0.25775470613704615
+isic,85,ISIC_0013948,1,Sobel edge,0.1738786161349685
+isic,86,ISIC_0012852,2,"Centre, sigma 0.125",0.355081649452042
+isic,86,ISIC_0012852,2,"Centre, sigma 0.25 (protocol)",0.355081649452042
+isic,86,ISIC_0012852,2,"Centre, sigma 0.5",0.355081649452042
+isic,86,ISIC_0012852,2,Horizontal band,0.11926266250246069
+isic,86,ISIC_0012852,2,Vertical band,0.3453253581269083
+isic,86,ISIC_0012852,2,"Training prior, pooled",0.39905195656600434
+isic,86,ISIC_0012852,2,"Training prior, class",0.41339364504769244
+isic,86,ISIC_0012852,2,"Random rectangle, area matched",0.03760215178203354
+isic,86,ISIC_0012852,2,Image intensity,0.0
+isic,86,ISIC_0012852,2,Inverted intensity,0.06056458917132834
+isic,86,ISIC_0012852,2,Sobel edge,2.3521024444107048e-05
+isic,87,ISIC_0015311,0,"Centre, sigma 0.125",0.5640764926011456
+isic,87,ISIC_0015311,0,"Centre, sigma 0.25 (protocol)",0.5640764926011456
+isic,87,ISIC_0015311,0,"Centre, sigma 0.5",0.5640764926011456
+isic,87,ISIC_0015311,0,Horizontal band,0.23949340437300515
+isic,87,ISIC_0015311,0,Vertical band,0.6446655654589899
+isic,87,ISIC_0015311,0,"Training prior, pooled",0.6427955646013882
+isic,87,ISIC_0015311,0,"Training prior, class",0.6302521585214719
+isic,87,ISIC_0015311,0,"Random rectangle, area matched",0.255233503384683
+isic,87,ISIC_0015311,0,Image intensity,0.00012272191333794077
+isic,87,ISIC_0015311,0,Inverted intensity,0.8714404366160869
+isic,87,ISIC_0015311,0,Sobel edge,0.4023074313477231
+isic,88,ISIC_0014912,1,"Centre, sigma 0.125",0.43473491931871716
+isic,88,ISIC_0014912,1,"Centre, sigma 0.25 (protocol)",0.43473491931871716
+isic,88,ISIC_0014912,1,"Centre, sigma 0.5",0.43473491931871716
+isic,88,ISIC_0014912,1,Horizontal band,0.46579616782196576
+isic,88,ISIC_0014912,1,Vertical band,0.13780641886763514
+isic,88,ISIC_0014912,1,"Training prior, pooled",0.3772962529593506
+isic,88,ISIC_0014912,1,"Training prior, class",0.36439535730373473
+isic,88,ISIC_0014912,1,"Random rectangle, area matched",0.25028933555481864
+isic,88,ISIC_0014912,1,Image intensity,3.8998732992402757e-07
+isic,88,ISIC_0014912,1,Inverted intensity,0.8624604353646542
+isic,88,ISIC_0014912,1,Sobel edge,0.3427251319367085
+isic,89,ISIC_0012414,2,"Centre, sigma 0.125",0.5317279913521343
+isic,89,ISIC_0012414,2,"Centre, sigma 0.25 (protocol)",0.5317279913521343
+isic,89,ISIC_0012414,2,"Centre, sigma 0.5",0.5317279913521343
+isic,89,ISIC_0012414,2,Horizontal band,0.22487237449307299
+isic,89,ISIC_0012414,2,Vertical band,0.4666166984450446
+isic,89,ISIC_0012414,2,"Training prior, pooled",0.5385918685366199
+isic,89,ISIC_0012414,2,"Training prior, class",0.5479527236237743
+isic,89,ISIC_0012414,2,"Random rectangle, area matched",0.17581093154389624
+isic,89,ISIC_0012414,2,Image intensity,0.03852978046044847
+isic,89,ISIC_0012414,2,Inverted intensity,0.18639799465971144
+isic,89,ISIC_0012414,2,Sobel edge,0.06740573909894677
+isic,90,ISIC_0015938,0,"Centre, sigma 0.125",0.3651969636840079
+isic,90,ISIC_0015938,0,"Centre, sigma 0.25 (protocol)",0.3651969636840079
+isic,90,ISIC_0015938,0,"Centre, sigma 0.5",0.3651969636840079
+isic,90,ISIC_0015938,0,Horizontal band,0.09692317384625078
+isic,90,ISIC_0015938,0,Vertical band,0.4585220541577971
+isic,90,ISIC_0015938,0,"Training prior, pooled",0.47433061736330356
+isic,90,ISIC_0015938,0,"Training prior, class",0.4775416173570019
+isic,90,ISIC_0015938,0,"Random rectangle, area matched",0.0012464525959120345
+isic,90,ISIC_0015938,0,Image intensity,0.0
+isic,90,ISIC_0015938,0,Inverted intensity,0.15322906213594473
+isic,90,ISIC_0015938,0,Sobel edge,0.021352783286584864
+isic,91,ISIC_0013766,1,"Centre, sigma 0.125",0.3521117816570173
+isic,91,ISIC_0013766,1,"Centre, sigma 0.25 (protocol)",0.3521117816570173
+isic,91,ISIC_0013766,1,"Centre, sigma 0.5",0.3521117816570173
+isic,91,ISIC_0013766,1,Horizontal band,0.10009561018837328
+isic,91,ISIC_0013766,1,Vertical band,0.3911689015305431
+isic,91,ISIC_0013766,1,"Training prior, pooled",0.4282095906304529
+isic,91,ISIC_0013766,1,"Training prior, class",0.4705598140177579
+isic,91,ISIC_0013766,1,"Random rectangle, area matched",0.0060540979180553674
+isic,91,ISIC_0013766,1,Image intensity,0.0
+isic,91,ISIC_0013766,1,Inverted intensity,0.4008034794938304
+isic,91,ISIC_0013766,1,Sobel edge,0.0023911843012772663
+isic,92,ISIC_0014474,2,"Centre, sigma 0.125",0.4685202506731007
+isic,92,ISIC_0014474,2,"Centre, sigma 0.25 (protocol)",0.4685202506731007
+isic,92,ISIC_0014474,2,"Centre, sigma 0.5",0.4685202506731007
+isic,92,ISIC_0014474,2,Horizontal band,0.1870485476303404
+isic,92,ISIC_0014474,2,Vertical band,0.2733848317969249
+isic,92,ISIC_0014474,2,"Training prior, pooled",0.44279674311653394
+isic,92,ISIC_0014474,2,"Training prior, class",0.4711537190564197
+isic,92,ISIC_0014474,2,"Random rectangle, area matched",0.04902139762000749
+isic,92,ISIC_0014474,2,Image intensity,1.6904179078281896e-06
+isic,92,ISIC_0014474,2,Inverted intensity,0.16468903333652862
+isic,92,ISIC_0014474,2,Sobel edge,0.01231601808971043
+isic,93,ISIC_0013216,0,"Centre, sigma 0.125",0.2831659206161198
+isic,93,ISIC_0013216,0,"Centre, sigma 0.25 (protocol)",0.2831659206161198
+isic,93,ISIC_0013216,0,"Centre, sigma 0.5",0.2831659206161198
+isic,93,ISIC_0013216,0,Horizontal band,0.10748748381647748
+isic,93,ISIC_0013216,0,Vertical band,0.30987977398212746
+isic,93,ISIC_0013216,0,"Training prior, pooled",0.3114581803824832
+isic,93,ISIC_0013216,0,"Training prior, class",0.2997583649143264
+isic,93,ISIC_0013216,0,"Random rectangle, area matched",0.04403512889783441
+isic,93,ISIC_0013216,0,Image intensity,0.0
+isic,93,ISIC_0013216,0,Inverted intensity,0.053503992889531275
+isic,93,ISIC_0013216,0,Sobel edge,0.0
+isic,94,ISIC_0014103,1,"Centre, sigma 0.125",0.4400466912841106
+isic,94,ISIC_0014103,1,"Centre, sigma 0.25 (protocol)",0.4400466912841106
+isic,94,ISIC_0014103,1,"Centre, sigma 0.5",0.4400466912841106
+isic,94,ISIC_0014103,1,Horizontal band,0.10705146831661526
+isic,94,ISIC_0014103,1,Vertical band,0.45442315936298316
+isic,94,ISIC_0014103,1,"Training prior, pooled",0.542998648514471
+isic,94,ISIC_0014103,1,"Training prior, class",0.542998648514471
+isic,94,ISIC_0014103,1,"Random rectangle, area matched",0.06508970084814476
+isic,94,ISIC_0014103,1,Image intensity,5.9705481249370255e-06
+isic,94,ISIC_0014103,1,Inverted intensity,0.18590536499588423
+isic,94,ISIC_0014103,1,Sobel edge,0.029819289177385102
+isic,95,ISIC_0014177,2,"Centre, sigma 0.125",0.026511134676564154
+isic,95,ISIC_0014177,2,"Centre, sigma 0.25 (protocol)",0.026511134676564154
+isic,95,ISIC_0014177,2,"Centre, sigma 0.5",0.026511134676564154
+isic,95,ISIC_0014177,2,Horizontal band,0.002218802536109636
+isic,95,ISIC_0014177,2,Vertical band,0.0997991121746711
+isic,95,ISIC_0014177,2,"Training prior, pooled",0.042675791150996074
+isic,95,ISIC_0014177,2,"Training prior, class",0.044102450158979
+isic,95,ISIC_0014177,2,"Random rectangle, area matched",0.003470561249424239
+isic,95,ISIC_0014177,2,Image intensity,1.5977149126271848e-06
+isic,95,ISIC_0014177,2,Inverted intensity,0.005205415991857683
+isic,95,ISIC_0014177,2,Sobel edge,1.774181157734818e-07
+isic,96,ISIC_0016016,0,"Centre, sigma 0.125",0.08758864435857884
+isic,96,ISIC_0016016,0,"Centre, sigma 0.25 (protocol)",0.08758864435857884
+isic,96,ISIC_0016016,0,"Centre, sigma 0.5",0.08758864435857884
+isic,96,ISIC_0016016,0,Horizontal band,0.10276721115835011
+isic,96,ISIC_0016016,0,Vertical band,0.017608695257618948
+isic,96,ISIC_0016016,0,"Training prior, pooled",0.08508113839410338
+isic,96,ISIC_0016016,0,"Training prior, class",0.09143352387731954
+isic,96,ISIC_0016016,0,"Random rectangle, area matched",0.04062268382233857
+isic,96,ISIC_0016016,0,Image intensity,0.00020450396989341006
+isic,96,ISIC_0016016,0,Inverted intensity,0.008787819798058987
+isic,96,ISIC_0016016,0,Sobel edge,0.0416343620238644
+isic,97,ISIC_0013814,1,"Centre, sigma 0.125",0.7771295321192768
+isic,97,ISIC_0013814,1,"Centre, sigma 0.25 (protocol)",0.7773602253709468
+isic,97,ISIC_0013814,1,"Centre, sigma 0.5",0.7771295321192768
+isic,97,ISIC_0013814,1,Horizontal band,0.5103541491334186
+isic,97,ISIC_0013814,1,Vertical band,0.7097080541816078
+isic,97,ISIC_0013814,1,"Training prior, pooled",0.8286890086942034
+isic,97,ISIC_0013814,1,"Training prior, class",0.8093974258368082
+isic,97,ISIC_0013814,1,"Random rectangle, area matched",0.42387174221809387
+isic,97,ISIC_0013814,1,Image intensity,0.2188723269284455
+isic,97,ISIC_0013814,1,Inverted intensity,0.581356048123224
+isic,97,ISIC_0013814,1,Sobel edge,0.38082636448461504
+isic,98,ISIC_0012705,2,"Centre, sigma 0.125",0.4422680654689617
+isic,98,ISIC_0012705,2,"Centre, sigma 0.25 (protocol)",0.4422680654689617
+isic,98,ISIC_0012705,2,"Centre, sigma 0.5",0.4422680654689617
+isic,98,ISIC_0012705,2,Horizontal band,0.14442623477618177
+isic,98,ISIC_0012705,2,Vertical band,0.3512232387411728
+isic,98,ISIC_0012705,2,"Training prior, pooled",0.5032693993109827
+isic,98,ISIC_0012705,2,"Training prior, class",0.48469906425352416
+isic,98,ISIC_0012705,2,"Random rectangle, area matched",0.00477273372585562
+isic,98,ISIC_0012705,2,Image intensity,0.0
+isic,98,ISIC_0012705,2,Inverted intensity,0.07971760244112466
+isic,98,ISIC_0012705,2,Sobel edge,0.0037057567545372423
+isic,99,ISIC_0014792,0,"Centre, sigma 0.125",0.1585256218160024
+isic,99,ISIC_0014792,0,"Centre, sigma 0.25 (protocol)",0.1585256218160024
+isic,99,ISIC_0014792,0,"Centre, sigma 0.5",0.1585256218160024
+isic,99,ISIC_0014792,0,Horizontal band,0.07582127883996337
+isic,99,ISIC_0014792,0,Vertical band,0.16082459064614177
+isic,99,ISIC_0014792,0,"Training prior, pooled",0.1648997667707512
+isic,99,ISIC_0014792,0,"Training prior, class",0.16607633411565542
+isic,99,ISIC_0014792,0,"Random rectangle, area matched",0.016582931416782718
+isic,99,ISIC_0014792,0,Image intensity,0.0
+isic,99,ISIC_0014792,0,Inverted intensity,0.8631249724681732
+isic,99,ISIC_0014792,0,Sobel edge,0.01766368466187313
+isic,100,ISIC_0014349,1,"Centre, sigma 0.125",0.16767719041399717
+isic,100,ISIC_0014349,1,"Centre, sigma 0.25 (protocol)",0.16767719041399717
+isic,100,ISIC_0014349,1,"Centre, sigma 0.5",0.16767719041399717
+isic,100,ISIC_0014349,1,Horizontal band,0.05734704904829386
+isic,100,ISIC_0014349,1,Vertical band,0.20984013828287376
+isic,100,ISIC_0014349,1,"Training prior, pooled",0.1902773469734124
+isic,100,ISIC_0014349,1,"Training prior, class",0.2040209713285477
+isic,100,ISIC_0014349,1,"Random rectangle, area matched",0.00043577610943567046
+isic,100,ISIC_0014349,1,Image intensity,0.0017220623442736763
+isic,100,ISIC_0014349,1,Inverted intensity,0.13637937485689394
+isic,100,ISIC_0014349,1,Sobel edge,0.06526815811841612
+isic,101,ISIC_0014629,2,"Centre, sigma 0.125",0.2967806031582252
+isic,101,ISIC_0014629,2,"Centre, sigma 0.25 (protocol)",0.2967806031582252
+isic,101,ISIC_0014629,2,"Centre, sigma 0.5",0.2967806031582252
+isic,101,ISIC_0014629,2,Horizontal band,0.12441525042619732
+isic,101,ISIC_0014629,2,Vertical band,0.16656627617030031
+isic,101,ISIC_0014629,2,"Training prior, pooled",0.29589030722604476
+isic,101,ISIC_0014629,2,"Training prior, class",0.3039713646975379
+isic,101,ISIC_0014629,2,"Random rectangle, area matched",0.04053113346826944
+isic,101,ISIC_0014629,2,Image intensity,0.0
+isic,101,ISIC_0014629,2,Inverted intensity,0.10588419613620884
+isic,101,ISIC_0014629,2,Sobel edge,0.01721060088401653
+isic,102,ISIC_0014675,0,"Centre, sigma 0.125",0.674526925025468
+isic,102,ISIC_0014675,0,"Centre, sigma 0.25 (protocol)",0.674526925025468
+isic,102,ISIC_0014675,0,"Centre, sigma 0.5",0.674526925025468
+isic,102,ISIC_0014675,0,Horizontal band,0.1949900100809712
+isic,102,ISIC_0014675,0,Vertical band,0.2606406362358347
+isic,102,ISIC_0014675,0,"Training prior, pooled",0.7090715282735094
+isic,102,ISIC_0014675,0,"Training prior, class",0.7175754443494818
+isic,102,ISIC_0014675,0,"Random rectangle, area matched",0.05618509001908234
+isic,102,ISIC_0014675,0,Image intensity,0.0
+isic,102,ISIC_0014675,0,Inverted intensity,0.9126824419372781
+isic,102,ISIC_0014675,0,Sobel edge,0.1463039413324849
+isic,103,ISIC_0013767,1,"Centre, sigma 0.125",0.6239835719854493
+isic,103,ISIC_0013767,1,"Centre, sigma 0.25 (protocol)",0.6239835719854493
+isic,103,ISIC_0013767,1,"Centre, sigma 0.5",0.6239835719854493
+isic,103,ISIC_0013767,1,Horizontal band,0.26564392562687816
+isic,103,ISIC_0013767,1,Vertical band,0.4904520543802517
+isic,103,ISIC_0013767,1,"Training prior, pooled",0.6739572543865386
+isic,103,ISIC_0013767,1,"Training prior, class",0.6905086593918783
+isic,103,ISIC_0013767,1,"Random rectangle, area matched",0.3794111289398953
+isic,103,ISIC_0013767,1,Image intensity,0.0046498714592724056
+isic,103,ISIC_0013767,1,Inverted intensity,0.5423405834476847
+isic,103,ISIC_0013767,1,Sobel edge,0.21458552948295936
+isic,104,ISIC_0013169,2,"Centre, sigma 0.125",0.6478309178254233
+isic,104,ISIC_0013169,2,"Centre, sigma 0.25 (protocol)",0.6477257281027033
+isic,104,ISIC_0013169,2,"Centre, sigma 0.5",0.6477257281027033
+isic,104,ISIC_0013169,2,Horizontal band,0.37607161607197637
+isic,104,ISIC_0013169,2,Vertical band,0.7425678711471849
+isic,104,ISIC_0013169,2,"Training prior, pooled",0.7094223094188101
+isic,104,ISIC_0013169,2,"Training prior, class",0.7256648594233269
+isic,104,ISIC_0013169,2,"Random rectangle, area matched",0.3040406426922003
+isic,104,ISIC_0013169,2,Image intensity,0.14973582501649602
+isic,104,ISIC_0013169,2,Inverted intensity,0.6068413996552855
+isic,104,ISIC_0013169,2,Sobel edge,0.3073758550217231
+isic,105,ISIC_0015984,0,"Centre, sigma 0.125",0.31942268432796844
+isic,105,ISIC_0015984,0,"Centre, sigma 0.25 (protocol)",0.31942268432796844
+isic,105,ISIC_0015984,0,"Centre, sigma 0.5",0.31942268432796844
+isic,105,ISIC_0015984,0,Horizontal band,0.14652033014427843
+isic,105,ISIC_0015984,0,Vertical band,0.15451684972687182
+isic,105,ISIC_0015984,0,"Training prior, pooled",0.27603052181632515
+isic,105,ISIC_0015984,0,"Training prior, class",0.269226010268705
+isic,105,ISIC_0015984,0,"Random rectangle, area matched",0.0007108201371565126
+isic,105,ISIC_0015984,0,Image intensity,0.0
+isic,105,ISIC_0015984,0,Inverted intensity,0.13280606712810103
+isic,105,ISIC_0015984,0,Sobel edge,0.007079607526767047
+isic,106,ISIC_0013678,1,"Centre, sigma 0.125",0.5759324026743989
+isic,106,ISIC_0013678,1,"Centre, sigma 0.25 (protocol)",0.5759324026743989
+isic,106,ISIC_0013678,1,"Centre, sigma 0.5",0.5759324026743989
+isic,106,ISIC_0013678,1,Horizontal band,0.1663529864312133
+isic,106,ISIC_0013678,1,Vertical band,0.321383947972931
+isic,106,ISIC_0013678,1,"Training prior, pooled",0.6296510415249703
+isic,106,ISIC_0013678,1,"Training prior, class",0.6247555927339282
+isic,106,ISIC_0013678,1,"Random rectangle, area matched",0.00949994190118176
+isic,106,ISIC_0013678,1,Image intensity,0.0
+isic,106,ISIC_0013678,1,Inverted intensity,0.46497978567936554
+isic,106,ISIC_0013678,1,Sobel edge,0.03528339712046656
+isic,107,ISIC_0014652,2,"Centre, sigma 0.125",0.614509378255898
+isic,107,ISIC_0014652,2,"Centre, sigma 0.25 (protocol)",0.614509378255898
+isic,107,ISIC_0014652,2,"Centre, sigma 0.5",0.614509378255898
+isic,107,ISIC_0014652,2,Horizontal band,0.40844102418691913
+isic,107,ISIC_0014652,2,Vertical band,0.5591130041026665
+isic,107,ISIC_0014652,2,"Training prior, pooled",0.6333147032784558
+isic,107,ISIC_0014652,2,"Training prior, class",0.5915282634763981
+isic,107,ISIC_0014652,2,"Random rectangle, area matched",0.2546627074734545
+isic,107,ISIC_0014652,2,Image intensity,0.07401434298004779
+isic,107,ISIC_0014652,2,Inverted intensity,0.6822540911244832
+isic,107,ISIC_0014652,2,Sobel edge,0.3601420186053748
+isic,108,ISIC_0015981,0,"Centre, sigma 0.125",0.45399294687200037
+isic,108,ISIC_0015981,0,"Centre, sigma 0.25 (protocol)",0.45399294687200037
+isic,108,ISIC_0015981,0,"Centre, sigma 0.5",0.45399294687200037
+isic,108,ISIC_0015981,0,Horizontal band,0.1184710469553675
+isic,108,ISIC_0015981,0,Vertical band,0.37553021208483395
+isic,108,ISIC_0015981,0,"Training prior, pooled",0.5725108225108225
+isic,108,ISIC_0015981,0,"Training prior, class",0.5789327308347362
+isic,108,ISIC_0015981,0,"Random rectangle, area matched",0.00016087516087516087
+isic,108,ISIC_0015981,0,Image intensity,0.0
+isic,108,ISIC_0015981,0,Inverted intensity,0.6587995872506306
+isic,108,ISIC_0015981,0,Sobel edge,0.012392905644318445
+isic,109,ISIC_0013577,1,"Centre, sigma 0.125",0.395574100997605
+isic,109,ISIC_0013577,1,"Centre, sigma 0.25 (protocol)",0.395574100997605
+isic,109,ISIC_0013577,1,"Centre, sigma 0.5",0.395574100997605
+isic,109,ISIC_0013577,1,Horizontal band,0.11295989552523365
+isic,109,ISIC_0013577,1,Vertical band,0.3269438568818082
+isic,109,ISIC_0013577,1,"Training prior, pooled",0.4093082224162436
+isic,109,ISIC_0013577,1,"Training prior, class",0.4406792312763679
+isic,109,ISIC_0013577,1,"Random rectangle, area matched",0.06881583785007965
+isic,109,ISIC_0013577,1,Image intensity,0.0
+isic,109,ISIC_0013577,1,Inverted intensity,0.18765537877967312
+isic,109,ISIC_0013577,1,Sobel edge,0.01207374708382022
+isic,110,ISIC_0012375,2,"Centre, sigma 0.125",0.7231391443981091
+isic,110,ISIC_0012375,2,"Centre, sigma 0.25 (protocol)",0.7231391443981091
+isic,110,ISIC_0012375,2,"Centre, sigma 0.5",0.7231391443981091
+isic,110,ISIC_0012375,2,Horizontal band,0.4141951893679807
+isic,110,ISIC_0012375,2,Vertical band,0.7479565966229748
+isic,110,ISIC_0012375,2,"Training prior, pooled",0.7671864612227292
+isic,110,ISIC_0012375,2,"Training prior, class",0.8154052960679112
+isic,110,ISIC_0012375,2,"Random rectangle, area matched",0.31889373081874517
+isic,110,ISIC_0012375,2,Image intensity,0.2796083385272905
+isic,110,ISIC_0012375,2,Inverted intensity,0.26013796836762976
+isic,110,ISIC_0012375,2,Sobel edge,0.26811793171768655
+isic,111,ISIC_0014822,0,"Centre, sigma 0.125",0.5307531466724963
+isic,111,ISIC_0014822,0,"Centre, sigma 0.25 (protocol)",0.5309320107488635
+isic,111,ISIC_0014822,0,"Centre, sigma 0.5",0.5309320107488635
+isic,111,ISIC_0014822,0,Horizontal band,0.1778603524524277
+isic,111,ISIC_0014822,0,Vertical band,0.46932899640462566
+isic,111,ISIC_0014822,0,"Training prior, pooled",0.6127670501553688
+isic,111,ISIC_0014822,0,"Training prior, class",0.6119659678742553
+isic,111,ISIC_0014822,0,"Random rectangle, area matched",0.06503475441928162
+isic,111,ISIC_0014822,0,Image intensity,0.004455268184168418
+isic,111,ISIC_0014822,0,Inverted intensity,0.343284145407466
+isic,111,ISIC_0014822,0,Sobel edge,0.14228408155112762
+isic,112,ISIC_0014454,1,"Centre, sigma 0.125",0.6229093658171493
+isic,112,ISIC_0014454,1,"Centre, sigma 0.25 (protocol)",0.6229093658171493
+isic,112,ISIC_0014454,1,"Centre, sigma 0.5",0.6229093658171493
+isic,112,ISIC_0014454,1,Horizontal band,0.24531465121275506
+isic,112,ISIC_0014454,1,Vertical band,0.6254638526142583
+isic,112,ISIC_0014454,1,"Training prior, pooled",0.7116497992528631
+isic,112,ISIC_0014454,1,"Training prior, class",0.7307559407079062
+isic,112,ISIC_0014454,1,"Random rectangle, area matched",0.35194536130050047
+isic,112,ISIC_0014454,1,Image intensity,0.0326464727879144
+isic,112,ISIC_0014454,1,Inverted intensity,0.2519149835905186
+isic,112,ISIC_0014454,1,Sobel edge,0.09273252923624833
+isic,113,ISIC_0012314,2,"Centre, sigma 0.125",0.6049247299475894
+isic,113,ISIC_0012314,2,"Centre, sigma 0.25 (protocol)",0.6049247299475894
+isic,113,ISIC_0012314,2,"Centre, sigma 0.5",0.6049247299475894
+isic,113,ISIC_0012314,2,Horizontal band,0.18272265473184218
+isic,113,ISIC_0012314,2,Vertical band,0.4537003443447933
+isic,113,ISIC_0012314,2,"Training prior, pooled",0.6700247474317614
+isic,113,ISIC_0012314,2,"Training prior, class",0.7188593992053054
+isic,113,ISIC_0012314,2,"Random rectangle, area matched",0.1869952235620415
+isic,113,ISIC_0012314,2,Image intensity,0.04015958530181351
+isic,113,ISIC_0012314,2,Inverted intensity,0.1114662643505942
+isic,113,ISIC_0012314,2,Sobel edge,0.05776354145718359
+isic,114,ISIC_0015011,0,"Centre, sigma 0.125",0.6227760217547845
+isic,114,ISIC_0015011,0,"Centre, sigma 0.25 (protocol)",0.6227760217547845
+isic,114,ISIC_0015011,0,"Centre, sigma 0.5",0.6227760217547845
+isic,114,ISIC_0015011,0,Horizontal band,0.5542879608305757
+isic,114,ISIC_0015011,0,Vertical band,0.6499687087085576
+isic,114,ISIC_0015011,0,"Training prior, pooled",0.6483379605707607
+isic,114,ISIC_0015011,0,"Training prior, class",0.6491100058285609
+isic,114,ISIC_0015011,0,"Random rectangle, area matched",0.49131949106313505
+isic,114,ISIC_0015011,0,Image intensity,0.4067213803569472
+isic,114,ISIC_0015011,0,Inverted intensity,0.9740455768783494
+isic,114,ISIC_0015011,0,Sobel edge,0.5233659559353886
+isic,115,ISIC_0014784,1,"Centre, sigma 0.125",0.5422337683319284
+isic,115,ISIC_0014784,1,"Centre, sigma 0.25 (protocol)",0.5422337683319284
+isic,115,ISIC_0014784,1,"Centre, sigma 0.5",0.5422337683319284
+isic,115,ISIC_0014784,1,Horizontal band,0.5494554797524975
+isic,115,ISIC_0014784,1,Vertical band,0.44094635243903035
+isic,115,ISIC_0014784,1,"Training prior, pooled",0.5106062710134116
+isic,115,ISIC_0014784,1,"Training prior, class",0.5256719303138788
+isic,115,ISIC_0014784,1,"Random rectangle, area matched",0.4042480494447294
+isic,115,ISIC_0014784,1,Image intensity,0.1475655410465606
+isic,115,ISIC_0014784,1,Inverted intensity,0.9686781936098282
+isic,115,ISIC_0014784,1,Sobel edge,0.3207242930450471
+isic,116,ISIC_0014645,2,"Centre, sigma 0.125",0.5128042957624726
+isic,116,ISIC_0014645,2,"Centre, sigma 0.25 (protocol)",0.5128042957624726
+isic,116,ISIC_0014645,2,"Centre, sigma 0.5",0.5128042957624726
+isic,116,ISIC_0014645,2,Horizontal band,0.16604531937552452
+isic,116,ISIC_0014645,2,Vertical band,0.5835032569653563
+isic,116,ISIC_0014645,2,"Training prior, pooled",0.5833237099339935
+isic,116,ISIC_0014645,2,"Training prior, class",0.6426908050481012
+isic,116,ISIC_0014645,2,"Random rectangle, area matched",0.0747978153735233
+isic,116,ISIC_0014645,2,Image intensity,0.12033080110585885
+isic,116,ISIC_0014645,2,Inverted intensity,0.04292533528995593
+isic,116,ISIC_0014645,2,Sobel edge,0.07968071601630916
+isic,117,ISIC_0015404,0,"Centre, sigma 0.125",0.6280966740082304
+isic,117,ISIC_0015404,0,"Centre, sigma 0.25 (protocol)",0.6280966740082304
+isic,117,ISIC_0015404,0,"Centre, sigma 0.5",0.6280966740082304
+isic,117,ISIC_0015404,0,Horizontal band,0.32860296699467784
+isic,117,ISIC_0015404,0,Vertical band,0.7587892626094083
+isic,117,ISIC_0015404,0,"Training prior, pooled",0.7092753292989569
+isic,117,ISIC_0015404,0,"Training prior, class",0.6971090710205943
+isic,117,ISIC_0015404,0,"Random rectangle, area matched",0.2832726075937054
+isic,117,ISIC_0015404,0,Image intensity,0.10257516382123866
+isic,117,ISIC_0015404,0,Inverted intensity,0.395375152029743
+isic,117,ISIC_0015404,0,Sobel edge,0.25718943684022016
+isic,118,ISIC_0014186,1,"Centre, sigma 0.125",0.6233502005179652
+isic,118,ISIC_0014186,1,"Centre, sigma 0.25 (protocol)",0.6233502005179652
+isic,118,ISIC_0014186,1,"Centre, sigma 0.5",0.6233502005179652
+isic,118,ISIC_0014186,1,Horizontal band,0.1506805004746303
+isic,118,ISIC_0014186,1,Vertical band,0.3204941860465116
+isic,118,ISIC_0014186,1,"Training prior, pooled",0.7386768413317273
+isic,118,ISIC_0014186,1,"Training prior, class",0.7115268179560607
+isic,118,ISIC_0014186,1,"Random rectangle, area matched",0.04885889996296028
+isic,118,ISIC_0014186,1,Image intensity,4.554646650512853e-07
+isic,118,ISIC_0014186,1,Inverted intensity,0.15120243378994339
+isic,118,ISIC_0014186,1,Sobel edge,0.00024349782555060885
+isic,119,ISIC_0012178,2,"Centre, sigma 0.125",0.23677987402063747
+isic,119,ISIC_0012178,2,"Centre, sigma 0.25 (protocol)",0.23721412147129892
+isic,119,ISIC_0012178,2,"Centre, sigma 0.5",0.23677987402063747
+isic,119,ISIC_0012178,2,Horizontal band,0.07609918387918857
+isic,119,ISIC_0012178,2,Vertical band,0.2491463006360897
+isic,119,ISIC_0012178,2,"Training prior, pooled",0.2624161190010758
+isic,119,ISIC_0012178,2,"Training prior, class",0.27232588078546893
+isic,119,ISIC_0012178,2,"Random rectangle, area matched",0.00010681985425024332
+isic,119,ISIC_0012178,2,Image intensity,0.0
+isic,119,ISIC_0012178,2,Inverted intensity,0.0790760025347796
+isic,119,ISIC_0012178,2,Sobel edge,0.0016942471387273617
+isic,120,ISIC_0014977,0,"Centre, sigma 0.125",0.5937878925477791
+isic,120,ISIC_0014977,0,"Centre, sigma 0.25 (protocol)",0.5937878925477791
+isic,120,ISIC_0014977,0,"Centre, sigma 0.5",0.5937878925477791
+isic,120,ISIC_0014977,0,Horizontal band,0.13638914098606683
+isic,120,ISIC_0014977,0,Vertical band,0.4045339764505604
+isic,120,ISIC_0014977,0,"Training prior, pooled",0.7551362354868911
+isic,120,ISIC_0014977,0,"Training prior, class",0.741141369001666
+isic,120,ISIC_0014977,0,"Random rectangle, area matched",0.021264448047880358
+isic,120,ISIC_0014977,0,Image intensity,0.0
+isic,120,ISIC_0014977,0,Inverted intensity,0.9320521224541634
+isic,120,ISIC_0014977,0,Sobel edge,0.13193363504908748
+isic,121,ISIC_0014663,1,"Centre, sigma 0.125",0.5145137278184223
+isic,121,ISIC_0014663,1,"Centre, sigma 0.25 (protocol)",0.5146359892061726
+isic,121,ISIC_0014663,1,"Centre, sigma 0.5",0.5146359892061726
+isic,121,ISIC_0014663,1,Horizontal band,0.2109557091033952
+isic,121,ISIC_0014663,1,Vertical band,0.5307234016906746
+isic,121,ISIC_0014663,1,"Training prior, pooled",0.5600158319244384
+isic,121,ISIC_0014663,1,"Training prior, class",0.5749312690364541
+isic,121,ISIC_0014663,1,"Random rectangle, area matched",0.31511004164290213
+isic,121,ISIC_0014663,1,Image intensity,4.2276218759659823e-07
+isic,121,ISIC_0014663,1,Inverted intensity,0.8499153254684721
+isic,121,ISIC_0014663,1,Sobel edge,0.3460266667968657
+isic,122,ISIC_0014006,2,"Centre, sigma 0.125",0.19087048173380775
+isic,122,ISIC_0014006,2,"Centre, sigma 0.25 (protocol)",0.19087048173380775
+isic,122,ISIC_0014006,2,"Centre, sigma 0.5",0.19087048173380775
+isic,122,ISIC_0014006,2,Horizontal band,0.14180577896082172
+isic,122,ISIC_0014006,2,Vertical band,0.07402867106640469
+isic,122,ISIC_0014006,2,"Training prior, pooled",0.1934670438355365
+isic,122,ISIC_0014006,2,"Training prior, class",0.1740316680619853
+isic,122,ISIC_0014006,2,"Random rectangle, area matched",0.06730532874471878
+isic,122,ISIC_0014006,2,Image intensity,0.0
+isic,122,ISIC_0014006,2,Inverted intensity,0.003982467718412987
+isic,122,ISIC_0014006,2,Sobel edge,0.00253213029222411
+isic,123,ISIC_0015008,0,"Centre, sigma 0.125",0.8913235374418111
+isic,123,ISIC_0015008,0,"Centre, sigma 0.25 (protocol)",0.8913235374418111
+isic,123,ISIC_0015008,0,"Centre, sigma 0.5",0.8913235374418111
+isic,123,ISIC_0015008,0,Horizontal band,0.8222730563422356
+isic,123,ISIC_0015008,0,Vertical band,0.86631128347179
+isic,123,ISIC_0015008,0,"Training prior, pooled",0.8774671397509632
+isic,123,ISIC_0015008,0,"Training prior, class",0.8734218162549225
+isic,123,ISIC_0015008,0,"Random rectangle, area matched",0.775308734831473
+isic,123,ISIC_0015008,0,Image intensity,0.7563362698490814
+isic,123,ISIC_0015008,0,Inverted intensity,0.9635020523301097
+isic,123,ISIC_0015008,0,Sobel edge,0.7787079864830846
+isic,124,ISIC_0014233,1,"Centre, sigma 0.125",0.27039530722993094
+isic,124,ISIC_0014233,1,"Centre, sigma 0.25 (protocol)",0.27039530722993094
+isic,124,ISIC_0014233,1,"Centre, sigma 0.5",0.27039530722993094
+isic,124,ISIC_0014233,1,Horizontal band,0.09377736249097869
+isic,124,ISIC_0014233,1,Vertical band,0.25449669641089995
+isic,124,ISIC_0014233,1,"Training prior, pooled",0.29871043120934215
+isic,124,ISIC_0014233,1,"Training prior, class",0.2767417135887333
+isic,124,ISIC_0014233,1,"Random rectangle, area matched",0.18243363002891544
+isic,124,ISIC_0014233,1,Image intensity,0.003327060151574167
+isic,124,ISIC_0014233,1,Inverted intensity,0.039169239408656166
+isic,124,ISIC_0014233,1,Sobel edge,0.025708700000534487
+isic,125,ISIC_0014647,2,"Centre, sigma 0.125",0.4700477346796839
+isic,125,ISIC_0014647,2,"Centre, sigma 0.25 (protocol)",0.4700477346796839
+isic,125,ISIC_0014647,2,"Centre, sigma 0.5",0.4700477346796839
+isic,125,ISIC_0014647,2,Horizontal band,0.15976403918666215
+isic,125,ISIC_0014647,2,Vertical band,0.3949170315044094
+isic,125,ISIC_0014647,2,"Training prior, pooled",0.5619465350193515
+isic,125,ISIC_0014647,2,"Training prior, class",0.5385325023201265
+isic,125,ISIC_0014647,2,"Random rectangle, area matched",0.0019088037847402482
+isic,125,ISIC_0014647,2,Image intensity,0.0
+isic,125,ISIC_0014647,2,Inverted intensity,0.0013565668007406856
+isic,125,ISIC_0014647,2,Sobel edge,5.884278311653446e-06
+isic,126,ISIC_0015125,0,"Centre, sigma 0.125",0.48293759812452774
+isic,126,ISIC_0015125,0,"Centre, sigma 0.25 (protocol)",0.48293759812452774
+isic,126,ISIC_0015125,0,"Centre, sigma 0.5",0.48293759812452774
+isic,126,ISIC_0015125,0,Horizontal band,0.17772177305684292
+isic,126,ISIC_0015125,0,Vertical band,0.25179245690843854
+isic,126,ISIC_0015125,0,"Training prior, pooled",0.5205103431045319
+isic,126,ISIC_0015125,0,"Training prior, class",0.5059926117275904
+isic,126,ISIC_0015125,0,"Random rectangle, area matched",0.11833588475133104
+isic,126,ISIC_0015125,0,Image intensity,0.0
+isic,126,ISIC_0015125,0,Inverted intensity,0.5818694596633822
+isic,126,ISIC_0015125,0,Sobel edge,0.16679255171132784
+isic,127,ISIC_0014270,1,"Centre, sigma 0.125",0.5075548950919346
+isic,127,ISIC_0014270,1,"Centre, sigma 0.25 (protocol)",0.5075548950919346
+isic,127,ISIC_0014270,1,"Centre, sigma 0.5",0.5075548950919346
+isic,127,ISIC_0014270,1,Horizontal band,0.13368983957219252
+isic,127,ISIC_0014270,1,Vertical band,0.41711606972950616
+isic,127,ISIC_0014270,1,"Training prior, pooled",0.594789750815246
+isic,127,ISIC_0014270,1,"Training prior, class",0.5794857627008874
+isic,127,ISIC_0014270,1,"Random rectangle, area matched",0.023177490301149704
+isic,127,ISIC_0014270,1,Image intensity,6.030261783312432e-06
+isic,127,ISIC_0014270,1,Inverted intensity,0.021624446716835905
+isic,127,ISIC_0014270,1,Sobel edge,0.008708226568218983
+isic,128,ISIC_0014634,2,"Centre, sigma 0.125",0.46582012920217386
+isic,128,ISIC_0014634,2,"Centre, sigma 0.25 (protocol)",0.46582012920217386
+isic,128,ISIC_0014634,2,"Centre, sigma 0.5",0.46582012920217386
+isic,128,ISIC_0014634,2,Horizontal band,0.1329185336840282
+isic,128,ISIC_0014634,2,Vertical band,0.5913501496856624
+isic,128,ISIC_0014634,2,"Training prior, pooled",0.548570292930169
+isic,128,ISIC_0014634,2,"Training prior, class",0.5958938177969838
+isic,128,ISIC_0014634,2,"Random rectangle, area matched",0.08148556481986187
+isic,128,ISIC_0014634,2,Image intensity,0.010086351432496515
+isic,128,ISIC_0014634,2,Inverted intensity,0.08201647808394887
+isic,128,ISIC_0014634,2,Sobel edge,0.04365979177605353
+isic,129,ISIC_0013291,0,"Centre, sigma 0.125",0.3135639470911373
+isic,129,ISIC_0013291,0,"Centre, sigma 0.25 (protocol)",0.3135639470911373
+isic,129,ISIC_0013291,0,"Centre, sigma 0.5",0.3135639470911373
+isic,129,ISIC_0013291,0,Horizontal band,0.09145393795245348
+isic,129,ISIC_0013291,0,Vertical band,0.35889902071804775
+isic,129,ISIC_0013291,0,"Training prior, pooled",0.3747452571824377
+isic,129,ISIC_0013291,0,"Training prior, class",0.3488646777637363
+isic,129,ISIC_0013291,0,"Random rectangle, area matched",0.0017654519375028934
+isic,129,ISIC_0013291,0,Image intensity,0.0
+isic,129,ISIC_0013291,0,Inverted intensity,0.4079744385374732
+isic,129,ISIC_0013291,0,Sobel edge,0.03594098174762064
+isic,130,ISIC_0014077,1,"Centre, sigma 0.125",0.49115019442406355
+isic,130,ISIC_0014077,1,"Centre, sigma 0.25 (protocol)",0.49115019442406355
+isic,130,ISIC_0014077,1,"Centre, sigma 0.5",0.49115019442406355
+isic,130,ISIC_0014077,1,Horizontal band,0.17876011820634716
+isic,130,ISIC_0014077,1,Vertical band,0.49330378754984605
+isic,130,ISIC_0014077,1,"Training prior, pooled",0.5653266262832436
+isic,130,ISIC_0014077,1,"Training prior, class",0.5561324752909353
+isic,130,ISIC_0014077,1,"Random rectangle, area matched",0.22168497362524786
+isic,130,ISIC_0014077,1,Image intensity,0.020161068218704965
+isic,130,ISIC_0014077,1,Inverted intensity,0.23108114761292145
+isic,130,ISIC_0014077,1,Sobel edge,0.0930582007009999
+isic,131,ISIC_0012134,2,"Centre, sigma 0.125",0.7969961233131243
+isic,131,ISIC_0012134,2,"Centre, sigma 0.25 (protocol)",0.7971931867727697
+isic,131,ISIC_0012134,2,"Centre, sigma 0.5",0.7971931867727697
+isic,131,ISIC_0012134,2,Horizontal band,0.6101521601839494
+isic,131,ISIC_0012134,2,Vertical band,0.8852307966815892
+isic,131,ISIC_0012134,2,"Training prior, pooled",0.8687659114103801
+isic,131,ISIC_0012134,2,"Training prior, class",0.8203347962524444
+isic,131,ISIC_0012134,2,"Random rectangle, area matched",0.554348644297875
+isic,131,ISIC_0012134,2,Image intensity,0.4900048606097571
+isic,131,ISIC_0012134,2,Inverted intensity,0.6586809263246564
+isic,131,ISIC_0012134,2,Sobel edge,0.5168462136908372
+isic,132,ISIC_0016035,0,"Centre, sigma 0.125",0.577373188349653
+isic,132,ISIC_0016035,0,"Centre, sigma 0.25 (protocol)",0.577373188349653
+isic,132,ISIC_0016035,0,"Centre, sigma 0.5",0.577373188349653
+isic,132,ISIC_0016035,0,Horizontal band,0.3851095765231956
+isic,132,ISIC_0016035,0,Vertical band,0.47358283723746225
+isic,132,ISIC_0016035,0,"Training prior, pooled",0.5589818530604429
+isic,132,ISIC_0016035,0,"Training prior, class",0.5526280450840008
+isic,132,ISIC_0016035,0,"Random rectangle, area matched",0.2854744185878048
+isic,132,ISIC_0016035,0,Image intensity,0.18998064668345382
+isic,132,ISIC_0016035,0,Inverted intensity,0.23479739684624384
+isic,132,ISIC_0016035,0,Sobel edge,0.09843708281786819
+isic,133,ISIC_0013277,1,"Centre, sigma 0.125",0.4956002121598796
+isic,133,ISIC_0013277,1,"Centre, sigma 0.25 (protocol)",0.4956002121598796
+isic,133,ISIC_0013277,1,"Centre, sigma 0.5",0.4956002121598796
+isic,133,ISIC_0013277,1,Horizontal band,0.13562484002627406
+isic,133,ISIC_0013277,1,Vertical band,0.5581855012231988
+isic,133,ISIC_0013277,1,"Training prior, pooled",0.6002371771479666
+isic,133,ISIC_0013277,1,"Training prior, class",0.6064131790086665
+isic,133,ISIC_0013277,1,"Random rectangle, area matched",0.33230278081315545
+isic,133,ISIC_0013277,1,Image intensity,3.6740387245971486e-05
+isic,133,ISIC_0013277,1,Inverted intensity,0.5854471918824009
+isic,133,ISIC_0013277,1,Sobel edge,0.07817175498616012
+isic,134,ISIC_0014567,2,"Centre, sigma 0.125",0.7399818659814013
+isic,134,ISIC_0014567,2,"Centre, sigma 0.25 (protocol)",0.7399818659814013
+isic,134,ISIC_0014567,2,"Centre, sigma 0.5",0.7399818659814013
+isic,134,ISIC_0014567,2,Horizontal band,0.2497661498845865
+isic,134,ISIC_0014567,2,Vertical band,0.235389349115147
+isic,134,ISIC_0014567,2,"Training prior, pooled",0.6297828879145928
+isic,134,ISIC_0014567,2,"Training prior, class",0.6214003183157478
+isic,134,ISIC_0014567,2,"Random rectangle, area matched",0.009279617129417486
+isic,134,ISIC_0014567,2,Image intensity,0.0
+isic,134,ISIC_0014567,2,Inverted intensity,0.1582340086922242
+isic,134,ISIC_0014567,2,Sobel edge,0.0050277580181238984
+isic,135,ISIC_0015566,0,"Centre, sigma 0.125",0.29898147666849156
+isic,135,ISIC_0015566,0,"Centre, sigma 0.25 (protocol)",0.29898147666849156
+isic,135,ISIC_0015566,0,"Centre, sigma 0.5",0.29898147666849156
+isic,135,ISIC_0015566,0,Horizontal band,0.12294133824742082
+isic,135,ISIC_0015566,0,Vertical band,0.21655613632302853
+isic,135,ISIC_0015566,0,"Training prior, pooled",0.31632575807977986
+isic,135,ISIC_0015566,0,"Training prior, class",0.3241746688871454
+isic,135,ISIC_0015566,0,"Random rectangle, area matched",0.1586091132148503
+isic,135,ISIC_0015566,0,Image intensity,0.004008391444783795
+isic,135,ISIC_0015566,0,Inverted intensity,0.0
+isic,135,ISIC_0015566,0,Sobel edge,0.214632628928609
+isic,136,ISIC_0012425,1,"Centre, sigma 0.125",0.0
+isic,136,ISIC_0012425,1,"Centre, sigma 0.25 (protocol)",0.0
+isic,136,ISIC_0012425,1,"Centre, sigma 0.5",0.0
+isic,136,ISIC_0012425,1,Horizontal band,0.0
+isic,136,ISIC_0012425,1,Vertical band,0.0
+isic,136,ISIC_0012425,1,"Training prior, pooled",0.0
+isic,136,ISIC_0012425,1,"Training prior, class",0.0
+isic,136,ISIC_0012425,1,"Random rectangle, area matched",0.0008069828722002634
+isic,136,ISIC_0012425,1,Image intensity,0.0
+isic,136,ISIC_0012425,1,Inverted intensity,0.3333333333333333
+isic,136,ISIC_0012425,1,Sobel edge,0.004146394570081389
+isic,137,ISIC_0012207,2,"Centre, sigma 0.125",0.7233946880580997
+isic,137,ISIC_0012207,2,"Centre, sigma 0.25 (protocol)",0.7233946880580997
+isic,137,ISIC_0012207,2,"Centre, sigma 0.5",0.7233946880580997
+isic,137,ISIC_0012207,2,Horizontal band,0.18967130015473288
+isic,137,ISIC_0012207,2,Vertical band,0.3314230443010979
+isic,137,ISIC_0012207,2,"Training prior, pooled",0.8395357729201528
+isic,137,ISIC_0012207,2,"Training prior, class",0.8091200680521924
+isic,137,ISIC_0012207,2,"Random rectangle, area matched",0.0026098663782454313
+isic,137,ISIC_0012207,2,Image intensity,4.697526282659552e-06
+isic,137,ISIC_0012207,2,Inverted intensity,0.032777856130442005
+isic,137,ISIC_0012207,2,Sobel edge,9.563830302228844e-05
+isic,138,ISIC_0016001,0,"Centre, sigma 0.125",0.6810662261123731
+isic,138,ISIC_0016001,0,"Centre, sigma 0.25 (protocol)",0.6810662261123731
+isic,138,ISIC_0016001,0,"Centre, sigma 0.5",0.6810662261123731
+isic,138,ISIC_0016001,0,Horizontal band,0.1798042888729545
+isic,138,ISIC_0016001,0,Vertical band,0.37614850309930975
+isic,138,ISIC_0016001,0,"Training prior, pooled",0.7714773123966724
+isic,138,ISIC_0016001,0,"Training prior, class",0.7576627100924147
+isic,138,ISIC_0016001,0,"Random rectangle, area matched",0.2986970934469619
+isic,138,ISIC_0016001,0,Image intensity,6.781541107233844e-05
+isic,138,ISIC_0016001,0,Inverted intensity,0.04381037155982618
+isic,138,ISIC_0016001,0,Sobel edge,0.009695107849298548
+isic,139,ISIC_0014478,1,"Centre, sigma 0.125",0.0381825847395246
+isic,139,ISIC_0014478,1,"Centre, sigma 0.25 (protocol)",0.0381825847395246
+isic,139,ISIC_0014478,1,"Centre, sigma 0.5",0.0381825847395246
+isic,139,ISIC_0014478,1,Horizontal band,0.0033791711644060637
+isic,139,ISIC_0014478,1,Vertical band,0.10426148810076985
+isic,139,ISIC_0014478,1,"Training prior, pooled",0.06638577950872683
+isic,139,ISIC_0014478,1,"Training prior, class",0.06306990589538236
+isic,139,ISIC_0014478,1,"Random rectangle, area matched",0.009656704166867848
+isic,139,ISIC_0014478,1,Image intensity,0.0
+isic,139,ISIC_0014478,1,Inverted intensity,0.3401746558628782
+isic,139,ISIC_0014478,1,Sobel edge,0.03608223579081933
+isic,140,ISIC_0014574,2,"Centre, sigma 0.125",0.46956542872496415
+isic,140,ISIC_0014574,2,"Centre, sigma 0.25 (protocol)",0.46956542872496415
+isic,140,ISIC_0014574,2,"Centre, sigma 0.5",0.46956542872496415
+isic,140,ISIC_0014574,2,Horizontal band,0.17241794299698518
+isic,140,ISIC_0014574,2,Vertical band,0.2915526360460104
+isic,140,ISIC_0014574,2,"Training prior, pooled",0.523332173700923
+isic,140,ISIC_0014574,2,"Training prior, class",0.5012850561817785
+isic,140,ISIC_0014574,2,"Random rectangle, area matched",0.005422407335851262
+isic,140,ISIC_0014574,2,Image intensity,0.0
+isic,140,ISIC_0014574,2,Inverted intensity,0.0
+isic,140,ISIC_0014574,2,Sobel edge,0.0
+isic,141,ISIC_0016054,0,"Centre, sigma 0.125",0.2206682873895294
+isic,141,ISIC_0016054,0,"Centre, sigma 0.25 (protocol)",0.2206682873895294
+isic,141,ISIC_0016054,0,"Centre, sigma 0.5",0.2206682873895294
+isic,141,ISIC_0016054,0,Horizontal band,0.09924887988356497
+isic,141,ISIC_0016054,0,Vertical band,0.23036807488397962
+isic,141,ISIC_0016054,0,"Training prior, pooled",0.21445557342382843
+isic,141,ISIC_0016054,0,"Training prior, class",0.20550161405291548
+isic,141,ISIC_0016054,0,"Random rectangle, area matched",0.017746678021112842
+isic,141,ISIC_0016054,0,Image intensity,1.8297089847859697e-06
+isic,141,ISIC_0016054,0,Inverted intensity,0.38411659134721193
+isic,141,ISIC_0016054,0,Sobel edge,0.06280902256805679
+isic,142,ISIC_0014932,1,"Centre, sigma 0.125",0.44987125858546745
+isic,142,ISIC_0014932,1,"Centre, sigma 0.25 (protocol)",0.44987125858546745
+isic,142,ISIC_0014932,1,"Centre, sigma 0.5",0.44987125858546745
+isic,142,ISIC_0014932,1,Horizontal band,0.35767917798323473
+isic,142,ISIC_0014932,1,Vertical band,0.4405058946033202
+isic,142,ISIC_0014932,1,"Training prior, pooled",0.46525684244917354
+isic,142,ISIC_0014932,1,"Training prior, class",0.46008458895056836
+isic,142,ISIC_0014932,1,"Random rectangle, area matched",0.2059162205378638
+isic,142,ISIC_0014932,1,Image intensity,0.05171953150942325
+isic,142,ISIC_0014932,1,Inverted intensity,0.8173036047830686
+isic,142,ISIC_0014932,1,Sobel edge,0.4362140720509819
+isic,143,ISIC_0013085,2,"Centre, sigma 0.125",0.44662152443461733
+isic,143,ISIC_0013085,2,"Centre, sigma 0.25 (protocol)",0.4458935738486865
+isic,143,ISIC_0013085,2,"Centre, sigma 0.5",0.4458935738486865
+isic,143,ISIC_0013085,2,Horizontal band,0.12471407112365875
+isic,143,ISIC_0013085,2,Vertical band,0.335588945856315
+isic,143,ISIC_0013085,2,"Training prior, pooled",0.44990843626499005
+isic,143,ISIC_0013085,2,"Training prior, class",0.4810952654936498
+isic,143,ISIC_0013085,2,"Random rectangle, area matched",0.023862799165823827
+isic,143,ISIC_0013085,2,Image intensity,1.1028506372987837e-07
+isic,143,ISIC_0013085,2,Inverted intensity,0.08294363499583793
+isic,143,ISIC_0013085,2,Sobel edge,0.007320931051412791
+isic,144,ISIC_0014907,0,"Centre, sigma 0.125",0.7744999494150926
+isic,144,ISIC_0014907,0,"Centre, sigma 0.25 (protocol)",0.7744999494150926
+isic,144,ISIC_0014907,0,"Centre, sigma 0.5",0.7744999494150926
+isic,144,ISIC_0014907,0,Horizontal band,0.21209593177925598
+isic,144,ISIC_0014907,0,Vertical band,0.28451837315047607
+isic,144,ISIC_0014907,0,"Training prior, pooled",0.8421367893557025
+isic,144,ISIC_0014907,0,"Training prior, class",0.8592363106281715
+isic,144,ISIC_0014907,0,"Random rectangle, area matched",0.03223218394116066
+isic,144,ISIC_0014907,0,Image intensity,0.0
+isic,144,ISIC_0014907,0,Inverted intensity,0.4346696784912704
+isic,144,ISIC_0014907,0,Sobel edge,0.008660789576901699
+isic,145,ISIC_0014542,1,"Centre, sigma 0.125",0.2048003190517977
+isic,145,ISIC_0014542,1,"Centre, sigma 0.25 (protocol)",0.2048003190517977
+isic,145,ISIC_0014542,1,"Centre, sigma 0.5",0.2048003190517977
+isic,145,ISIC_0014542,1,Horizontal band,0.17905691185796105
+isic,145,ISIC_0014542,1,Vertical band,0.12367996617238189
+isic,145,ISIC_0014542,1,"Training prior, pooled",0.1830765086946755
+isic,145,ISIC_0014542,1,"Training prior, class",0.1944874699140279
+isic,145,ISIC_0014542,1,"Random rectangle, area matched",0.05883889315759688
+isic,145,ISIC_0014542,1,Image intensity,0.010787868890983987
+isic,145,ISIC_0014542,1,Inverted intensity,0.1432199779459286
+isic,145,ISIC_0014542,1,Sobel edge,0.03825212133019558
+isic,146,ISIC_0013030,2,"Centre, sigma 0.125",0.5996269010707568
+isic,146,ISIC_0013030,2,"Centre, sigma 0.25 (protocol)",0.5996269010707568
+isic,146,ISIC_0013030,2,"Centre, sigma 0.5",0.5996269010707568
+isic,146,ISIC_0013030,2,Horizontal band,0.16842821100059938
+isic,146,ISIC_0013030,2,Vertical band,0.30540703821740744
+isic,146,ISIC_0013030,2,"Training prior, pooled",0.6734639111478923
+isic,146,ISIC_0013030,2,"Training prior, class",0.6868027321347986
+isic,146,ISIC_0013030,2,"Random rectangle, area matched",0.03836850612780967
+isic,146,ISIC_0013030,2,Image intensity,9.164036248854496e-06
+isic,146,ISIC_0013030,2,Inverted intensity,0.00010929644140567734
+isic,146,ISIC_0013030,2,Sobel edge,6.816158275226365e-05
+isic,147,ISIC_0015996,0,"Centre, sigma 0.125",0.035601676101916814
+isic,147,ISIC_0015996,0,"Centre, sigma 0.25 (protocol)",0.035601676101916814
+isic,147,ISIC_0015996,0,"Centre, sigma 0.5",0.035601676101916814
+isic,147,ISIC_0015996,0,Horizontal band,0.003231422215272725
+isic,147,ISIC_0015996,0,Vertical band,0.11825745067725262
+isic,147,ISIC_0015996,0,"Training prior, pooled",0.05628170957444013
+isic,147,ISIC_0015996,0,"Training prior, class",0.05686980404991321
+isic,147,ISIC_0015996,0,"Random rectangle, area matched",0.006280997802338972
+isic,147,ISIC_0015996,0,Image intensity,0.0
+isic,147,ISIC_0015996,0,Inverted intensity,0.5084033613445378
+isic,147,ISIC_0015996,0,Sobel edge,0.0017878653111667831
+isic,148,ISIC_0014369,1,"Centre, sigma 0.125",0.6101202636112315
+isic,148,ISIC_0014369,1,"Centre, sigma 0.25 (protocol)",0.6101202636112315
+isic,148,ISIC_0014369,1,"Centre, sigma 0.5",0.6101202636112315
+isic,148,ISIC_0014369,1,Horizontal band,0.1734741615886467
+isic,148,ISIC_0014369,1,Vertical band,0.307740945996582
+isic,148,ISIC_0014369,1,"Training prior, pooled",0.6775765696063625
+isic,148,ISIC_0014369,1,"Training prior, class",0.6866727469953642
+isic,148,ISIC_0014369,1,"Random rectangle, area matched",0.20795419071699942
+isic,148,ISIC_0014369,1,Image intensity,0.00012207217517357137
+isic,148,ISIC_0014369,1,Inverted intensity,0.47106325674959676
+isic,148,ISIC_0014369,1,Sobel edge,0.19761892220052246
+isic,149,ISIC_0012272,2,"Centre, sigma 0.125",0.3896305557796242
+isic,149,ISIC_0012272,2,"Centre, sigma 0.25 (protocol)",0.3896305557796242
+isic,149,ISIC_0012272,2,"Centre, sigma 0.5",0.3896305557796242
+isic,149,ISIC_0012272,2,Horizontal band,0.10653956771529527
+isic,149,ISIC_0012272,2,Vertical band,0.5309482613097082
+isic,149,ISIC_0012272,2,"Training prior, pooled",0.4790284436270745
+isic,149,ISIC_0012272,2,"Training prior, class",0.5084033613445378
+isic,149,ISIC_0012272,2,"Random rectangle, area matched",0.010771489795751725
+isic,149,ISIC_0012272,2,Image intensity,6.969694313234356e-08
+isic,149,ISIC_0012272,2,Inverted intensity,0.8087895646744472
+isic,149,ISIC_0012272,2,Sobel edge,0.40358125176553966

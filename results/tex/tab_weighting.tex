@@ -1,0 +1,14 @@
+\begin{tabular}{@{}ccccccc@{}}
+\toprule
+& \multicolumn{3}{c}{ChestX-Det} & \multicolumn{3}{c}{ISIC 2017} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+$\alpha$ & Top map & Prior rank & $n$ above & Top map & Prior rank & $n$ above \\
+\midrule
+0.0 & Grad-CAM{+}{+} & 3 & 0 & Center prior & 1 & 0 \\
+0.25 & HiResCAM & 5 & 1 & Center prior & 1 & 0 \\
+0.5 & HiResCAM & 5 & 4 & Center prior & 1 & 0 \\
+0.75 & HiResCAM & 5 & 4 & Center prior & 1 & 0 \\
+0.8 (equal) & HiResCAM & 6 & 4 & Center prior & 1 & 0 \\
+1.0 & HiResCAM & 6 & 4 & HiResCAM & 6 & 4 \\
+\bottomrule
+\end{tabular}

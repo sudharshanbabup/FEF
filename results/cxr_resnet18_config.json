@@ -1,0 +1,14 @@
+{
+  "tag": "cxr_resnet18",
+  "n_instances": 150,
+  "size": 176,
+  "draws": 60,
+  "n_frac": 0.15,
+  "ig_steps": 24,
+  "shap_samples": 24,
+  "scorecam_topk": 64,
+  "patch": 16,
+  "seed": 42,
+  "wall_seconds": 1941.2,
+  "torch": "2.13.0+cpu"
+}

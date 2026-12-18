@@ -1,0 +1,19 @@
+\begin{tabular}{llcccc}
+\toprule
+Corpus & Method & CFS & Control CFS & Margin [95\% CI] & Beats control \\
+\midrule
+ChestX-Det & Grad-CAM & 0.033 & 0.050 & -0.018 [-0.029, -0.007] & no \\
+ChestX-Det & HiResCAM & 0.044 & 0.050 & -0.006 [-0.017, +0.004] & no \\
+ChestX-Det & Grad-CAM{+}{+} & 0.055 & 0.050 & +0.004 [-0.005, +0.014] & no \\
+ChestX-Det & Score-CAM & 0.053 & 0.050 & +0.003 [-0.006, +0.013] & no \\
+ChestX-Det & Integrated Gradients & 0.022 & 0.050 & -0.029 [-0.039, -0.020] & no \\
+ChestX-Det & GradientSHAP & 0.016 & 0.050 & -0.035 [-0.045, -0.025] & no \\
+\midrule
+ISIC 2017 & Grad-CAM & 0.253 & 0.441 & -0.188 [-0.215, -0.160] & no \\
+ISIC 2017 & HiResCAM & 0.167 & 0.441 & -0.274 [-0.298, -0.250] & no \\
+ISIC 2017 & Grad-CAM{+}{+} & 0.347 & 0.441 & -0.094 [-0.122, -0.065] & no \\
+ISIC 2017 & Score-CAM & 0.332 & 0.441 & -0.109 [-0.136, -0.083] & no \\
+ISIC 2017 & Integrated Gradients & 0.176 & 0.441 & -0.265 [-0.289, -0.241] & no \\
+ISIC 2017 & GradientSHAP & 0.175 & 0.441 & -0.266 [-0.285, -0.246] & no \\
+\bottomrule
+\end{tabular}
